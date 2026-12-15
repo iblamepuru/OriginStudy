@@ -15,7 +15,7 @@ Signer #1 key size (bits): 3072
 Signer #1 public key SHA-256 digest: d87863a1f523059037d35facf0eb238738564bdfa8a0125bc3fa03da1427a1b5
 Signer #1 public key SHA-1 digest: a131770defc9bf0f07daa875f04f74c066079164
 Signer #1 public key MD5 digest: 17148a7aab09a88220dd386fcba7ba1b
-package: name='in.originstudy.app' versionCode='1' versionName='1.0' platformBuildVersionName='15' platformBuildVersionCode='35' compileSdkVersion='35' compileSdkVersionCodename='15'
+package: name='in.originstudy.app' versionCode='2' versionName='1.0.1' platformBuildVersionName='15' platformBuildVersionCode='35' compileSdkVersion='35' compileSdkVersionCodename='15'
 minSdkVersion:'26'
 targetSdkVersion:'35'
 uses-permission: name='android.permission.INTERNET'
@@ -26,4 +26,4 @@ uses-permission: name='android.permission.RECEIVE_BOOT_COMPLETED'
 uses-permission: name='in.originstudy.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION'
 application-label:'OriginStudy'
 launchable-activity: name='in.originstudy.app.MainActivity'  label='' icon=''
-116fb6f1cb7ac6c8efb62e677f8e0047c715dae0c4a06f096c27a26a6e15a7a5  OriginStudy.apk
+af6ac5fa0082d559bc03b0a62a3e63e89877f493cc118b3a1d78affc44049b37  OriginStudy.apk

@@ -1,0 +1,17 @@
+// Opt-in framework test. No test dependencies ship in the app.
+allprojects { project ->
+    afterEvaluate {
+        if (project.name == 'app') {
+            android.testOptions.unitTests.includeAndroidResources = true
+            android.sourceSets.test.java.srcDir rootProject.file('launch-test')
+            dependencies.add('testImplementation', 'org.robolectric:robolectric:4.16.1')
+            tasks.withType(Test).configureEach {
+                systemProperty 'robolectric.dependency.repo.url', 'https://repo.maven.apache.org/maven2'
+                testLogging {
+                    events 'passed', 'failed', 'skipped'
+                    exceptionFormat 'full'
+                }
+            }
+        }
+    }
+}

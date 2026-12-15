@@ -3,7 +3,7 @@
 
 A student predicts that doubling the period of a wave will double its frequency. The frequency actually halves. How can they see where their reasoning went wrong? OriginStudy lets them scan their working, hear the difference between pitch and volume, then try a new example. Their digital twin records the evidence. A teacher can see which prerequisite to revisit before the next class.
 
-**[12-page PDF walkthrough](Judge-Guide.pdf)** · **[Install the signed APK](OriginStudy.apk)** · [Phone setup](#install-the-android-app) · [Screenshot gallery](docs/GALLERY.md) · [Test results](docs/VERIFICATION.md)
+**[12-page PDF walkthrough](Judge-Guide.pdf)** · **[Download Android 1.0.1](https://github.com/iblamepuru/OriginStudy/raw/refs/heads/main/OriginStudy.apk?version=1.0.1)** · [Phone setup](#install-the-android-app) · [Screenshot gallery](docs/GALLERY.md) · [Test results](docs/VERIFICATION.md)
 
 | Student overview | Sound experiment | Class insights | Placement plan |
 |:---:|:---:|:---:|:---:|
@@ -18,7 +18,9 @@ OriginStudy is a **native Android app with a bundled React UI**. One install inc
 
 ## Install the Android app
 
-**Only install [OriginStudy.apk](OriginStudy.apk) at the project root.** It is a release build signed for hackathon evaluation, with package ID `in.originstudy.app`. Android 8 or newer and a current Android System WebView are required. The older Focus companion under frontend/public is kept for existing web users. It is unnecessary for this build.
+**Install [OriginStudy.apk](OriginStudy.apk) from the project root, version 1.0.1.** This update fixes a launch crash on Android 15 and 16. If you installed 1.0, choose **Update** in the Android installer. You can keep your existing app data.
+
+It is a release build signed for hackathon evaluation, with package ID `in.originstudy.app`. Android 8 or newer and a current Android System WebView are required. The older Focus companion under frontend/public is kept for existing web users. It is unnecessary for this build.
 
 1. Extract the project ZIP. Start FastAPI on a laptop using [Quick start](#quick-start).
 2. Connect the phone using USB debugging, authorize your computer and run the following commands from the extracted project root in another terminal.

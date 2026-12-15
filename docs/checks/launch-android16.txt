@@ -1,0 +1,60 @@
+OriginStudy 1.0 on Android 16, API 36
+Captured from the Android emulator crash log
+
+FATAL EXCEPTION: main
+Process: in.originstudy.app, PID: 1743
+java.lang.RuntimeException: Unable to start activity ComponentInfo{in.originstudy.app/in.originstudy.app.MainActivity}: java.lang.NullPointerException: Attempt to invoke virtual method 'android.view.WindowInsetsController com.android.internal.policy.DecorView.getWindowInsetsController()' on a null object reference
+	at android.app.ActivityThread.performLaunchActivity(ActivityThread.java:4280)
+	at android.app.ActivityThread.handleLaunchActivity(ActivityThread.java:4467)
+	at android.app.servertransaction.LaunchActivityItem.execute(LaunchActivityItem.java:222)
+	at android.app.servertransaction.TransactionExecutor.executeNonLifecycleItem(TransactionExecutor.java:133)
+	at android.app.servertransaction.TransactionExecutor.executeTransactionItems(TransactionExecutor.java:103)
+	at android.app.servertransaction.TransactionExecutor.execute(TransactionExecutor.java:80)
+	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2823)
+	at android.os.Handler.dispatchMessage(Handler.java:110)
+	at android.os.Looper.loopOnce(Looper.java:248)
+	at android.os.Looper.loop(Looper.java:338)
+	at android.app.ActivityThread.main(ActivityThread.java:9067)
+	at java.lang.reflect.Method.invoke(Native Method)
+	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:593)
+	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:932)
+Caused by: java.lang.NullPointerException: Attempt to invoke virtual method 'android.view.WindowInsetsController com.android.internal.policy.DecorView.getWindowInsetsController()' on a null object reference
+	at com.android.internal.policy.PhoneWindow.getInsetsController(PhoneWindow.java:4140)
+	at androidx.core.view.WindowInsetsControllerCompat$Impl30.<init>(WindowInsetsControllerCompat.java:641)
+	at androidx.core.view.WindowInsetsControllerCompat$Impl31.<init>(WindowInsetsControllerCompat.java:878)
+	at androidx.core.view.WindowInsetsControllerCompat$Impl35.<init>(WindowInsetsControllerCompat.java:918)
+	at androidx.core.view.WindowInsetsControllerCompat.<init>(WindowInsetsControllerCompat.java:131)
+	at androidx.core.view.WindowCompat.getInsetsController(WindowCompat.java:137)
+	at in.originstudy.app.MainActivity.onCreate(MainActivity.kt:176)
+	at android.app.Activity.performCreate(Activity.java:9155)
+	at android.app.Activity.performCreate(Activity.java:9133)
+	at android.app.Instrumentation.callActivityOnCreate(Instrumentation.java:1521)
+	at android.app.ActivityThread.performLaunchActivity(ActivityThread.java:4262)
+	... 13 more
+
+Robolectric Android 16 cold start against version 1.0
+ launchFromColdStart FAILED
+    java.lang.NullPointerException: Cannot invoke "com.android.internal.policy.DecorView.getWindowInsetsController()" because "this.mDecor" is null
+        at com.android.internal.policy.PhoneWindow.getInsetsController(PhoneWindow.java:4140)
+        at androidx.core.view.WindowInsetsControllerCompat$Impl30.<init>(WindowInsetsControllerCompat.java:641)
+        at androidx.core.view.WindowInsetsControllerCompat$Impl31.<init>(WindowInsetsControllerCompat.java:878)
+        at androidx.core.view.WindowInsetsControllerCompat$Impl35.<init>(WindowInsetsControllerCompat.java:918)
+        at androidx.core.view.WindowInsetsControllerCompat.<init>(WindowInsetsControllerCompat.java:131)
+        at androidx.core.view.WindowCompat.getInsetsController(WindowCompat.java:137)
+        at in.originstudy.app.MainActivity.onCreate(MainActivity.kt:176)
+
+OriginStudy 1.0.1 on the same Robolectric configuration
+StartupTest > launchFromColdStart PASSED
+
+BUILD SUCCESSFUL in 19s
+29 actionable tasks: 15 executed, 14 up-to-date
+
+Signed APK 1.0.1 on the Android 16 AOSP test image, software CPU emulation
+Update over 1.0 succeeded. A clean install also succeeded.
+The original MainActivity exception disappeared. The emulator later stopped
+in the system WebView library. First screen verification remains pending.
+
+Observed in the OriginStudy process and the independent Android WebView shell
+  com.android.webview 133.0.6943.137, x86_64
+  signal 5 (SIGTRAP)
+  #00 pc 000000000249c840 /product/app/webview/webview.apk!libwebviewchromium.so

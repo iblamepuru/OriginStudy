@@ -2,15 +2,27 @@
 
 [Feature guide](../README.md) · [Judge PDF](../Judge-Guide.pdf) · [Gallery](GALLERY.md) · [Android setup](ANDROID.md)
 
-**15 December 2026 · version 1.0 · package in.originstudy.app**
+**15 December 2026 · version 1.0.1 · package in.originstudy.app**
 
-The signed [evaluation APK](../OriginStudy.apk) is 8,163,557 bytes. APK Signature Scheme v2 verification succeeded. The manifest declares minimum API 26 and target API 35. The release opens with the USB server preset. The signing key is held separately.
+The signed [evaluation APK](../OriginStudy.apk) is 8,163,461 bytes. APK Signature Scheme v2 verification succeeded. The manifest declares minimum API 26 and target API 35. The release opens with the USB server preset. The signing key is held separately.
 
 ```text
-SHA-256  116fb6f1cb7ac6c8efb62e677f8e0047c715dae0c4a06f096c27a26a6e15a7a5
+SHA-256  af6ac5fa0082d559bc03b0a62a3e63e89877f493cc118b3a1d78affc44049b37
 ```
 
-**Device coverage is pending.** No phone or Android emulator was available. The UI checks used Chromium with a simulated Android bridge. Hardware, Android System WebView, system services, real USB routing and iQOO performance still need a device run.
+## Android 16 launch fix
+
+The original signed APK crashed on launch in an Android 16 emulator. The system bar controller was requested before the window had created its decor view. This can occur on Android 15 and 16. Version 1.0.1 installs the root view first. The Android 16 [cold-start test](../android/launch-test/StartupTest.java) reproduced the exception in 1.0 and passed in 1.0.1. The emulator accepted the signed update without an uninstall. [Crash and regression logs](checks/launch-android16.txt)
+
+**Full launch on a phone remains unverified.** On this software-emulated Android 16 image, version 1.0.1 passed the original failure point and then the image's native WebView 133.0.6943.137 process failed. Android's standalone WebView test app also failed at the same location in libwebviewchromium.so. A fresh emulator configuration reproduced the WebView failure. The emulator could not verify the first usable screen. On a physical phone with current Android System WebView, launch without a server and check that the offline screen stays open, then connect FastAPI and try again.
+
+The framework test exercises the Activity and checks the local URL using Robolectric. The 61 gallery captures use mobile Chromium. No physical POCO or iQOO phone was available. Testing the camera, sensors, background restrictions and manufacturer-specific behavior still requires hardware.
+
+To repeat the optional framework test, run the following in the android directory with JDK 21, Android SDK 35 and Node 20 installed. Robolectric downloads the Android 16 framework on the first run.
+
+```bash
+bash gradlew -I launch-test/init.gradle :app:testDebugUnitTest --tests '*StartupTest*'
+```
 
 ## Acceptance checklist
 
@@ -35,18 +47,18 @@ Each row records the full criterion. A successful partial check is described in 
 
 | Check | Result | Output |
 |---|---|---|
-| Clean debug build | 36 tasks, successful in 22 s | [Gradle log](checks/debug-final.log) |
-| Signed release | 48 tasks, successful in 38 s | [Gradle log](checks/release.log) · [signature and manifest](checks/signature.txt) |
-| JVM unit tests | 4 passed, 0 failures, 0 skipped | [Gradle log](checks/unit-final.log) · [Focus XML](checks/TEST-in.originstudy.app.focus.FocusTest.xml) · [server policy XML](checks/TEST-in.originstudy.app.ServerPolicyTest.xml) |
+| Initial 1.0 clean debug build | 36 tasks, successful in 22 s | [Gradle log](checks/debug-final.log) |
+| Signed release | 48 tasks, successful in 28 s | [Gradle log](checks/release.log) · [signature and manifest](checks/signature.txt) |
+| 1.0.1 debug build and JVM unit tests | Build succeeded, 4 passed, 0 failures, 0 skipped | [Gradle log](checks/android-1.0.1.log) · [Focus XML](checks/TEST-in.originstudy.app.focus.FocusTest.xml) · [server policy XML](checks/TEST-in.originstudy.app.ServerPolicyTest.xml) |
 | FastAPI and SQLite | 122 passed in 19.75 s, one upstream deprecation warning | [pytest log](checks/pytest.log) |
 | Browser regression | All eight suites passed with built-in guidance | [Playwright log](checks/browser-ok.log) |
-| UI from signed APK | 36 captures, no uncaught page errors | [Capture log](checks/bundled.log) · [script](../tools/browser/android.cjs) · [gallery](GALLERY.md) |
+| UI from signed APK | 36 captures, no uncaught page errors | [1.0.1 capture log](checks/bundled.log) · [script](../tools/browser/android.cjs) · [gallery](GALLERY.md) |
 
-The Android build used JDK 17, Android SDK 35, Gradle 8.9 and Node 24.22.3. CI specifies Node 20. Build times describe one cached environment. npm reported install-script notices and Vite flagged a large chunk. The GitHub workflow and tag release were not executed remotely.
+The Android 16 framework test ran on JDK 21. The Android build used JDK 17, Android SDK 35, Gradle 8.9 and Node 24.22.3. CI specifies Node 20. Build times describe one cached environment. npm reported install-script notices and Vite flagged a large chunk. The GitHub workflow and tag release were not executed remotely.
 
 The extra UI test extracted the signed APK's web assets, served them at the Android asset origin in Playwright and routed simulated local requests to a real disposable FastAPI server. The dashboard fit widths of 320, 360, 390 and 412 CSS pixels. The test checked for horizontal overflow at each capture. It verified the absence of a service worker, document uploads, OCR, calendar generation and profile transitions. The two 503 responses in the log simulate a disconnected server. A 422 response occurred when the candidate omitted a job description. The test then supplied the description and obtained a résumé comparison.
 
-The 17 packaged UI assets were compared with the build output. The browser service worker and old companion APK are excluded. The English OCR data is explicitly decompressed at build time to preserve its filename and contents through Android packaging.
+The 17 packaged UI assets were compared with the build output. All 17 are byte-identical between 1.0 and 1.0.1. The backend, web regression and gallery results are from the 1.0 run. The packaged UI checks were repeated with the signed 1.0.1 APK. The update changes only Android startup and version metadata in the installed app. The browser service worker and old companion APK are excluded. The English OCR data is explicitly decompressed at build time to preserve its filename and contents through Android packaging.
 
 ## Reproduce the checks
 

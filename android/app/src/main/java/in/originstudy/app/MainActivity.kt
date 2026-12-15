@@ -173,10 +173,6 @@ class MainActivity : ComponentActivity() {
         WindowCompat.setDecorFitsSystemWindows(window,false)
         val root = FrameLayout(this)
         root.setBackgroundColor(Color.parseColor("#f7f8fc"))
-        WindowCompat.getInsetsController(window,root).apply {
-            isAppearanceLightStatusBars = true
-            isAppearanceLightNavigationBars = true
-        }
         ViewCompat.setOnApplyWindowInsetsListener(root) { view, insets ->
             val padding = insets.getInsets(WindowInsetsCompat.Type.systemBars() or
                 WindowInsetsCompat.Type.displayCutout() or WindowInsetsCompat.Type.ime())
@@ -187,6 +183,12 @@ class MainActivity : ComponentActivity() {
         web = WebView(this)
         root.addView(web, ViewGroup.LayoutParams(-1,-1))
         setContentView(root)
+        // API 35+ can leave the decor view uncreated until setContentView.
+        // Request the system bar controller only after the window has content.
+        WindowCompat.getInsetsController(window, root).apply {
+            isAppearanceLightStatusBars = true
+            isAppearanceLightNavigationBars = true
+        }
         web.setBackgroundColor(Color.parseColor("#f7f8fc"))
         web.settings.apply {
             javaScriptEnabled = true
