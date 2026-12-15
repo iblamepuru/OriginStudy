@@ -1,5 +1,4 @@
 # OriginStudy
-
 **Smart Education · iQOO Builders Cup · Android**
 
 A student predicts that doubling the period of a wave will double its frequency. The frequency actually halves. How can they see where their reasoning went wrong? OriginStudy lets them scan their working, hear the difference between pitch and volume, then try a new example. Their digital twin records the evidence. A teacher can see which prerequisite to revisit before the next class.
