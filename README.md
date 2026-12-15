@@ -1,9 +1,9 @@
 # OriginStudy
-**Smart Education · iQOO Builders Cup · Android**
+**Smart Education · Android**
 
 A student predicts that doubling the period of a wave will double its frequency. The frequency actually halves. How can they see where their reasoning went wrong? OriginStudy lets them scan their working, hear the difference between pitch and volume, then try a new example. Their digital twin records the evidence. A teacher can see which prerequisite to revisit before the next class.
 
-**[12-page PDF walkthrough](Judge-Guide.pdf)** · **[Install the signed APK](OriginStudy.apk)** · [Phone setup](#install-the-android-app) · [Demo in 90 seconds](#demo-in-90-seconds) · [Screenshot gallery](docs/GALLERY.md) · [Test results](docs/VERIFICATION.md)
+**[12-page PDF walkthrough](Judge-Guide.pdf)** · **[Install the signed APK](OriginStudy.apk)** · [Phone setup](#install-the-android-app) · [Screenshot gallery](docs/GALLERY.md) · [Test results](docs/VERIFICATION.md)
 
 | Student overview | Sound experiment | Class insights | Placement plan |
 |:---:|:---:|:---:|:---:|
@@ -15,19 +15,6 @@ OriginStudy is a **native Android app with a bundled React UI**. One install inc
 
 **Reviewing without a phone?** Open the [PDF guide](Judge-Guide.pdf) or [browse all 61 screenshots](docs/GALLERY.md). The main screenshots show the UI extracted from the APK in a mobile Chromium test with a simulated Android bridge and a real FastAPI test server. Additional examples come from the web regression tests of the same screens. These captures use fictional profiles and sample data. They do not establish hardware performance.
 
-## Demo in 90 seconds
-
-Once connected, start with **Ravi Kumar**, the preloaded student. The main demo works with built-in guidance, without a provider key.
-
-| Time | What to do | What to observe |
-|---|---|---|
-| 0–20 s | Tap **Open Pocket Lab** on the overview. Make a prediction and double the amplitude of the 220 Hz example. | The wave grows taller while the spacing between peaks stays the same. Use the generated tone in a noisy venue. |
-| 20–35 s | Tap **Try a new example**, answer, then open **My twin**. | Compare observed answers with the estimated recall and confidence. A small practice check can update the estimate without unlocking mastery. |
-| 35–55 s | Open **Notes & tests**. Paste the [biology notes](docs/samples/biology.txt), summarise and select **10 marks**. | A single source yields short notes, a memory aid, practice questions and an answer guide. |
-| 55–70 s | Tap the avatar → **New profile → Teacher → Start teaching → Teach It → Make card**. | The card explains the shortcut, when it fails and a five-minute class sequence. The teacher approves sharing. |
-| 70–90 s | Create an **Interview** profile. In **Coach**, open **HR & technical interview**, choose a round and start. | The candidate can listen, dictate or type. The three-question round provides practice feedback. |
-
-For a longer demo, pair a student and teacher with a class code. Give the student a two-question exit ticket and deliberately answer one question incorrectly with high confidence. Open **Class results** on the teacher profile, then **Daily recall** on the student's profile. The same mistake becomes a teaching prompt and a review opportunity.
 
 ## Install the Android app
 
@@ -167,4 +154,4 @@ The demo uses built-in retrieval, rubric checks and rules when no model is confi
 - Focus is a voluntary redirect for selected launchable apps. It does not block websites inside a permitted browser, prevent uninstall or guarantee enforcement on every Android build. Reminders are inexact and may be delayed by battery management.
 - Historical evaluation notes and older feature guides describe earlier builds. Use [Android setup](docs/ANDROID.md) and [current test results](docs/VERIFICATION.md) for this ZIP.
 
-[MIT licence](LICENSE) · [Third-party components](LICENSES.md) · [iQOO Builders Cup](https://iqoobuilderscup.reskilll.com/)
+[MIT licence](LICENSE) · [Third-party components](LICENSES.md)
