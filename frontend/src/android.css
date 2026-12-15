@@ -1,0 +1,131 @@
+.origin-android button,
+.origin-android .btn,
+.origin-android .fo button,
+.origin-android .menu-row,
+.origin-android .lang,
+.origin-android .circle {
+  min-height: 44px;
+}
+.origin-android button,
+.origin-android .lang {
+  min-width: 44px;
+}
+.origin-android .mobile-connect {
+  max-width: 500px;
+  margin: auto;
+  padding: 22px 18px 34px;
+  display: grid;
+  gap: 18px;
+  color: #1b1b32;
+}
+.mobile-connect header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font:
+    800 22px Manrope,
+    sans-serif;
+  letter-spacing: -0.8px;
+}
+.mobile-connect section {
+  display: grid;
+  gap: 16px;
+  background: white;
+  border: 1px solid #e5e4f1;
+  border-radius: 22px;
+  padding: 24px 20px;
+  overflow-wrap: anywhere;
+}
+.mobile-connect section > svg {
+  color: #6244e7;
+}
+.mobile-connect p,
+.mobile-connect small {
+  color: #61647c;
+  margin: 0;
+  line-height: 1.55;
+}
+.mobile-connect small {
+  font-size: 14px;
+}
+.mobile-connect .field input {
+  font-size: 16px;
+}
+.mobile-connect .mobile-state {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #9f4311;
+}
+.mobile-connect .mobile-state svg {
+  flex-shrink: 0;
+}
+.mobile-connect .pass {
+  color: #107454;
+}
+.origin-android .mobile-connect button,
+.origin-android .mobile-connect a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+.origin-android .activity {
+  min-width: 0;
+}
+.origin-android .months,
+.origin-android .calendar {
+  grid-template-columns: repeat(5, 44px);
+  justify-content: space-between;
+  gap: 4px;
+}
+.origin-android .calendar button {
+  max-height: 44px;
+}
+@media (max-width: 420px) {
+  .origin-android .top .actions {
+    gap: 1px;
+  }
+  .origin-android .wrap-inner {
+    max-width: calc(100% - 16px);
+    gap: 2px;
+  }
+  .origin-android .top .brand {
+    font-size: 18px;
+    gap: 4px;
+  }
+  .origin-android .top .brand img {
+    width: 27px;
+    height: 27px;
+  }
+}
+@media (max-width: 375px) {
+  .origin-android .top .brand {
+    font-size: 16px;
+    gap: 2px;
+  }
+  .origin-android .top .brand img {
+    width: 23px;
+  }
+  .origin-android .top .os-launch {
+    padding-inline: 5px;
+  }
+}
+
+.origin-android .fo-scroll {
+  height: clamp(120px, calc(100dvh - 525px), 380px);
+}
+.origin-android .fo-app {
+  min-height: 52px;
+}
+.origin-android .menu-row[aria-label="Server"] {
+  display: flex;
+  align-items: center;
+  background: white;
+  gap: 12px;
+  border: 1px solid #e6e6ef;
+  border-radius: 16px;
+  text-align: left;
+  padding: 14px;
+  color: #4936b4;
+}

@@ -1,0 +1,97 @@
+
+> test
+> node flows.cjs && node lab.cjs && node roles.cjs && node library.cjs && node chat.cjs && node advisor.cjs && node studio.cjs && node focus.cjs
+
+Screenshots /dev/shm/originstudy-vezyGr/
+ocr Frequency = 500 Hz
+Amplitude =5V
+Frequency = 1000 Hz
+step checked
+saved
+tutor
+lecture
+hindi
+teacher
+interview
+school
+all passed
+Screenshots /dev/shm/originstudy-E9OR2p/
+pitch 330 Hz
+Amplitude 25%
+results Pitch & volume
+2026-12-15 · Microphone
+Prediction · Missed
+New example · Correct
+Estimated knowledge
+87%
+Before
+55%
+Prediction
+84%
+New example
+Based on 6 observations · medium confidence. Course mastery is unchanged.
+Frequency and amplitude · 2026-12-16
+Try a fresh quiz without the graph
+offline check passed
+denied microphone check passed
+PASS
+/dev/shm/roles-RLkbzx
+Recall coach Study notes
+Recall, feedback, reload, results, calendar and twin passed
+Worksheet, submission, breakdown and close passed
+Drill source Practice rubric
+Mock panel and per-skill history passed
+/dev/shm/study-library-SNViGK
+{ model: null, source: 'pack', elapsed_ms: 1 } During photosynthesis, plants use light energy to make sugars from carbon dioxide and water. Chlorophyll in chloroplasts absorbs light.
+PASS
+/dev/shm/chat-jaORO0
+student 0 Built-in guidance
+0.0 s During photosynthesis, plants use light energy to make sugars from carbon dioxide and water. Chlorophyll in chloroplasts absorbs light. Oxygen released during photosynthesis comes from splitting water. Carbon dioxide enters leaves through tiny pores called stomata.
+A leaf with closed stomata loses less water, but it also takes in less carbon dioxide. Even in bright light this can slow sugar production.
+student 1 Built-in guidance
+0.0 s Oxygen released during photosynthesis comes from splitting water.
+Destination Study library
+Cancellation and profile reset passed
+teacher 0 Built-in guidance
+0.0 s Latest answered exit ticket · Reteach Photosynthesis. Photosynthesis. Question 1 · 1 of 1 incorrect · 1 marked confident and incorrect · 0 unsure but correct. Most common wrong choice: Haemoglobin. Correct answer: Chlorophyll.
+
+Chlorophyll is the green pigment in chloroplasts.
+teacher 1 Built-in guidance
+0.0 s Explain this idea. During photosynthesis, plants use light energy to make sugars from carbon dioxide and water. Chlorophyll in chloroplasts absorbs light. Oxygen released during photosynthesis comes from splitting water. Carbon dioxide enters leaves through tiny pores called stomata.
+
+Ask pairs to discuss “Which pigment absorbs light for photosynthesis?” and justify their answer.
+
+Teacher key: Chlorophyll. Chlorophyll is the green pigment in chloroplasts.
+Destination Class follow-up
+interview 0 Built-in guidance
+0.0 s Explain the difference between a list and a tuple in Python, and when you would use each.
+interview 1 Built-in guidance
+0.0 s Use a tuple for fixed records (and as dictionary keys); use a list for collections that grow or change.
+
+Why can a tuple be a dictionary key but a list cannot?
+Destination Answer workshop
+Chat passed for all three roles
+/dev/shm/advisor-mX9kkM
+student-advice Built-in guidance
+Model fallback · 0.0 s
+viva Built-in guidance
+Model fallback · 0.0 s
+viva-second Built-in guidance
+Model fallback · 0.0 s
+teacher-advice Built-in guidance
+Model fallback · 0.0 s
+lesson-plan Built-in guidance
+Model fallback · 0.0 s
+interview-advice Built-in guidance
+Model fallback · 0.0 s
+first-draft Built-in guidance
+Model fallback · 0.0 s
+revision Built-in guidance
+Model fallback · 0.0 s
+All roles passed
+/dev/shm/studio-JzVdN7
+Notes, 100-mark paper, timetable and calendar passed
+Teacher assignment, student submission, teacher review and returned grade passed
+Skills, rating, live countdown and both three-question interviews passed
+/dev/shm/focus-dOkNza
+Mobile focus flows and local APK UI passed

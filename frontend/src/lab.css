@@ -1,0 +1,286 @@
+.lab {
+  margin: 0 auto;
+  padding-bottom: 12px;
+  max-width: 640px;
+}
+.lab-run,
+.trial-result,
+.lab-learning,
+.lab-next {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.lab-run {
+  padding: 24px 28px 30px;
+  border: 1px solid var(--line);
+  border-radius: 0 0 20px 20px;
+  background: white;
+}
+.lab-tabs,
+.lab-progress,
+.lab-progress li,
+.sound-controls,
+.trial-outcomes,
+.trial-outcomes span {
+  display: flex;
+  align-items: center;
+}
+.lab-tabs {
+  background: #ebeaf6;
+  border-radius: 18px 18px 0 0;
+  padding: 5px 5px 0;
+}
+.lab-tabs button {
+  flex: 1;
+  min-height: 48px;
+  color: #494862;
+  font-weight: 650;
+}
+.lab-tabs button[aria-pressed="true"] {
+  color: #573bd1;
+  background: white;
+  border-radius: 14px 14px 0 0;
+}
+.lab-progress {
+  margin: 0 0 4px;
+  padding: 0;
+  justify-content: space-between;
+  list-style: none;
+  font-size: 13px;
+  color: #6c6a83;
+  gap: 5px;
+}
+.lab-progress li {
+  gap: 6px;
+  line-height: 1.2;
+}
+.lab-progress span,
+.lab-choices span {
+  display: grid;
+  place-items: center;
+  background: #f2f1f8;
+  border-radius: 50%;
+  width: 25px;
+  height: 25px;
+  font-weight: 650;
+}
+.lab-progress .past span {
+  background: #dcf8f0;
+  color: #15795b;
+}
+.lab-progress li[aria-current] {
+  color: #4c32bf;
+  font-weight: 700;
+}
+.lab-progress [aria-current] span {
+  color: white;
+  background: var(--primary);
+}
+.instrument {
+  background: #231d55;
+  color: white;
+  border-radius: 15px;
+  overflow: hidden;
+  padding: 15px 0 12px;
+  font-variant-numeric: tabular-nums;
+}
+.instrument svg {
+  width: 100%;
+  height: clamp(115px, 22vw, 175px);
+  display: block;
+  margin: 8px 0;
+}
+.scope-readings,
+.scope-caption {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 5px;
+  padding: 0 18px;
+  font-size: 14px;
+}
+.scope-readings strong {
+  font-size: 27px;
+  color: #75f6de;
+  letter-spacing: -0.5px;
+}
+.scope-caption {
+  font-size: 13px;
+  color: #e4dfff;
+}
+.scope-caption span + span {
+  color: #ffd7a2;
+}
+.sound-controls,
+.trial-outcomes {
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.sound-controls .btn {
+  flex: 1;
+  line-height: 1.25;
+  white-space: nowrap;
+}
+.lab .lab-help {
+  font-size: 13px;
+  color: #595a71;
+  margin: -5px 0 2px;
+}
+.lab-run h2 {
+  line-height: 1.42;
+  letter-spacing: -0.45px;
+  font-size: 20px;
+}
+.lab-choices {
+  display: grid;
+  gap: 9px;
+}
+.lab-choices button {
+  width: 100%;
+  border-radius: 11px;
+  border: 1px solid #dfdeec;
+  padding: 12px 14px;
+  justify-content: flex-start;
+  gap: 14px;
+  font-weight: 580;
+  text-align: left;
+}
+.lab-choices svg {
+  margin-left: auto;
+  color: #66697d;
+}
+.lab-choices span {
+  font-size: 13px;
+}
+.lab-choices button:hover {
+  border-color: #795df0;
+  background: #f7f5ff;
+}
+.lab label {
+  font-size: 15px;
+  font-weight: 650;
+}
+.lab label b {
+  float: right;
+  color: var(--primary);
+}
+.lab input[type="range"] {
+  height: 35px;
+}
+.lab-next,
+.lab-learning {
+  color: #244c46;
+  background: #e6f8f3;
+  border-radius: 12px;
+  padding: 16px;
+  gap: 5px;
+}
+.trial-outcomes {
+  font-size: 13px;
+  color: #4e5265;
+}
+.trial-outcomes span {
+  gap: 6px;
+}
+.trial-result small {
+  color: #595c76;
+}
+.trial-result {
+  border-top: 1px solid var(--line);
+  padding-top: 16px;
+}
+.trial-result strong {
+  font-size: 21px;
+  font-variant-numeric: tabular-nums;
+  color: #6244e7;
+}
+.lab-next {
+  background: #f1eeff;
+  color: #3d347d;
+}
+.reader:has(.lab) {
+  max-width: 640px;
+}
+@media (max-width: 560px) {
+  .lab-run {
+    padding: 17px 14px;
+    gap: 14px;
+  }
+  .lab-tabs button {
+    font-size: 14px;
+  }
+  .lab-run h2 {
+    font-size: 17px;
+  }
+  .lab-progress {
+    font-size: 11px;
+    gap: 1px;
+  }
+  .lab-progress li {
+    gap: 4px;
+  }
+  .lab-progress span {
+    width: 18px;
+    height: 18px;
+    font-size: 10px;
+  }
+  .scope-caption,
+  .scope-readings {
+    padding: 0 12px;
+    font-size: 12px;
+  }
+  .sound-controls .btn {
+    padding: 10px 4px;
+    font-size: 13px;
+    gap: 4px;
+  }
+  .sound-controls {
+    gap: 6px;
+  }
+  .trial-result .row {
+    flex-wrap: wrap;
+  }
+  .instrument {
+    padding-top: 9px;
+  }
+  .instrument svg {
+    margin: 2px 0 8px;
+  }
+  .lab-run .lab-help {
+    font-size: 12px;
+  }
+  .lab-choices button {
+    padding: 10px;
+  }
+}
+@media (max-width: 370px) {
+  .lab-progress li {
+    flex-direction: column;
+  }
+  .sound-controls .btn {
+    white-space: normal;
+  }
+  .lab-tabs svg {
+    display: none;
+  }
+}
+.trial-stages {
+  display: flex;
+  margin-top: 10px;
+  padding: 10px 0;
+  background: #f6f7fd;
+  border-radius: 12px;
+}
+.trial-stages > div {
+  flex: 1;
+  text-align: center;
+  display: grid;
+  align-content: start;
+}
+.trial-stages > div + div {
+  border-left: 1px solid #dfdfef;
+}
+.trial-stages small {
+  font-size: 12px;
+}

@@ -1,0 +1,2101 @@
+{
+  "track": "library",
+  "version": "1.0.0",
+  "subjects": [
+    {
+      "id": "cs",
+      "title": "Computer science",
+      "area": "Engineering",
+      "resource": "CS50 · Harvard",
+      "url": "https://cs50.harvard.edu/x/"
+    },
+    {
+      "id": "ai",
+      "title": "AI and data science",
+      "area": "Engineering",
+      "resource": "Google · Machine Learning Crash Course",
+      "url": "https://developers.google.com/machine-learning/crash-course"
+    },
+    {
+      "id": "ee",
+      "title": "Electrical engineering",
+      "area": "Engineering",
+      "resource": "MIT · Circuits and Electronics",
+      "url": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/"
+    },
+    {
+      "id": "me",
+      "title": "Mechanical engineering",
+      "area": "Engineering",
+      "resource": "MIT · Engineering Dynamics",
+      "url": "https://ocw.mit.edu/courses/2-003sc-engineering-dynamics-fall-2011/"
+    },
+    {
+      "id": "ce",
+      "title": "Civil engineering",
+      "area": "Engineering",
+      "resource": "NPTEL · Engineering courses",
+      "url": "https://nptel.ac.in/courses"
+    },
+    {
+      "id": "math",
+      "title": "Mathematics",
+      "area": "Science & maths",
+      "resource": "OpenStax · Algebra and Trigonometry",
+      "url": "https://openstax.org/details/books/algebra-and-trigonometry-2e"
+    },
+    {
+      "id": "physics",
+      "title": "Physics",
+      "area": "Science & maths",
+      "resource": "OpenStax · College Physics",
+      "url": "https://openstax.org/details/books/college-physics-2e"
+    },
+    {
+      "id": "chem",
+      "title": "Chemistry",
+      "area": "Science & maths",
+      "resource": "OpenStax · Chemistry",
+      "url": "https://openstax.org/details/books/chemistry-2e"
+    },
+    {
+      "id": "bio",
+      "title": "Biology",
+      "area": "Science & maths",
+      "resource": "OpenStax · Biology",
+      "url": "https://openstax.org/details/books/biology-2e"
+    },
+    {
+      "id": "quant",
+      "title": "Quantitative aptitude",
+      "area": "Exam skills",
+      "resource": "OpenStax · Prealgebra",
+      "url": "https://openstax.org/details/books/prealgebra-2e"
+    },
+    {
+      "id": "logic",
+      "title": "Logical reasoning",
+      "area": "Exam skills",
+      "resource": "Khan Academy · Maths",
+      "url": "https://www.khanacademy.org/math"
+    },
+    {
+      "id": "english",
+      "title": "English",
+      "area": "Exam skills",
+      "resource": "Khan Academy · Grammar",
+      "url": "https://www.khanacademy.org/humanities/grammar"
+    },
+    {
+      "id": "history",
+      "title": "Indian history",
+      "area": "Social studies",
+      "resource": "Khan Academy · Early Indian civilizations",
+      "url": "https://www.khanacademy.org/humanities/world-history/ancient-medieval/early-indian-civilizations"
+    },
+    {
+      "id": "civics",
+      "title": "Indian polity",
+      "area": "Social studies",
+      "resource": "Legislative Department · Constitution of India",
+      "url": "https://legislative.gov.in/constitution-of-india/"
+    },
+    {
+      "id": "geo",
+      "title": "Geography",
+      "area": "Social studies",
+      "resource": "National Geographic · Monsoon",
+      "url": "https://education.nationalgeographic.org/resource/monsoon/"
+    },
+    {
+      "id": "eco",
+      "title": "Economics",
+      "area": "Commerce",
+      "resource": "OpenStax · Principles of Economics",
+      "url": "https://openstax.org/details/books/principles-economics-3e"
+    },
+    {
+      "id": "accounts",
+      "title": "Accountancy",
+      "area": "Commerce",
+      "resource": "OpenStax · Financial Accounting",
+      "url": "https://openstax.org/details/books/principles-financial-accounting"
+    },
+    {
+      "id": "basics",
+      "title": "Primary maths",
+      "area": "School basics",
+      "resource": "Khan Academy · Arithmetic",
+      "url": "https://www.khanacademy.org/math/arithmetic"
+    },
+    {
+      "id": "evs",
+      "title": "Environmental studies",
+      "area": "School basics",
+      "resource": "DIKSHA · School learning",
+      "url": "https://diksha.gov.in/"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "binary_search",
+      "subject": "cs",
+      "title": "Binary search",
+      "terms": [
+        "binary search",
+        "binary searching",
+        "sorted array",
+        "द्विआधारी खोज",
+        "बाइनरी सर्च",
+        "இருமத் தேடல்"
+      ],
+      "prompt": "Why does binary search need sorted data?",
+      "lesson": "Binary search finds a target in a sorted array. Compare the middle value with the target. If the target is smaller, discard the larger half including the midpoint. Reverse the rule for a larger target. Sorting makes each discard safe. Halving the remaining range gives O(log n) worst-case time with direct indexing.",
+      "example": "Find 14 in [2, 5, 9, 14, 20]. Start at 9. Only [14, 20] remains, and its lower midpoint is 14.",
+      "questions": [
+        {
+          "id": "binary_search_1",
+          "q": "Which condition makes the usual binary search safe?",
+          "options": [
+            "Sorted values",
+            "Distinct values",
+            "An even length",
+            "Positive numbers"
+          ],
+          "difficulty": 1,
+          "answer": 0,
+          "why": "Ordering lets one comparison rule out a whole side.",
+          "tag": "binary_search"
+        },
+        {
+          "id": "binary_search_2",
+          "q": "A search range of 64 positions halves three times. How many remain?",
+          "options": [
+            "8",
+            "16",
+            "4",
+            "32"
+          ],
+          "difficulty": 2,
+          "answer": 0,
+          "why": "64 → 32 → 16 → 8.",
+          "tag": "binary_search"
+        }
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "stack_queue",
+      "subject": "cs",
+      "title": "Stacks and queues",
+      "terms": [
+        "stack",
+        "queue",
+        "fifo",
+        "lifo",
+        "स्टैक",
+        "क्यू",
+        "data structures"
+      ],
+      "prompt": "When should I use a stack instead of a queue?",
+      "lesson": "A stack removes the latest item first (LIFO). Push adds an item to the top and pop removes it. A queue removes the earliest item first (FIFO). Enqueue at the rear and dequeue at the front. The order of removal determines which structure fits the task.",
+      "example": "Undo undoes the most recent edit, like a stack. A printer that processes jobs in arrival order behaves like a queue.",
+      "questions": [
+        {
+          "id": "stack_queue_1",
+          "q": "Which structure suits a first-come ticket line?",
+          "options": [
+            "Stack",
+            "Binary tree",
+            "Queue",
+            "Set"
+          ],
+          "difficulty": 1,
+          "answer": 2,
+          "why": "The first person to arrive should leave first.",
+          "tag": "stack_queue"
+        },
+        {
+          "id": "stack_queue_2",
+          "q": "Push A, then B. Pop once, push C, then pop again. What comes out last?",
+          "options": [
+            "C",
+            "A",
+            "B",
+            "Nothing"
+          ],
+          "difficulty": 2,
+          "answer": 0,
+          "why": "The first pop removes B. C then sits on top of A.",
+          "tag": "stack_queue"
+        }
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "db_keys",
+      "subject": "cs",
+      "title": "Database keys",
+      "terms": [
+        "primary key",
+        "foreign key",
+        "database",
+        "dbms",
+        "sql",
+        "डेटाबेस"
+      ],
+      "prompt": "What is the difference between a primary key and a foreign key?",
+      "lesson": "A relational database stores records in rows. A primary key uniquely identifies each row and cannot contain nulls. A foreign key references a unique key in a related table, so its non-null values must have a match. Many rows may reference one parent.",
+      "example": "In Students, student_id is the primary key. In Enrolments, student_id is a foreign key. The same student can enrol in several courses.",
+      "questions": [
+        {
+          "id": "db_keys_1",
+          "q": "What uniquely identifies a row in a table?",
+          "options": [
+            "File size",
+            "Row colour",
+            "Primary key",
+            "Table name"
+          ],
+          "difficulty": 1,
+          "answer": 2,
+          "why": "A primary key is unique and non-null.",
+          "tag": "db_keys"
+        },
+        {
+          "id": "db_keys_2",
+          "q": "A student takes four courses. How often can their ID appear as a foreign key in Enrolments?",
+          "options": [
+            "Never",
+            "Only once",
+            "Four times",
+            "At most twice"
+          ],
+          "difficulty": 2,
+          "answer": 2,
+          "why": "Foreign keys may repeat across different enrolments.",
+          "tag": "db_keys"
+        }
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "overfit",
+      "subject": "ai",
+      "title": "Training and overfitting",
+      "terms": [
+        "overfitting",
+        "overfit",
+        "training data",
+        "validation set",
+        "machine learning",
+        "मशीन लर्निंग"
+      ],
+      "prompt": "How can I recognise overfitting?",
+      "lesson": "Machine learning fits patterns using training data. A validation set guides model choices. Keep test examples separate for the final evaluation. Overfitting happens when a model learns training-specific details that do not generalise. Simpler models and representative data can help.",
+      "example": "A classifier scores 99% on training images and 65% on unseen images. The gap suggests overfitting. Check that the datasets are comparable before drawing a conclusion.",
+      "questions": [
+        {
+          "id": "overfit_1",
+          "q": "Which split should guide hyperparameter choices?",
+          "options": [
+            "Only duplicate rows",
+            "Every split combined",
+            "Validation",
+            "Final test"
+          ],
+          "difficulty": 1,
+          "answer": 2,
+          "why": "Keep the test split independent of model choices.",
+          "tag": "overfit"
+        },
+        {
+          "id": "overfit_2",
+          "q": "Training error falls while validation error rises. What is a likely explanation?",
+          "options": [
+            "An empty training set",
+            "Perfect generalisation",
+            "No training",
+            "Overfitting"
+          ],
+          "difficulty": 2,
+          "answer": 3,
+          "why": "The extra fit is helping training examples but hurting unseen ones.",
+          "tag": "overfit"
+        }
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "precision",
+      "subject": "ai",
+      "title": "Precision and recall",
+      "terms": [
+        "precision",
+        "recall metric",
+        "false positives",
+        "false negatives",
+        "confusion matrix"
+      ],
+      "prompt": "How are precision and recall calculated?",
+      "lesson": "Precision measures the fraction of positive predictions that were correct. Recall measures the fraction of actual positives that were detected. False positives reduce precision. Missed positives reduce recall.",
+      "example": "A spam filter flags 10 messages. Eight are spam and two are genuine. There are 16 spam messages in all. Precision is 8/10 or 80%. Recall is 8/16 or 50%.",
+      "questions": [
+        {
+          "id": "precision_1",
+          "q": "Which error directly lowers precision when true positives stay fixed?",
+          "options": [
+            "More true negatives",
+            "More false positives",
+            "Fewer false positives",
+            "Fewer true negatives"
+          ],
+          "difficulty": 1,
+          "answer": 1,
+          "why": "Precision divides true positives by all predicted positives.",
+          "tag": "precision"
+        },
+        {
+          "id": "precision_2",
+          "q": "A system finds 15 of 20 actual positives. What is recall?",
+          "options": [
+            "15%",
+            "5%",
+            "80%",
+            "75%"
+          ],
+          "difficulty": 2,
+          "answer": 3,
+          "why": "Recall is 15 divided by 20.",
+          "tag": "precision"
+        }
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "ohm",
+      "subject": "ee",
+      "title": "Ohm’s law",
+      "terms": [
+        "ohm",
+        "ohms law",
+        "ohm's law",
+        "resistance",
+        "voltage",
+        "ओम का नियम",
+        "प्रतिरोध",
+        "ஓம் விதி"
+      ],
+      "prompt": "How does resistance affect current?",
+      "lesson": "For an ohmic resistor at constant temperature, voltage V equals current I multiplied by resistance R. Voltage is measured in volts, current in amperes and resistance in ohms. At fixed voltage, doubling resistance halves current.",
+      "example": "A 12 V source across 6 Ω gives I = 12/6 = 2 A. Replacing the resistor with 12 Ω reduces the current to 1 A.",
+      "questions": [
+        {
+          "id": "ohm_1",
+          "q": "What is the unit of resistance?",
+          "options": [
+            "Volt",
+            "Watt",
+            "Ampere",
+            "Ohm"
+          ],
+          "difficulty": 1,
+          "answer": 3,
+          "why": "Resistance is measured in ohms, written Ω.",
+          "tag": "ohm"
+        },
+        {
+          "id": "ohm_2",
+          "q": "A 20 Ω resistor carries 0.3 A. Find the voltage.",
+          "options": [
+            "0.015 V",
+            "60 V",
+            "20.3 V",
+            "6 V"
+          ],
+          "difficulty": 2,
+          "answer": 3,
+          "why": "V = IR = 0.3 × 20 = 6 V.",
+          "tag": "ohm"
+        }
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "resistors",
+      "subject": "ee",
+      "title": "Series and parallel circuits",
+      "terms": [
+        "series circuit",
+        "parallel circuit",
+        "resistors",
+        "equivalent resistance",
+        "समानांतर परिपथ",
+        "parallel resistance",
+        "series resistance"
+      ],
+      "prompt": "Why is parallel resistance smaller?",
+      "lesson": "Series resistors share a current and their resistances add. Parallel branches share a voltage. Their conductances add, so 1/R = 1/R₁ + 1/R₂ for two branches. An extra conducting path lowers equivalent resistance.",
+      "example": "Two 6 Ω resistors give 12 Ω in series. In parallel they give 3 Ω because two identical paths carry twice the current at the same voltage.",
+      "questions": [
+        {
+          "id": "resistors_1",
+          "q": "What is common across parallel branches?",
+          "options": [
+            "Resistance",
+            "Power",
+            "Voltage",
+            "Current in every branch"
+          ],
+          "difficulty": 1,
+          "answer": 2,
+          "why": "Each branch joins the same two nodes.",
+          "tag": "resistors"
+        },
+        {
+          "id": "resistors_2",
+          "q": "Find the parallel equivalent of 3 Ω and 6 Ω.",
+          "options": [
+            "4.5 Ω",
+            "2 Ω",
+            "3 Ω",
+            "9 Ω"
+          ],
+          "difficulty": 2,
+          "answer": 1,
+          "why": "1/R = 1/3 + 1/6 = 1/2.",
+          "tag": "resistors"
+        }
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "torque",
+      "subject": "me",
+      "title": "Torque and levers",
+      "terms": [
+        "torque",
+        "lever arm",
+        "moment of force",
+        "बल आघूर्ण",
+        "spanner",
+        "turning effect"
+      ],
+      "prompt": "Why does a longer spanner help?",
+      "lesson": "Torque measures the turning effect of a force about a pivot. Its magnitude equals force times the perpendicular distance from the pivot to the line of action. A force directed through the pivot produces zero torque.",
+      "example": "A 10 N force at right angles to a 0.3 m spanner gives 3 N·m. Doubling the length gives the same torque with half the force.",
+      "questions": [
+        {
+          "id": "torque_1",
+          "q": "A force passes through the pivot. What is its torque?",
+          "options": [
+            "Zero",
+            "Equal to the force",
+            "Always negative",
+            "Infinite"
+          ],
+          "difficulty": 1,
+          "answer": 0,
+          "why": "The perpendicular distance is zero.",
+          "tag": "torque"
+        },
+        {
+          "id": "torque_2",
+          "q": "Apply 40 N perpendicular to a handle 25 cm long. Find the torque.",
+          "options": [
+            "1000 N·m",
+            "1.6 N·m",
+            "10 N·m",
+            "160 N·m"
+          ],
+          "difficulty": 2,
+          "answer": 2,
+          "why": "Convert 25 cm to 0.25 m and multiply by 40.",
+          "tag": "torque"
+        }
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "thermo",
+      "subject": "me",
+      "title": "First law of thermodynamics",
+      "terms": [
+        "thermodynamics",
+        "internal energy",
+        "first law of thermodynamics",
+        "ऊष्मागतिकी",
+        "closed system"
+      ],
+      "prompt": "What happens to energy when a gas does work?",
+      "lesson": "For a closed system with negligible changes in bulk motion and height, ΔU = Q − W. Here heat entering the system is positive and work done by the system is positive. Internal energy rises when heat added exceeds work done.",
+      "example": "A gas receives 500 J and does 180 J of work. Its internal energy rises by 320 J. Over a complete cycle the change in internal energy is zero.",
+      "questions": [
+        {
+          "id": "thermo_1",
+          "q": "Which quantity returns to its initial value over a complete cycle?",
+          "options": [
+            "Work done must be zero",
+            "Total heat transferred must be zero",
+            "Internal energy",
+            "Elapsed time"
+          ],
+          "difficulty": 1,
+          "answer": 2,
+          "why": "Internal energy depends on the state of the system.",
+          "tag": "thermo"
+        },
+        {
+          "id": "thermo_2",
+          "q": "An insulated gas does 70 J of work. Find ΔU.",
+          "options": [
+            "0 J",
+            "−70 J",
+            "70 J",
+            "140 J"
+          ],
+          "difficulty": 2,
+          "answer": 1,
+          "why": "With Q = 0, ΔU = 0 − 70 J.",
+          "tag": "thermo"
+        }
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "stress",
+      "subject": "ce",
+      "title": "Stress and strain",
+      "terms": [
+        "normal stress",
+        "strain",
+        "young's modulus",
+        "tensile stress",
+        "stress and strain",
+        "यंग मापांक"
+      ],
+      "prompt": "How do stress and strain differ?",
+      "lesson": "Average axial stress is axial force divided by original cross-sectional area. Engineering strain is change in length divided by original length and has no unit. In the linear elastic range, Young’s modulus equals stress divided by strain.",
+      "example": "A 2 m bar stretches by 1 mm. Express both lengths in millimetres. The strain is 1/2000 = 0.0005.",
+      "questions": [
+        {
+          "id": "stress_1",
+          "q": "Which quantity has no unit?",
+          "options": [
+            "Strain",
+            "Stress",
+            "Modulus",
+            "Force"
+          ],
+          "difficulty": 1,
+          "answer": 0,
+          "why": "Strain is a ratio of lengths.",
+          "tag": "stress"
+        },
+        {
+          "id": "stress_2",
+          "q": "A 1000 N load acts on 100 mm². Find the average axial stress.",
+          "options": [
+            "10 MPa",
+            "1000 MPa",
+            "100 MPa",
+            "0.1 MPa"
+          ],
+          "difficulty": 2,
+          "answer": 0,
+          "why": "1000/100 = 10 N/mm², equal to 10 MPa.",
+          "tag": "stress"
+        }
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "beams",
+      "subject": "ce",
+      "title": "Beam reactions",
+      "terms": [
+        "beam reactions",
+        "simply supported beam",
+        "static equilibrium",
+        "point load"
+      ],
+      "prompt": "How do supports share a point load?",
+      "lesson": "A stationary beam in planar equilibrium has zero net force and zero net moment. For a simply supported beam, taking moments about one end removes that support reaction from the equation. Assume the beam’s own weight is negligible in these examples.",
+      "example": "A central 12 kN point load on a symmetric span produces equal vertical reactions of 6 kN. Moving the load toward one end increases the reaction there.",
+      "questions": [
+        {
+          "id": "beams_1",
+          "q": "What must the sum of moments be in static equilibrium?",
+          "options": [
+            "The beam length",
+            "One",
+            "The total mass",
+            "Zero"
+          ],
+          "difficulty": 1,
+          "answer": 3,
+          "why": "Otherwise the beam would have angular acceleration.",
+          "tag": "beams"
+        },
+        {
+          "id": "beams_2",
+          "q": "A 9 kN load is 2 m from the left end of a 6 m span. Find the right reaction.",
+          "options": [
+            "3 kN",
+            "6 kN",
+            "9 kN",
+            "4.5 kN"
+          ],
+          "difficulty": 2,
+          "answer": 0,
+          "why": "Taking moments about the left end gives 6R = 9 × 2.",
+          "tag": "beams"
+        }
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "algebra",
+      "subject": "math",
+      "title": "Linear equations",
+      "terms": [
+        "linear equation",
+        "algebra",
+        "solve for x",
+        "बीजगणित",
+        "समीकरण",
+        "சமன்பாடு"
+      ],
+      "prompt": "How do I solve a linear equation?",
+      "lesson": "An equation says two expressions have the same value. Keep the equality true by performing the same operation on both sides. Undo addition or subtraction first, then divide by the nonzero coefficient. Substitute the result into the original equation to check it.",
+      "example": "To solve 3x + 4 = 19, subtract 4 from both sides. Divide 3x = 15 by 3. Check x = 5 by calculating 3 × 5 + 4 = 19.",
+      "questions": [
+        {
+          "id": "algebra_1",
+          "q": "Which step preserves an equality?",
+          "options": [
+            "Square only the right",
+            "Add 2 only on the left",
+            "Subtract 3 on both sides",
+            "Double one side"
+          ],
+          "difficulty": 1,
+          "answer": 2,
+          "why": "The same subtraction preserves the balance.",
+          "tag": "algebra"
+        },
+        {
+          "id": "algebra_2",
+          "q": "Solve 4x − 7 = 13.",
+          "options": [
+            "1.5",
+            "5",
+            "6",
+            "20"
+          ],
+          "difficulty": 2,
+          "answer": 1,
+          "why": "Add 7, then divide 20 by 4.",
+          "tag": "algebra"
+        }
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "probability",
+      "subject": "math",
+      "title": "Probability",
+      "terms": [
+        "probability",
+        "equally likely",
+        "प्रायिकता",
+        "संभाव्यता",
+        "நிகழ்தகவு",
+        "fair die"
+      ],
+      "prompt": "How do I find the probability of an event?",
+      "lesson": "For equally likely outcomes, probability is the number of favourable outcomes divided by all possible outcomes. Values range from zero to one. The probability of an event not happening is one minus its probability. Independent events have a joint probability equal to the product.",
+      "example": "A fair die has three even faces out of six. The probability of an even result is 1/2. Two independent even results have probability 1/2 × 1/2 = 1/4.",
+      "questions": [
+        {
+          "id": "probability_1",
+          "q": "What is the probability of an impossible event?",
+          "options": [
+            "−1",
+            "0",
+            "1",
+            "1/2"
+          ],
+          "difficulty": 1,
+          "answer": 1,
+          "why": "An impossible event has no favourable outcome.",
+          "tag": "probability"
+        },
+        {
+          "id": "probability_2",
+          "q": "A bag holds 3 red and 5 blue balls. Pick one uniformly. What is the probability of blue?",
+          "options": [
+            "5/8",
+            "3/8",
+            "5/3",
+            "1/5"
+          ],
+          "difficulty": 2,
+          "answer": 0,
+          "why": "Five of the eight balls are blue.",
+          "tag": "probability"
+        }
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "derivative",
+      "subject": "math",
+      "title": "Differentiation",
+      "terms": [
+        "derivative",
+        "differentiation",
+        "calculus",
+        "power rule",
+        "अवकलन",
+        "வகையீடு",
+        "differentiate"
+      ],
+      "prompt": "What does a derivative represent?",
+      "lesson": "A derivative measures instantaneous rate of change. On a graph it gives the slope of the tangent. For a positive integer n, the derivative of xⁿ is n times x raised to n − 1. The derivative of a constant is zero.",
+      "example": "If distance is s(t) = 3t² + 2 metres, velocity is 6t metres per second. At t = 2 seconds the velocity is 12 m/s.",
+      "questions": [
+        {
+          "id": "derivative_1",
+          "q": "What does the first derivative of position with respect to time give?",
+          "options": [
+            "Acceleration",
+            "Energy",
+            "Velocity",
+            "Mass"
+          ],
+          "difficulty": 1,
+          "answer": 2,
+          "why": "Velocity is the instantaneous change of position with time.",
+          "tag": "derivative"
+        },
+        {
+          "id": "derivative_2",
+          "q": "Differentiate 2x³ + 5.",
+          "options": [
+            "2x²",
+            "6x²",
+            "3x²",
+            "6x³ + 5"
+          ],
+          "difficulty": 2,
+          "answer": 1,
+          "why": "Multiply by 3 and reduce the power to 2. The constant drops out.",
+          "tag": "derivative"
+        }
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "newton",
+      "subject": "physics",
+      "title": "Newton’s laws of motion",
+      "terms": [
+        "newton",
+        "inertia",
+        "acceleration",
+        "laws of motion",
+        "न्यूटन",
+        "जड़त्व",
+        "நியூட்டன்"
+      ],
+      "prompt": "How does net force change motion?",
+      "lesson": "Newton’s first law says velocity stays constant when the net external force is zero. The second gives F = ma for constant mass. The third says interacting bodies exert equal and opposite forces on each other. Those paired forces act on different objects.",
+      "example": "A 4 kg trolley is pushed with 14 N while friction opposes it with 2 N. Net force is 12 N, so acceleration is 3 m/s².",
+      "questions": [
+        {
+          "id": "newton_1",
+          "q": "A moving object has zero net force. Its velocity will…",
+          "options": [
+            "Reverse",
+            "Double",
+            "Immediately vanish",
+            "Stay constant"
+          ],
+          "difficulty": 1,
+          "answer": 3,
+          "why": "No net force means zero acceleration.",
+          "tag": "newton"
+        },
+        {
+          "id": "newton_2",
+          "q": "What net force accelerates 5 kg at 2 m/s²?",
+          "options": [
+            "10 N",
+            "7 N",
+            "2.5 N",
+            "0.4 N"
+          ],
+          "difficulty": 2,
+          "answer": 0,
+          "why": "Multiply mass by acceleration.",
+          "tag": "newton"
+        }
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "energy",
+      "subject": "physics",
+      "title": "Work and kinetic energy",
+      "terms": [
+        "kinetic energy",
+        "work done",
+        "work energy",
+        "गतिज ऊर्जा",
+        "இயக்க ஆற்றல்"
+      ],
+      "prompt": "What happens to kinetic energy when speed doubles?",
+      "lesson": "Kinetic energy of a moving body is half its mass times speed squared. Doubling speed quadruples kinetic energy at fixed mass. Net work on an object equals the change in its kinetic energy. Energy and work are measured in joules.",
+      "example": "A 2 kg ball moving at 3 m/s has 9 J of kinetic energy. At 6 m/s it has 36 J. The increase is 27 J.",
+      "questions": [
+        {
+          "id": "energy_1",
+          "q": "What happens to kinetic energy if speed doubles at fixed mass?",
+          "options": [
+            "It halves",
+            "It quadruples",
+            "It doubles",
+            "It stays constant"
+          ],
+          "difficulty": 1,
+          "answer": 1,
+          "why": "The speed is squared.",
+          "tag": "energy"
+        },
+        {
+          "id": "energy_2",
+          "q": "A body starts with 15 J of kinetic energy. Net work is −6 J. Find its final kinetic energy.",
+          "options": [
+            "21 J",
+            "−9 J",
+            "6 J",
+            "9 J"
+          ],
+          "difficulty": 2,
+          "answer": 3,
+          "why": "Add net work to the initial energy.",
+          "tag": "energy"
+        }
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "moles",
+      "subject": "chem",
+      "title": "The mole and molar mass",
+      "terms": [
+        "mole",
+        "molar mass",
+        "avogadro",
+        "stoichiometry",
+        "मोल",
+        "मोलर द्रव्यमान",
+        "மோல்",
+        "grams into moles"
+      ],
+      "prompt": "How do I convert grams into moles?",
+      "lesson": "One mole contains exactly 6.02214076 × 10²³ specified entities. Molar mass tells you how many grams one mole weighs. Divide mass in grams by molar mass in grams per mole to get the amount in moles.",
+      "example": "Water has an approximate molar mass of 18 g/mol. A 36 g sample contains about 2 mol of water molecules, or about 1.204 × 10²⁴ molecules.",
+      "questions": [
+        {
+          "id": "moles_1",
+          "q": "Which unit measures amount of substance?",
+          "options": [
+            "Mole",
+            "Gram",
+            "Litre",
+            "Kelvin"
+          ],
+          "difficulty": 1,
+          "answer": 0,
+          "why": "A mole counts a specified number of entities.",
+          "tag": "moles"
+        },
+        {
+          "id": "moles_2",
+          "q": "CO₂ has a molar mass of 44 g/mol. How many moles are in 11 g?",
+          "options": [
+            "0.25",
+            "4",
+            "44",
+            "0.5"
+          ],
+          "difficulty": 2,
+          "answer": 0,
+          "why": "11 divided by 44 equals 0.25.",
+          "tag": "moles"
+        }
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "ph_scale",
+      "subject": "chem",
+      "title": "Acids, bases and pH",
+      "terms": [
+        "acid",
+        "bases",
+        "ph scale",
+        "hydrogen ions",
+        "अम्ल",
+        "क्षार",
+        "அமிலம்",
+        "pH"
+      ],
+      "prompt": "Why does a one-unit change in pH matter?",
+      "lesson": "In dilute aqueous solutions, pH is approximately the negative base-ten logarithm of hydrogen ion concentration in mol/L. At 25 °C a neutral solution has pH 7. Lower values are acidic and higher values are basic. A drop of one pH unit means about ten times the hydrogen ion concentration.",
+      "example": "At pH 3 a solution has about 100 times the hydrogen ion concentration of a pH 5 solution. The difference is two units, so the ratio is ten squared.",
+      "questions": [
+        {
+          "id": "ph_scale_1",
+          "q": "At 25 °C which pH is basic?",
+          "options": [
+            "7",
+            "2",
+            "4",
+            "9"
+          ],
+          "difficulty": 1,
+          "answer": 3,
+          "why": "A pH above 7 is basic at 25 °C.",
+          "tag": "ph_scale"
+        },
+        {
+          "id": "ph_scale_2",
+          "q": "Compare pH 4 with pH 7. Approximately how much higher is the hydrogen ion concentration at pH 4?",
+          "options": [
+            "100 times",
+            "3 times",
+            "1000 times",
+            "30 times"
+          ],
+          "difficulty": 2,
+          "answer": 2,
+          "why": "A three-unit difference gives 10³.",
+          "tag": "ph_scale"
+        }
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "photosynthesis",
+      "subject": "bio",
+      "title": "Photosynthesis",
+      "terms": [
+        "photosynthesis",
+        "chlorophyll",
+        "chloroplast",
+        "प्रकाश संश्लेषण",
+        "ஒளிச்சேர்க்கை",
+        "కిరణజన్య సంయోగక్రియ",
+        "সালোকসংশ্লেষ",
+        "plants make food",
+        "plant food",
+        "plants produce food"
+      ],
+      "prompt": "How do plants make food using sunlight?",
+      "lesson": "During photosynthesis, plants use light energy to make sugars from carbon dioxide and water. Chlorophyll in chloroplasts absorbs light. Oxygen released during photosynthesis comes from splitting water. Carbon dioxide enters leaves through tiny pores called stomata.",
+      "example": "A leaf with closed stomata loses less water, but it also takes in less carbon dioxide. Even in bright light this can slow sugar production.",
+      "questions": [
+        {
+          "id": "photosynthesis_1",
+          "q": "Which pigment absorbs light for photosynthesis?",
+          "options": [
+            "Chlorophyll",
+            "Keratin",
+            "Haemoglobin",
+            "Insulin"
+          ],
+          "difficulty": 1,
+          "answer": 0,
+          "why": "Chlorophyll is the green pigment in chloroplasts.",
+          "tag": "photosynthesis"
+        },
+        {
+          "id": "photosynthesis_2",
+          "q": "Where does the oxygen gas released during photosynthesis come from?",
+          "options": [
+            "Water",
+            "Mineral salts",
+            "Carbon dioxide",
+            "Glucose"
+          ],
+          "difficulty": 2,
+          "answer": 0,
+          "why": "Light-driven reactions split water and release oxygen.",
+          "tag": "photosynthesis"
+        }
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "genetics",
+      "subject": "bio",
+      "title": "Mendelian inheritance",
+      "terms": [
+        "allele",
+        "genetics",
+        "dominant trait",
+        "mendel",
+        "genotype",
+        "आनुवंशिकी",
+        "மரபியல்"
+      ],
+      "prompt": "How do dominant and recessive alleles work?",
+      "lesson": "Alleles are versions of a gene. In a simple diploid model an offspring inherits one allele from each parent. With complete dominance, both AA and Aa show the dominant trait. Only aa shows the recessive trait. Genotype describes the alleles and phenotype describes the observed trait.",
+      "example": "Crossing Aa with Aa gives four equally likely combinations, AA, Aa, aA and aa. The chance of the recessive phenotype is one in four for each offspring.",
+      "questions": [
+        {
+          "id": "genetics_1",
+          "q": "Which genotype is heterozygous?",
+          "options": [
+            "aa",
+            "Neither AA nor Aa",
+            "Aa",
+            "AA"
+          ],
+          "difficulty": 1,
+          "answer": 2,
+          "why": "Heterozygous means two different alleles.",
+          "tag": "genetics"
+        },
+        {
+          "id": "genetics_2",
+          "q": "For Aa × aa with complete dominance, what fraction is expected to show the recessive trait?",
+          "options": [
+            "0",
+            "3/4",
+            "1/2",
+            "1/4"
+          ],
+          "difficulty": 2,
+          "answer": 2,
+          "why": "The aa parent always passes a. The Aa parent passes a half the time.",
+          "tag": "genetics"
+        }
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "cell",
+      "subject": "bio",
+      "title": "Cells and organelles",
+      "terms": [
+        "cell membrane",
+        "organelles",
+        "mitochondria",
+        "nucleus",
+        "कोशिका",
+        "உயிரணு"
+      ],
+      "prompt": "What jobs do the main parts of a cell do?",
+      "lesson": "The cell membrane regulates movement into and out of a cell. In a typical eukaryotic cell the nucleus contains most of the DNA. Mitochondria produce much of its ATP during aerobic respiration. Ribosomes build proteins. Plant cells also have a rigid cell wall.",
+      "example": "Muscle cells need large supplies of ATP during contraction and often contain many mitochondria. Ribosomes are still needed to build muscle proteins.",
+      "questions": [
+        {
+          "id": "cell_1",
+          "q": "Which structure builds proteins?",
+          "options": [
+            "Vacuole",
+            "Cell wall",
+            "Ribosome",
+            "Cell membrane"
+          ],
+          "difficulty": 1,
+          "answer": 2,
+          "why": "Ribosomes assemble amino acids into proteins.",
+          "tag": "cell"
+        },
+        {
+          "id": "cell_2",
+          "q": "Which activity would be directly affected by damage to mitochondria?",
+          "options": [
+            "Light absorption by chlorophyll",
+            "Protein assembly on ribosomes",
+            "Aerobic ATP production",
+            "Cell wall support"
+          ],
+          "difficulty": 2,
+          "answer": 2,
+          "why": "Mitochondria carry out key steps of aerobic respiration.",
+          "tag": "cell"
+        }
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "percent",
+      "subject": "quant",
+      "title": "Percentages and discounts",
+      "terms": [
+        "percentage",
+        "discount",
+        "percent change",
+        "प्रतिशत",
+        "छूट",
+        "சதவீதம்"
+      ],
+      "prompt": "Why do equal percentage increases and decreases not cancel?",
+      "lesson": "Percent means per hundred. Calculate a percentage of a quantity by multiplying by the percentage divided by 100. Percentage change divides the difference by the original value. Successive changes use a new base each time.",
+      "example": "Increase ₹100 by 20% to get ₹120. A 20% discount on ₹120 is ₹24, so the final price is ₹96. The overall decrease is 4%.",
+      "questions": [
+        {
+          "id": "percent_1",
+          "q": "What is 15% of 200?",
+          "options": [
+            "30",
+            "15",
+            "20",
+            "45"
+          ],
+          "difficulty": 1,
+          "answer": 0,
+          "why": "0.15 × 200 = 30.",
+          "tag": "percent"
+        },
+        {
+          "id": "percent_2",
+          "q": "₹500 is discounted by 10% and then 20%. What is the final price?",
+          "options": [
+            "₹400",
+            "₹360",
+            "₹350",
+            "₹370"
+          ],
+          "difficulty": 2,
+          "answer": 1,
+          "why": "500 × 0.9 × 0.8 = 360.",
+          "tag": "percent"
+        }
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "interest",
+      "subject": "quant",
+      "title": "Simple and compound interest",
+      "terms": [
+        "simple interest",
+        "compound interest",
+        "principal amount",
+        "साधारण ब्याज",
+        "चक्रवृद्धि ब्याज"
+      ],
+      "prompt": "How does annual compounding differ from simple interest?",
+      "lesson": "Simple interest is calculated on the original principal alone. For principal P, annual rate r as a decimal and time t in years, interest equals Prt. Annual compounding adds each year’s interest to the balance. After t whole years the amount is P(1 + r) raised to the power t.",
+      "example": "At 10% per year, ₹1,000 earns ₹200 simple interest in two years. With annual compounding, the balance becomes ₹1,100 then ₹1,210, so interest totals ₹210.",
+      "questions": [
+        {
+          "id": "interest_1",
+          "q": "What is the simple interest on ₹800 at 5% for one year?",
+          "options": [
+            "₹4",
+            "₹840",
+            "₹80",
+            "₹40"
+          ],
+          "difficulty": 1,
+          "answer": 3,
+          "why": "800 × 0.05 = 40.",
+          "tag": "interest"
+        },
+        {
+          "id": "interest_2",
+          "q": "Find the amount after two years on ₹2,000 at 10% compounded annually.",
+          "options": [
+            "₹2,200",
+            "₹420",
+            "₹2,400",
+            "₹2,420"
+          ],
+          "difficulty": 2,
+          "answer": 3,
+          "why": "2000 × 1.1 × 1.1 = 2420 including principal.",
+          "tag": "interest"
+        }
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "ratio",
+      "subject": "quant",
+      "title": "Ratios and proportions",
+      "terms": [
+        "ratio",
+        "proportion",
+        "अनुपात",
+        "விகிதம்"
+      ],
+      "prompt": "How can I divide a total in a given ratio?",
+      "lesson": "A ratio compares quantities in the same units. Divide both terms by their common factor to simplify. To share a total in a ratio, add the parts, divide the total by that sum and multiply by each share.",
+      "example": "Split 60 marks in the ratio 2 to 3. The five parts are worth 12 marks each. The shares are 24 and 36.",
+      "questions": [
+        {
+          "id": "ratio_1",
+          "q": "Simplify the ratio 12 to 18.",
+          "options": [
+            "6 to 9",
+            "3 to 2",
+            "1 to 6",
+            "2 to 3"
+          ],
+          "difficulty": 1,
+          "answer": 3,
+          "why": "Dividing both terms by 6 gives the simplest form.",
+          "tag": "ratio"
+        },
+        {
+          "id": "ratio_2",
+          "q": "Share ₹900 in the ratio 4 to 5. What is the smaller share?",
+          "options": [
+            "₹450",
+            "₹400",
+            "₹500",
+            "₹360"
+          ],
+          "difficulty": 2,
+          "answer": 1,
+          "why": "Each of nine parts is ₹100 and four parts make ₹400.",
+          "tag": "ratio"
+        }
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "series",
+      "subject": "logic",
+      "title": "Number sequences",
+      "terms": [
+        "number sequence",
+        "arithmetic progression",
+        "number series",
+        "संख्या श्रृंखला"
+      ],
+      "prompt": "How can I find a missing term in an arithmetic progression?",
+      "lesson": "An arithmetic progression adds the same difference at each step. Subtract consecutive terms to check the difference. Starting with a, the nth term is a + (n − 1)d because the first term takes zero steps.",
+      "example": "In 7, 11, 15, 19 the difference is 4. The tenth term is 7 + 9 × 4 = 43. A finite list can have many rules, so check the stated pattern.",
+      "questions": [
+        {
+          "id": "series_1",
+          "q": "Find the common difference in 12, 9, 6, 3.",
+          "options": [
+            "−3",
+            "3",
+            "−6",
+            "9"
+          ],
+          "difficulty": 1,
+          "answer": 0,
+          "why": "9 − 12 = −3.",
+          "tag": "series"
+        },
+        {
+          "id": "series_2",
+          "q": "An arithmetic sequence starts at 5 with difference 6. Find term 8.",
+          "options": [
+            "48",
+            "53",
+            "41",
+            "47"
+          ],
+          "difficulty": 2,
+          "answer": 3,
+          "why": "There are seven jumps, giving 5 + 7 × 6.",
+          "tag": "series"
+        }
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "syllogism",
+      "subject": "logic",
+      "title": "Syllogisms and sets",
+      "terms": [
+        "syllogism",
+        "logical deduction",
+        "venn diagram",
+        "न्यायवाक्य",
+        "logical conclusion",
+        "conclusion must be true"
+      ],
+      "prompt": "How do I test whether a conclusion must be true?",
+      "lesson": "All A are B places A inside B. Some A are B means at least one member overlaps. No A are B rules out overlap. A conclusion follows only if it holds in every possible diagram that satisfies the premises.",
+      "example": "All roses are flowers and all flowers are plants. Every rose must be a plant. Reversing that conclusion would incorrectly make every plant a rose.",
+      "questions": [
+        {
+          "id": "syllogism_1",
+          "q": "All cats are animals. Which statement follows?",
+          "options": [
+            "Every cat is an animal",
+            "All animals are pets",
+            "Every animal is a cat",
+            "No cat is an animal"
+          ],
+          "difficulty": 1,
+          "answer": 0,
+          "why": "The inclusion runs from cats to animals.",
+          "tag": "syllogism"
+        },
+        {
+          "id": "syllogism_2",
+          "q": "Some runners are students. All students read. What must follow?",
+          "options": [
+            "Some runners read",
+            "All runners read",
+            "No runner reads",
+            "All readers run"
+          ],
+          "difficulty": 2,
+          "answer": 0,
+          "why": "The runners who are students must read.",
+          "tag": "syllogism"
+        }
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "agreement",
+      "subject": "english",
+      "title": "Subject–verb agreement",
+      "terms": [
+        "subject verb agreement",
+        "subject-verb agreement",
+        "singular verb",
+        "english grammar",
+        "व्याकरण",
+        "subject and verb"
+      ],
+      "prompt": "How do I match a verb to its subject?",
+      "lesson": "In the simple present, a third-person singular subject usually takes a verb ending in s. Plural subjects usually take the base form. Find the main subject before choosing the verb. A phrase between the subject and the verb can be distracting.",
+      "example": "The box of pencils is on the desk. The subject is the singular noun box. The plural word pencils is inside a phrase describing the box.",
+      "questions": [
+        {
+          "id": "agreement_1",
+          "q": "The child ___ every morning.",
+          "options": [
+            "reading",
+            "are reading",
+            "read",
+            "reads"
+          ],
+          "difficulty": 1,
+          "answer": 3,
+          "why": "Child is third-person singular.",
+          "tag": "agreement"
+        },
+        {
+          "id": "agreement_2",
+          "q": "The keys to the cupboard ___ missing.",
+          "options": [
+            "is",
+            "has",
+            "are",
+            "was"
+          ],
+          "difficulty": 2,
+          "answer": 2,
+          "why": "Keys is the plural subject. Cupboard does not control the verb.",
+          "tag": "agreement"
+        }
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "tense",
+      "subject": "english",
+      "title": "Simple past and present perfect",
+      "terms": [
+        "past tense",
+        "simple past",
+        "present perfect",
+        "past participle",
+        "भूतकाल"
+      ],
+      "prompt": "When should I use the present perfect?",
+      "lesson": "Use the simple past for an action at a finished past time. Use the present perfect for a past event connected to the present without specifying a finished time. Form it with have or has followed by the past participle.",
+      "example": "I lost my keys yesterday names a finished time. I have lost my keys explains why I cannot open the door now.",
+      "questions": [
+        {
+          "id": "tense_1",
+          "q": "She ___ the museum last Sunday.",
+          "options": [
+            "visit",
+            "visited",
+            "visits",
+            "has visited"
+          ],
+          "difficulty": 1,
+          "answer": 1,
+          "why": "Last Sunday marks a finished past time.",
+          "tag": "tense"
+        },
+        {
+          "id": "tense_2",
+          "q": "Choose the present perfect form.",
+          "options": [
+            "They finished",
+            "They have finished",
+            "They finish",
+            "They were finishing"
+          ],
+          "difficulty": 2,
+          "answer": 1,
+          "why": "Have plus the past participle forms the present perfect.",
+          "tag": "tense"
+        }
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "harappa",
+      "subject": "history",
+      "title": "Harappan cities",
+      "terms": [
+        "harappa",
+        "indus valley",
+        "mohenjo",
+        "हड़प्पा",
+        "सिंधु घाटी"
+      ],
+      "prompt": "What evidence suggests that Harappan cities were planned?",
+      "lesson": "Harappa and Mohenjo-daro were major cities of the Indus civilisation. In several settlements, streets followed organised layouts and drains carried wastewater away from houses. Standardised weights point to systems of exchange. Archaeologists use objects and buildings as evidence because the script remains undeciphered.",
+      "example": "A covered drain connected to several houses supports an inference about planned sanitation. A seal alone cannot tell us the name of a ruler when its inscription cannot be read.",
+      "questions": [
+        {
+          "id": "harappa_1",
+          "q": "Which city belonged to the Indus civilisation?",
+          "options": [
+            "Madurai",
+            "Mohenjo-daro",
+            "Pataliputra",
+            "Vijayanagara"
+          ],
+          "difficulty": 1,
+          "answer": 1,
+          "why": "Mohenjo-daro was a major Harappan settlement.",
+          "tag": "harappa"
+        },
+        {
+          "id": "harappa_2",
+          "q": "Which evidence most directly indicates organised wastewater disposal?",
+          "options": [
+            "Stone beads",
+            "Standard weights",
+            "Connected drains",
+            "Terracotta toys"
+          ],
+          "difficulty": 2,
+          "answer": 2,
+          "why": "Drains connected to houses reveal how water was removed.",
+          "tag": "harappa"
+        }
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "salt_march",
+      "subject": "history",
+      "title": "The Salt March",
+      "terms": [
+        "salt march",
+        "dandi march",
+        "civil disobedience",
+        "नमक सत्याग्रह",
+        "दांडी मार्च"
+      ],
+      "prompt": "Why was salt chosen for the Civil Disobedience Movement?",
+      "lesson": "In 1930 Mahatma Gandhi led a march from Sabarmati Ashram to Dandi to challenge colonial salt laws. Salt was a daily necessity across social groups. Making salt at the coast openly defied the colonial monopoly and helped launch the Civil Disobedience Movement.",
+      "example": "Refusing to follow the salt law was a public, nonviolent challenge to a specific rule. The choice of an everyday commodity helped people connect political demands to daily life.",
+      "questions": [
+        {
+          "id": "salt_march_1",
+          "q": "In which year did the Dandi March take place?",
+          "options": [
+            "1947",
+            "1930",
+            "1919",
+            "1942"
+          ],
+          "difficulty": 1,
+          "answer": 1,
+          "why": "Gandhi reached Dandi in April 1930.",
+          "tag": "salt_march"
+        },
+        {
+          "id": "salt_march_2",
+          "q": "Why could salt unite people from different backgrounds?",
+          "options": [
+            "It had no legal restrictions",
+            "It was a common necessity",
+            "It was a luxury import",
+            "It was used only by officials"
+          ],
+          "difficulty": 2,
+          "answer": 1,
+          "why": "The law affected an everyday need.",
+          "tag": "salt_march"
+        }
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "rights",
+      "subject": "civics",
+      "title": "Fundamental rights",
+      "terms": [
+        "fundamental rights",
+        "constitution of india",
+        "article 14",
+        "article 32",
+        "मौलिक अधिकार",
+        "संविधान"
+      ],
+      "prompt": "What protection does Article 14 provide?",
+      "lesson": "Part III of the Constitution of India contains fundamental rights. Article 14 guarantees equality before the law and equal protection of the laws to any person within India. Article 32 protects the right to move the Supreme Court to enforce fundamental rights.",
+      "example": "A question about equality before the law points to Article 14. A question about approaching the Supreme Court for enforcement points to Article 32.",
+      "questions": [
+        {
+          "id": "rights_1",
+          "q": "Which part contains fundamental rights?",
+          "options": [
+            "Part I",
+            "Part IX",
+            "Part IV",
+            "Part III"
+          ],
+          "difficulty": 1,
+          "answer": 3,
+          "why": "Part III lists fundamental rights.",
+          "tag": "rights"
+        },
+        {
+          "id": "rights_2",
+          "q": "Which article guarantees the right to move the Supreme Court for enforcement of fundamental rights?",
+          "options": [
+            "Article 51A",
+            "Article 14",
+            "Article 32",
+            "Article 1"
+          ],
+          "difficulty": 2,
+          "answer": 2,
+          "why": "Article 32 concerns constitutional remedies.",
+          "tag": "rights"
+        }
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "parliament",
+      "subject": "civics",
+      "title": "Indian Parliament",
+      "terms": [
+        "indian parliament",
+        "lok sabha",
+        "rajya sabha",
+        "संसद",
+        "लोकसभा"
+      ],
+      "prompt": "How do the two houses of Parliament differ?",
+      "lesson": "The Parliament of India consists of the President and two Houses. The Lok Sabha is the House of the People and is directly elected. The Rajya Sabha is the Council of States and is a continuing chamber. About one third of its members retire every two years.",
+      "example": "If the Lok Sabha is dissolved for an election, the Rajya Sabha continues to function. Staggered terms maintain continuity.",
+      "questions": [
+        {
+          "id": "parliament_1",
+          "q": "Which House is directly elected by the people?",
+          "options": [
+            "Lok Sabha",
+            "Both Houses",
+            "Neither House",
+            "Rajya Sabha"
+          ],
+          "difficulty": 1,
+          "answer": 0,
+          "why": "Eligible voters elect Lok Sabha representatives.",
+          "tag": "parliament"
+        },
+        {
+          "id": "parliament_2",
+          "q": "Which chamber continues after dissolution of the Lok Sabha?",
+          "options": [
+            "Neither chamber",
+            "The former Lok Sabha",
+            "Rajya Sabha",
+            "A new third chamber"
+          ],
+          "difficulty": 2,
+          "answer": 2,
+          "why": "The Rajya Sabha is a continuing body.",
+          "tag": "parliament"
+        }
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "monsoon",
+      "subject": "geo",
+      "title": "Indian monsoon",
+      "terms": [
+        "monsoon",
+        "seasonal winds",
+        "मानसून",
+        "பருவமழை"
+      ],
+      "prompt": "Why does the Indian monsoon bring rain?",
+      "lesson": "A monsoon is a seasonal reversal of prevailing winds. In summer, land heats faster than the surrounding ocean. Lower pressure over the subcontinent helps draw in moisture-bearing winds. Rising air cools and water vapour condenses, producing rain. Relief affects where that rain falls.",
+      "example": "Moist air rises on the western side of the Western Ghats. The windward slopes receive heavy rainfall while parts of the interior lie in a rain shadow.",
+      "questions": [
+        {
+          "id": "monsoon_1",
+          "q": "What distinguishes a monsoon?",
+          "options": [
+            "Constant wind direction",
+            "Seasonal wind reversal",
+            "A daily tide",
+            "Year-round snow"
+          ],
+          "difficulty": 1,
+          "answer": 1,
+          "why": "Monsoon winds change direction with the season.",
+          "tag": "monsoon"
+        },
+        {
+          "id": "monsoon_2",
+          "q": "Which slope usually receives more rain from an incoming moist wind?",
+          "options": [
+            "Neither slope",
+            "Windward",
+            "Leeward",
+            "Both must be dry"
+          ],
+          "difficulty": 2,
+          "answer": 1,
+          "why": "Rising moist air cools on the windward side.",
+          "tag": "monsoon"
+        }
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "longitude",
+      "subject": "geo",
+      "title": "Longitude and local time",
+      "terms": [
+        "longitude",
+        "standard time",
+        "local solar time",
+        "देशांतर"
+      ],
+      "prompt": "How does longitude affect local solar time?",
+      "lesson": "Earth turns through roughly 360 degrees in 24 hours relative to the Sun. That is 15 degrees per hour or four minutes per degree. Locations farther east have later local solar time at the same instant. Official time zones may use one clock across many longitudes.",
+      "example": "Indian Standard Time uses the 82.5° E meridian. Multiplying 82.5 by four gives 330 minutes, or 5 hours 30 minutes ahead of UTC.",
+      "questions": [
+        {
+          "id": "longitude_1",
+          "q": "How much local solar time corresponds to 1° of longitude?",
+          "options": [
+            "4 minutes",
+            "15 minutes",
+            "1 hour",
+            "24 minutes"
+          ],
+          "difficulty": 1,
+          "answer": 0,
+          "why": "60 minutes divided by 15 degrees gives 4.",
+          "tag": "longitude"
+        },
+        {
+          "id": "longitude_2",
+          "q": "A place is 30° east of another. How far ahead is its local solar time?",
+          "options": [
+            "4 hours",
+            "1 hour",
+            "2 hours",
+            "30 minutes"
+          ],
+          "difficulty": 2,
+          "answer": 2,
+          "why": "30 × 4 = 120 minutes.",
+          "tag": "longitude"
+        }
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "demand",
+      "subject": "eco",
+      "title": "Demand and supply",
+      "terms": [
+        "law of demand",
+        "demand curve",
+        "supply curve",
+        "market equilibrium",
+        "मांग और आपूर्ति"
+      ],
+      "prompt": "How does price affect quantity demanded?",
+      "lesson": "The law of demand says that, other things equal, quantity demanded generally falls as price rises. Quantity supplied generally rises with price. At market equilibrium, quantities demanded and supplied match. An income change can shift demand even if price stays fixed.",
+      "example": "A shop offers 50 notebooks at ₹20 each and buyers want 70. At that price the shortage is 20 notebooks. A rise in price may narrow the gap.",
+      "questions": [
+        {
+          "id": "demand_1",
+          "q": "At equilibrium, what is equal?",
+          "options": [
+            "Price and income",
+            "Quantity demanded and supplied",
+            "Cost and profit",
+            "Income and savings"
+          ],
+          "difficulty": 1,
+          "answer": 1,
+          "why": "A market clears when the two quantities match.",
+          "tag": "demand"
+        },
+        {
+          "id": "demand_2",
+          "q": "Sellers offer 90 units and buyers want 60. What is the result?",
+          "options": [
+            "Shortage of 150",
+            "Surplus of 30",
+            "Equilibrium",
+            "Shortage of 30"
+          ],
+          "difficulty": 2,
+          "answer": 1,
+          "why": "Offered quantity exceeds demand by 30.",
+          "tag": "demand"
+        }
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "inflation",
+      "subject": "eco",
+      "title": "Inflation and purchasing power",
+      "terms": [
+        "inflation",
+        "consumer price index",
+        "purchasing power",
+        "मुद्रास्फीति"
+      ],
+      "prompt": "How does inflation affect purchasing power?",
+      "lesson": "Inflation is a sustained rise in the general price level. A consumer price index tracks prices of a representative basket. Annual inflation is the percentage change from the index one year earlier. With unchanged money income, rising prices reduce purchasing power.",
+      "example": "An index rises from 120 to 126 in one year. The change is 6 points. Divide by the original 120 and multiply by 100 to get 5% inflation.",
+      "questions": [
+        {
+          "id": "inflation_1",
+          "q": "What does inflation generally do to a fixed sum of money?",
+          "options": [
+            "Doubles it",
+            "Reduces buying power",
+            "Leaves it unchanged",
+            "Increases it automatically"
+          ],
+          "difficulty": 1,
+          "answer": 1,
+          "why": "The same sum buys fewer goods at higher prices.",
+          "tag": "inflation"
+        },
+        {
+          "id": "inflation_2",
+          "q": "An index moves from 200 to 216 in one year. Find inflation.",
+          "options": [
+            "16%",
+            "12%",
+            "8%",
+            "4%"
+          ],
+          "difficulty": 2,
+          "answer": 2,
+          "why": "16 divided by 200 gives 0.08.",
+          "tag": "inflation"
+        }
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "balance",
+      "subject": "accounts",
+      "title": "Accounting equation",
+      "terms": [
+        "accounting equation",
+        "liabilities",
+        "owner's equity",
+        "balance sheet",
+        "लेखांकन"
+      ],
+      "prompt": "How do assets, liabilities and equity balance?",
+      "lesson": "Assets are resources controlled by a business. Liabilities are obligations owed to others. Equity is the residual interest of owners. The accounting equation is assets = liabilities + equity. A balance sheet shows these values at a specified date.",
+      "example": "A shop has ₹80,000 in assets and owes ₹30,000. Equity is ₹50,000. A ₹10,000 bank loan increases both assets and liabilities by ₹10,000, leaving equity unchanged.",
+      "questions": [
+        {
+          "id": "balance_1",
+          "q": "Which item is typically a liability?",
+          "options": [
+            "Loan payable",
+            "Cash",
+            "Inventory",
+            "Equipment"
+          ],
+          "difficulty": 1,
+          "answer": 0,
+          "why": "A loan payable is an obligation.",
+          "tag": "balance"
+        },
+        {
+          "id": "balance_2",
+          "q": "Assets are ₹1,20,000 and equity is ₹70,000. Find liabilities.",
+          "options": [
+            "₹70,000",
+            "₹50,000",
+            "₹1,20,000",
+            "₹1,90,000"
+          ],
+          "difficulty": 2,
+          "answer": 1,
+          "why": "Subtract equity from assets.",
+          "tag": "balance"
+        }
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "journal",
+      "subject": "accounts",
+      "title": "Journal entries",
+      "terms": [
+        "double entry",
+        "journal entries",
+        "debit",
+        "credit entry",
+        "जर्नल प्रविष्टि"
+      ],
+      "prompt": "How do debit and credit entries work?",
+      "lesson": "Double-entry bookkeeping records equal total debits and credits for every transaction. A debit increases an asset or expense. A credit increases a liability, equity or revenue. An asset decrease is recorded as a credit.",
+      "example": "Buy equipment for ₹5,000 in cash. Debit Equipment and credit Cash by ₹5,000. One asset rises as another falls, so total assets remain unchanged.",
+      "questions": [
+        {
+          "id": "journal_1",
+          "q": "Which entry increases a cash asset?",
+          "options": [
+            "No entry",
+            "Credit",
+            "Debit",
+            "A memo only"
+          ],
+          "difficulty": 1,
+          "answer": 2,
+          "why": "Cash is an asset and increases on the debit side.",
+          "tag": "journal"
+        },
+        {
+          "id": "journal_2",
+          "q": "A business receives cash for services already performed and not yet recorded. What is credited?",
+          "options": [
+            "Cash",
+            "Rent expense",
+            "Equipment",
+            "Service revenue"
+          ],
+          "difficulty": 2,
+          "answer": 3,
+          "why": "Cash rises by a debit and earned revenue rises by a credit.",
+          "tag": "journal"
+        }
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "place_value",
+      "subject": "basics",
+      "title": "Place value",
+      "terms": [
+        "place value",
+        "tens and ones",
+        "स्थानिक मान",
+        "இடமதிப்பு"
+      ],
+      "prompt": "How do tens and ones make a number?",
+      "lesson": "Ten ones make one ten. Ten tens make one hundred. A digit tells how many groups of its place are present. Count places from the right, starting with ones, then tens, then hundreds.",
+      "example": "In 352, the 3 means three hundreds, 5 means five tens and 2 means two ones. Adding 300 + 50 + 2 gives 352.",
+      "questions": [
+        {
+          "id": "place_value_1",
+          "q": "How many ones make a ten?",
+          "options": [
+            "5",
+            "10",
+            "100",
+            "1"
+          ],
+          "difficulty": 1,
+          "answer": 1,
+          "why": "A group of ten ones makes one ten.",
+          "tag": "place_value"
+        },
+        {
+          "id": "place_value_2",
+          "q": "What is the value of 6 in 264?",
+          "options": [
+            "26",
+            "60",
+            "6",
+            "600"
+          ],
+          "difficulty": 2,
+          "answer": 1,
+          "why": "The 6 is in the tens place.",
+          "tag": "place_value"
+        }
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "fractions",
+      "subject": "basics",
+      "title": "Fractions and equal parts",
+      "terms": [
+        "fraction",
+        "denominator",
+        "numerator",
+        "भिन्न",
+        "பின்னம்"
+      ],
+      "prompt": "What do the two numbers in a fraction mean?",
+      "lesson": "A fraction describes equal parts of a whole. The denominator below the line tells how many equal parts make one whole. The numerator above the line counts the selected parts. Multiply both numbers by the same positive whole number to make an equivalent fraction.",
+      "example": "Cut a roti into four equal pieces. Taking two gives 2/4, the same amount as 1/2. If the pieces are unequal, simply counting them does not give the fraction.",
+      "questions": [
+        {
+          "id": "fractions_1",
+          "q": "What does the 4 mean in 3/4?",
+          "options": [
+            "Three equal parts",
+            "Four wholes",
+            "Four selected parts",
+            "Four equal parts in the whole"
+          ],
+          "difficulty": 1,
+          "answer": 3,
+          "why": "The bottom number counts all equal parts.",
+          "tag": "fractions"
+        },
+        {
+          "id": "fractions_2",
+          "q": "Which fraction equals one half?",
+          "options": [
+            "4/6",
+            "3/6",
+            "2/3",
+            "1/3"
+          ],
+          "difficulty": 2,
+          "answer": 1,
+          "why": "Three of six equal pieces make half.",
+          "tag": "fractions"
+        }
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "water_cycle",
+      "subject": "evs",
+      "title": "The water cycle",
+      "terms": [
+        "water cycle",
+        "evaporation",
+        "condensation",
+        "जल चक्र",
+        "நீர் சுழற்சி"
+      ],
+      "prompt": "How do clouds form in the water cycle?",
+      "lesson": "Heat from the Sun helps liquid water turn into water vapour. This is evaporation. As moist air cools, water vapour changes into tiny droplets by condensation. Droplets can join and fall as rain. Water collects in rivers, lakes and the ground.",
+      "example": "A wet cloth dries because water evaporates. Droplets on the outside of a cold glass form when water vapour in the air cools and condenses.",
+      "questions": [
+        {
+          "id": "water_cycle_1",
+          "q": "What turns liquid water into vapour?",
+          "options": [
+            "Evaporation",
+            "Collection",
+            "Condensation",
+            "Freezing"
+          ],
+          "difficulty": 1,
+          "answer": 0,
+          "why": "Water gains energy and becomes vapour.",
+          "tag": "water_cycle"
+        },
+        {
+          "id": "water_cycle_2",
+          "q": "Why do drops form outside a cold bottle?",
+          "options": [
+            "Water vapour cools and condenses",
+            "Water disappears",
+            "The bottle makes water",
+            "Ice rises through the lid"
+          ],
+          "difficulty": 2,
+          "answer": 0,
+          "why": "Water from the surrounding air becomes liquid on the cold surface.",
+          "tag": "water_cycle"
+        }
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "food_chain",
+      "subject": "evs",
+      "title": "Food chains",
+      "terms": [
+        "food chain",
+        "producer and consumer",
+        "herbivore",
+        "खाद्य श्रृंखला"
+      ],
+      "prompt": "How does energy move through a food chain?",
+      "lesson": "A food chain shows how energy moves from one living thing to another. Green plants are producers that make their own food using sunlight. Animals that eat plants are primary consumers. Decomposers break down dead material and return nutrients to the environment.",
+      "example": "Grass → grasshopper → frog. The arrow means energy moves from the food to the eater. The grasshopper is the primary consumer. The frog eats the grasshopper.",
+      "questions": [
+        {
+          "id": "food_chain_1",
+          "q": "Which one is a producer?",
+          "options": [
+            "Grass",
+            "Frog",
+            "Tiger",
+            "Rabbit"
+          ],
+          "difficulty": 1,
+          "answer": 0,
+          "why": "Grass can make its own food.",
+          "tag": "food_chain"
+        },
+        {
+          "id": "food_chain_2",
+          "q": "In grass → rabbit → fox, which is the primary consumer?",
+          "options": [
+            "Fox",
+            "Rabbit",
+            "All three",
+            "Grass"
+          ],
+          "difficulty": 2,
+          "answer": 1,
+          "why": "The rabbit eats the producer directly.",
+          "tag": "food_chain"
+        }
+      ],
+      "prerequisites": []
+    }
+  ]
+}

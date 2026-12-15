@@ -1,0 +1,616 @@
+{
+  "version": "1.0.0",
+  "items": {
+    "sine_waves": {
+      "id": "recall_sine_waves",
+      "q": "A sensor outputs 3 sin(2πt) volts. What is its peak-to-peak swing?",
+      "answer": 2,
+      "options": [
+        "3 V",
+        "1 V",
+        "6 V",
+        "9 V"
+      ],
+      "why": "The voltage ranges from −3 to +3. Subtract the minimum from the maximum to get 6 V.",
+      "difficulty": 2
+    },
+    "freq_amp": {
+      "id": "recall_freq_amp",
+      "q": "A speaker plays a steady 440 Hz tone. The wave height doubles but its spacing stays fixed. What changes?",
+      "answer": 2,
+      "options": [
+        "Pitch and loudness both fall",
+        "Pitch doubles",
+        "Loudness increases, pitch stays the same",
+        "Frequency halves"
+      ],
+      "why": "Wave height represents amplitude. The unchanged period keeps the pitch at 440 Hz.",
+      "difficulty": 2
+    },
+    "signals": {
+      "id": "recall_signals",
+      "q": "A watch stores your heart rate once each minute. What kind of time axis does the stored record have?",
+      "answer": 0,
+      "options": [
+        "Discrete",
+        "Continuous",
+        "No time axis",
+        "Always periodic"
+      ],
+      "why": "Separate timestamps make this a discrete-time record, even when the physical heartbeat continues between readings.",
+      "difficulty": 2
+    },
+    "sampling": {
+      "id": "recall_sampling",
+      "q": "A logger captures 250 samples per second. How long is the gap between successive samples?",
+      "answer": 0,
+      "options": [
+        "4 ms",
+        "0.25 ms",
+        "250 ms",
+        "40 ms"
+      ],
+      "why": "Each gap is 1/250 second, or 0.004 seconds. Multiply by 1,000 for milliseconds.",
+      "difficulty": 2
+    },
+    "nyquist": {
+      "id": "recall_nyquist",
+      "q": "Which recording rate clears the Nyquist limit for a sound containing frequencies up to 6 kHz?",
+      "answer": 3,
+      "options": [
+        "10 kHz",
+        "8 kHz",
+        "6 kHz",
+        "16 kHz"
+      ],
+      "why": "Twice the highest frequency is 12 kHz. Only 16 kHz exceeds that limit.",
+      "difficulty": 2
+    },
+    "binary_search": {
+      "id": "recall_binary_search",
+      "q": "You seek 61 in an ascending list. The middle value is 44. Which entries can you discard?",
+      "answer": 0,
+      "options": [
+        "44 and everything to its left",
+        "Everything to the right of 44",
+        "Only the last entry",
+        "The whole list"
+      ],
+      "why": "Every entry through the midpoint is at most 44, so none can be 61.",
+      "difficulty": 2
+    },
+    "stack_queue": {
+      "id": "recall_stack_queue",
+      "q": "A text editor must undo the most recent edit first. Which operation fits?",
+      "answer": 1,
+      "options": [
+        "Sort edits alphabetically",
+        "Pop a stack",
+        "Remove the front of a FIFO queue",
+        "Select a random edit"
+      ],
+      "why": "A stack keeps the latest edit on top. Popping it reverses edits in last-in, first-out order.",
+      "difficulty": 2
+    },
+    "db_keys": {
+      "id": "recall_db_keys",
+      "q": "An order names customer 27 but no customer 27 exists. Which constraint would reject this reference?",
+      "answer": 2,
+      "options": [
+        "Non-null order number",
+        "Positive price check",
+        "Foreign key to Customers",
+        "Unique order date"
+      ],
+      "why": "A foreign key requires the referenced customer ID to exist in the parent table.",
+      "difficulty": 2
+    },
+    "overfit": {
+      "id": "recall_overfit",
+      "q": "Which experiment gives the fairest final estimate after choosing a model on validation data?",
+      "answer": 1,
+      "options": [
+        "Choose the highest training score",
+        "Evaluate once on an untouched test set",
+        "Tune on the test set",
+        "Reuse the training set"
+      ],
+      "why": "A held-out test set estimates performance on unseen examples because it did not guide model choice.",
+      "difficulty": 2
+    },
+    "precision": {
+      "id": "recall_precision",
+      "q": "A filter flags 40 messages as spam. Only 30 really are spam. What is its precision?",
+      "answer": 3,
+      "options": [
+        "40%",
+        "25%",
+        "100%",
+        "75%"
+      ],
+      "why": "Divide true positives by all flagged messages. That gives 30/40 or 75%.",
+      "difficulty": 2
+    },
+    "ohm": {
+      "id": "recall_ohm",
+      "q": "A 12 V supply is connected across a 6 Ω resistor. What current flows?",
+      "answer": 0,
+      "options": [
+        "2 A",
+        "0.5 A",
+        "18 A",
+        "72 A"
+      ],
+      "why": "From V = IR, divide voltage by resistance. 12/6 gives 2 amperes.",
+      "difficulty": 2
+    },
+    "resistors": {
+      "id": "recall_resistors",
+      "q": "Two identical 8 Ω resistors are connected in series. What is the equivalent resistance?",
+      "answer": 3,
+      "options": [
+        "64 Ω",
+        "8 Ω",
+        "4 Ω",
+        "16 Ω"
+      ],
+      "why": "The same current passes through each resistor in series. Their resistances add to 16 Ω.",
+      "difficulty": 2
+    },
+    "torque": {
+      "id": "recall_torque",
+      "q": "A door needs 12 N·m of torque. Push perpendicular to it 0.8 m from the hinge. What force is needed?",
+      "answer": 1,
+      "options": [
+        "12 N",
+        "15 N",
+        "6 N",
+        "9.6 N"
+      ],
+      "why": "For a perpendicular push, torque equals force times distance. Divide 12 by 0.8 to get 15 N.",
+      "difficulty": 2
+    },
+    "thermo": {
+      "id": "recall_thermo",
+      "q": "A gas absorbs 90 J as heat and does 35 J of work. How does its internal energy change?",
+      "answer": 3,
+      "options": [
+        "Increases by 125 J",
+        "Stays fixed",
+        "Decreases by 55 J",
+        "Increases by 55 J"
+      ],
+      "why": "Heat enters the gas and work transfers energy out. The net change is 90 − 35 = 55 J.",
+      "difficulty": 2
+    },
+    "stress": {
+      "id": "recall_stress",
+      "q": "An axially loaded bar doubles in cross-sectional area while its load stays fixed. What happens to average stress?",
+      "answer": 0,
+      "options": [
+        "It halves",
+        "It doubles",
+        "It stays fixed",
+        "It quadruples"
+      ],
+      "why": "Stress is force divided by area. Twice the area spreads the same force over twice the surface.",
+      "difficulty": 2
+    },
+    "beams": {
+      "id": "recall_beams",
+      "q": "A 14 kN point load sits exactly halfway along a weightless simply supported beam. Find the left reaction.",
+      "answer": 0,
+      "options": [
+        "7 kN upward",
+        "0 kN",
+        "7 kN downward",
+        "14 kN upward"
+      ],
+      "why": "Symmetry gives equal reactions. Together they balance 14 kN, so each support supplies 7 kN upward.",
+      "difficulty": 2
+    },
+    "algebra": {
+      "id": "recall_algebra",
+      "q": "Three identical pens and a ₹5 notebook cost ₹41. What is the price of one pen?",
+      "answer": 1,
+      "options": [
+        "₹15",
+        "₹12",
+        "₹14",
+        "₹36"
+      ],
+      "why": "Remove ₹5 from ₹41 to leave ₹36 for three pens. Divide by three to get ₹12.",
+      "difficulty": 2
+    },
+    "probability": {
+      "id": "recall_probability",
+      "q": "Roll a fair six-sided die. What is the probability of a number greater than 4?",
+      "answer": 0,
+      "options": [
+        "1/3",
+        "1/6",
+        "1/2",
+        "2/3"
+      ],
+      "why": "The successful outcomes are 5 and 6. Two of six equally likely outcomes give 1/3.",
+      "difficulty": 2
+    },
+    "derivative": {
+      "id": "recall_derivative",
+      "q": "The position of a cart is t² + 3t metres after t seconds. Find its velocity at t = 2.",
+      "answer": 0,
+      "options": [
+        "7 m/s",
+        "5 m/s",
+        "10 m/s",
+        "4 m/s"
+      ],
+      "why": "Differentiate position to get 2t + 3. At two seconds the velocity is 4 + 3 = 7 m/s.",
+      "difficulty": 2
+    },
+    "newton": {
+      "id": "recall_newton",
+      "q": "The same net force pushes two carts. Cart B has three times the mass of cart A. Compare their accelerations.",
+      "answer": 2,
+      "options": [
+        "B has zero acceleration",
+        "Both accelerate equally",
+        "B has one third of A’s acceleration",
+        "B has three times A’s acceleration"
+      ],
+      "why": "Since a = F/m, tripling mass at fixed force divides acceleration by three.",
+      "difficulty": 2
+    },
+    "energy": {
+      "id": "recall_energy",
+      "q": "A 2 kg ball travels at 3 m/s. How much kinetic energy does it have?",
+      "answer": 3,
+      "options": [
+        "18 J",
+        "6 J",
+        "3 J",
+        "9 J"
+      ],
+      "why": "Kinetic energy equals half the mass times speed squared. Half of 2 times 3 squared gives 9 J.",
+      "difficulty": 2
+    },
+    "moles": {
+      "id": "recall_moles",
+      "q": "Water has a molar mass of 18 g/mol. What mass corresponds to 2.5 mol?",
+      "answer": 3,
+      "options": [
+        "7.2 g",
+        "36 g",
+        "20.5 g",
+        "45 g"
+      ],
+      "why": "Multiply the amount by the molar mass. The mole units cancel and 2.5 × 18 gives 45 g.",
+      "difficulty": 2
+    },
+    "ph_scale": {
+      "id": "recall_ph_scale",
+      "q": "A solution changes from pH 3 to pH 5. How does its hydrogen ion concentration change approximately?",
+      "answer": 3,
+      "options": [
+        "Falls by a factor of 2",
+        "Rises by a factor of 100",
+        "Rises by a factor of 10",
+        "Falls by a factor of 100"
+      ],
+      "why": "Every increase of one pH unit reduces hydrogen ion concentration about tenfold. Two units give a hundredfold drop.",
+      "difficulty": 2
+    },
+    "photosynthesis": {
+      "id": "recall_photosynthesis",
+      "q": "A leaf has light and water but its stomata close. What may limit sugar production first?",
+      "answer": 3,
+      "options": [
+        "An instant loss of chlorophyll",
+        "Extra oxygen entering",
+        "Too much nitrogen in sunlight",
+        "Reduced carbon dioxide intake"
+      ],
+      "why": "Carbon dioxide enters through the stomata and supplies the carbon in sugars. Closing these pores restricts its supply.",
+      "difficulty": 2
+    },
+    "genetics": {
+      "id": "recall_genetics",
+      "q": "Two parents both have genotype Aa. What is the chance of an aa offspring under simple Mendelian inheritance?",
+      "answer": 0,
+      "options": [
+        "1/4",
+        "1",
+        "1/2",
+        "3/4"
+      ],
+      "why": "Each parent passes a with probability 1/2. Independent inheritance gives 1/2 × 1/2 = 1/4.",
+      "difficulty": 2
+    },
+    "cell": {
+      "id": "recall_cell",
+      "q": "A plant cell can still make proteins but loses its chloroplasts. Which function is directly lost?",
+      "answer": 1,
+      "options": [
+        "Protein assembly",
+        "Photosynthesis",
+        "Storage of DNA in the nucleus",
+        "Cell membrane transport"
+      ],
+      "why": "Chloroplasts capture light for photosynthesis. Ribosomes carry out protein assembly.",
+      "difficulty": 2
+    },
+    "percent": {
+      "id": "recall_percent",
+      "q": "A price of ₹100 rises 20% and then falls 20%. Where does it end?",
+      "answer": 2,
+      "options": [
+        "₹80",
+        "₹104",
+        "₹96",
+        "₹100"
+      ],
+      "why": "The rise gives ₹120. A 20% fall on this larger base takes away ₹24, leaving ₹96.",
+      "difficulty": 2
+    },
+    "interest": {
+      "id": "recall_interest",
+      "q": "₹1,000 earns 10% each year for two years. How much extra does annual compounding earn over simple interest?",
+      "answer": 0,
+      "options": [
+        "₹10",
+        "₹210",
+        "₹20",
+        "₹100"
+      ],
+      "why": "Compound interest totals ₹210 and simple interest totals ₹200. The extra ₹10 comes from interest on the first year’s interest.",
+      "difficulty": 2
+    },
+    "ratio": {
+      "id": "recall_ratio",
+      "q": "A drink has syrup and water in a 2 to 7 ratio. How much syrup is in 450 mL of this drink?",
+      "answer": 1,
+      "options": [
+        "350 mL",
+        "100 mL",
+        "50 mL",
+        "225 mL"
+      ],
+      "why": "Nine parts total 450 mL, so one part is 50 mL. Two parts of syrup give 100 mL.",
+      "difficulty": 2
+    },
+    "series": {
+      "id": "recall_series",
+      "q": "A theatre has 12 seats in row one and adds 4 seats per row. How many are in row six?",
+      "answer": 2,
+      "options": [
+        "36",
+        "24",
+        "32",
+        "28"
+      ],
+      "why": "From row one to row six there are five increases. Add 5 × 4 to 12.",
+      "difficulty": 2
+    },
+    "syllogism": {
+      "id": "recall_syllogism",
+      "q": "All poets are readers. No reader is asleep. Which conclusion must hold?",
+      "answer": 1,
+      "options": [
+        "All awake people are readers",
+        "No poet is asleep",
+        "All readers are poets",
+        "Some poets are asleep"
+      ],
+      "why": "Poets form a subset of readers, so the exclusion of sleeping readers applies to every poet.",
+      "difficulty": 2
+    },
+    "agreement": {
+      "id": "recall_agreement",
+      "q": "Choose the verb. Each of the players ___ a locker.",
+      "answer": 0,
+      "options": [
+        "has",
+        "were given",
+        "are having",
+        "have"
+      ],
+      "why": "The subject is the singular word “each”. The intervening plural “players” does not control the verb.",
+      "difficulty": 2
+    },
+    "tense": {
+      "id": "recall_tense",
+      "q": "Choose the standard form. We ___ here since 2022 and still live here.",
+      "answer": 0,
+      "options": [
+        "have lived",
+        "are live",
+        "live",
+        "lived"
+      ],
+      "why": "The situation began in the past and continues now. The present perfect connects those times.",
+      "difficulty": 2
+    },
+    "harappa": {
+      "id": "recall_harappa",
+      "q": "An excavation reveals straight streets intersecting at right angles across a settlement. What does that most directly suggest?",
+      "answer": 1,
+      "options": [
+        "A single religious practice",
+        "Planned streets",
+        "The language of its rulers",
+        "The exact population"
+      ],
+      "why": "A repeated grid is physical evidence for coordinated urban design. It cannot tell us a precise population.",
+      "difficulty": 2
+    },
+    "salt_march": {
+      "id": "recall_salt_march",
+      "q": "Why did Gandhi make salt at Dandi in 1930?",
+      "answer": 3,
+      "options": [
+        "To begin the Quit India movement",
+        "To write the Constitution",
+        "To launch a new coin",
+        "To openly challenge the colonial salt law"
+      ],
+      "why": "Making salt in defiance of British restrictions was an act of civil disobedience involving an everyday necessity.",
+      "difficulty": 2
+    },
+    "rights": {
+      "id": "recall_rights",
+      "q": "A citizen seeks enforcement of a fundamental right under Article 32. Which court can they approach directly?",
+      "answer": 0,
+      "options": [
+        "Supreme Court of India",
+        "District consumer commission",
+        "Family court",
+        "Village council"
+      ],
+      "why": "Article 32 guarantees the right to move the Supreme Court to enforce fundamental rights.",
+      "difficulty": 2
+    },
+    "parliament": {
+      "id": "recall_parliament",
+      "q": "Which pair forms the two Houses of India’s Parliament?",
+      "answer": 2,
+      "options": [
+        "Rajya Sabha and Election Commission",
+        "Lok Sabha and Supreme Court",
+        "Lok Sabha and Rajya Sabha",
+        "President and Cabinet"
+      ],
+      "why": "The two Houses are the Lok Sabha and the Rajya Sabha. The President is also part of Parliament.",
+      "difficulty": 2
+    },
+    "monsoon": {
+      "id": "recall_monsoon",
+      "q": "Moist air rises over a mountain and sheds much of its water. What is likely on the far side?",
+      "answer": 1,
+      "options": [
+        "Permanent snowfall",
+        "A drier rain shadow",
+        "A new ocean current",
+        "More rain than on the windward side"
+      ],
+      "why": "The rising air cools and sheds rain on the windward side. Descending air on the leeward side warms and dries.",
+      "difficulty": 2
+    },
+    "longitude": {
+      "id": "recall_longitude",
+      "q": "It is noon by local solar time at 75° E. What is the local solar time at 60° E?",
+      "answer": 0,
+      "options": [
+        "11 am",
+        "Noon",
+        "1 pm",
+        "10 am"
+      ],
+      "why": "The second place is 15 degrees west. At four minutes per degree its solar time is one hour earlier.",
+      "difficulty": 2
+    },
+    "demand": {
+      "id": "recall_demand",
+      "q": "At the current price buyers want 120 notebooks but sellers offer 95. What is the market condition?",
+      "answer": 0,
+      "options": [
+        "Shortage of 25",
+        "Equilibrium",
+        "Shortage of 215",
+        "Surplus of 25"
+      ],
+      "why": "Quantity demanded exceeds quantity supplied by 120 − 95 = 25 notebooks.",
+      "difficulty": 2
+    },
+    "inflation": {
+      "id": "recall_inflation",
+      "q": "A basket cost ₹500 last year and ₹525 this year. What is the inflation rate for that basket?",
+      "answer": 0,
+      "options": [
+        "5%",
+        "10%",
+        "4%",
+        "25%"
+      ],
+      "why": "Divide the ₹25 increase by the original ₹500. Multiply by 100 to get 5%.",
+      "difficulty": 2
+    },
+    "balance": {
+      "id": "recall_balance",
+      "q": "A shop buys equipment worth ₹8,000 entirely on credit. What changes immediately?",
+      "answer": 1,
+      "options": [
+        "Liabilities fall ₹8,000",
+        "Assets and liabilities both rise ₹8,000",
+        "Assets fall ₹8,000",
+        "Only equity rises ₹8,000"
+      ],
+      "why": "The equipment adds an asset and the unpaid bill adds an equal liability. Equity stays unchanged.",
+      "difficulty": 2
+    },
+    "journal": {
+      "id": "recall_journal",
+      "q": "A shop pays ₹600 cash for rent this month. Which entry records the payment?",
+      "answer": 1,
+      "options": [
+        "Debit cash, credit sales",
+        "Debit rent expense, credit cash",
+        "Debit cash, credit rent expense",
+        "Debit sales, credit cash"
+      ],
+      "why": "Rent expense rises with a debit and cash falls with a credit. Both entries are ₹600.",
+      "difficulty": 2
+    },
+    "place_value": {
+      "id": "recall_place_value",
+      "q": "What number has 4 hundreds, 0 tens and 8 ones?",
+      "answer": 2,
+      "options": [
+        "48",
+        "804",
+        "408",
+        "480"
+      ],
+      "why": "Four hundreds make 400. Add zero tens and eight ones to get 408.",
+      "difficulty": 2
+    },
+    "fractions": {
+      "id": "recall_fractions",
+      "q": "A pizza has eight equal slices. You eat two. What fraction of the pizza did you eat in simplest form?",
+      "answer": 0,
+      "options": [
+        "1/4",
+        "3/4",
+        "1/2",
+        "1/8"
+      ],
+      "why": "Two out of eight is 2/8. Divide both numbers by two to get 1/4.",
+      "difficulty": 2
+    },
+    "water_cycle": {
+      "id": "recall_water_cycle",
+      "q": "Water vapour cools into tiny liquid drops high in the sky. What process forms these cloud droplets?",
+      "answer": 3,
+      "options": [
+        "Evaporation",
+        "Runoff",
+        "Melting",
+        "Condensation"
+      ],
+      "why": "Cooling changes water vapour into liquid droplets. This change is called condensation.",
+      "difficulty": 2
+    },
+    "food_chain": {
+      "id": "recall_food_chain",
+      "q": "In grass → grasshopper → frog → snake, which animal eats the producer directly?",
+      "answer": 0,
+      "options": [
+        "Grasshopper",
+        "Snake",
+        "None of them",
+        "Frog"
+      ],
+      "why": "Grass makes its own food. The arrow from grass points to the grasshopper that eats it.",
+      "difficulty": 2
+    }
+  }
+}

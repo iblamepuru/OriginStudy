@@ -1,0 +1,949 @@
+{
+  "version": "0.2.0",
+  "note": "Interview skill catalogue written for the OriginStudy twin. Questions are original.",
+  "skills": [
+    {
+      "id": "python",
+      "name": "Python",
+      "aliases": [
+        "python",
+        "pandas",
+        "numpy",
+        "django",
+        "flask"
+      ],
+      "search": "python programming",
+      "questions": [
+        {
+          "id": "py1",
+          "difficulty": 1,
+          "q": "What does len([1, 2, 3]) return?",
+          "options": [
+            "2",
+            "3",
+            "[1, 2, 3]",
+            "An error"
+          ],
+          "answer": 1,
+          "why": "len counts the items in the list: 3."
+        },
+        {
+          "id": "py2",
+          "difficulty": 2,
+          "q": "Which Python type is immutable?",
+          "options": [
+            "list",
+            "dict",
+            "tuple",
+            "set"
+          ],
+          "answer": 2,
+          "why": "Tuples cannot be changed after creation."
+        },
+        {
+          "id": "py3",
+          "difficulty": 3,
+          "q": "What does [x*x for x in range(4) if x % 2 == 0] produce?",
+          "options": [
+            "[0, 4]",
+            "[0, 1, 4, 9]",
+            "[4]",
+            "[1, 9]"
+          ],
+          "answer": 0,
+          "why": "range(4) gives 0..3; the even ones are 0 and 2, squared to 0 and 4."
+        }
+      ],
+      "mock": {
+        "question": "Explain the difference between a list and a tuple in Python, and when you would use each.",
+        "key_points": [
+          {
+            "id": "mutable",
+            "text": "Lists are mutable",
+            "weight": 35,
+            "groups": [
+              [
+                "list"
+              ],
+              [
+                "mutable",
+                "change",
+                "modify",
+                "append"
+              ]
+            ],
+            "reteach": "A list can be changed after it is created: you can append, remove or replace items.",
+            "follow_up": "Show me one line that changes a list in place, and say what happens if two variables point to it."
+          },
+          {
+            "id": "immutable",
+            "text": "Tuples are immutable",
+            "weight": 35,
+            "groups": [
+              [
+                "tuple"
+              ],
+              [
+                "immutable",
+                "cannot change",
+                "can't change",
+                "cannot be changed",
+                "fixed"
+              ]
+            ],
+            "reteach": "A tuple cannot be changed once created.",
+            "follow_up": "If a tuple holds a list, can you change that list? Why?"
+          },
+          {
+            "id": "use",
+            "text": "When to use each",
+            "weight": 30,
+            "groups": [
+              [
+                "key",
+                "dictionary",
+                "hash",
+                "fixed data",
+                "constant",
+                "record",
+                "coordinates",
+                "return multiple"
+              ]
+            ],
+            "reteach": "Use a tuple for fixed records (and as dictionary keys); use a list for collections that grow or change.",
+            "follow_up": "Why can a tuple be a dictionary key but a list cannot?"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sql",
+      "name": "SQL",
+      "aliases": [
+        "sql",
+        "mysql",
+        "postgresql",
+        "postgres",
+        "database",
+        "queries"
+      ],
+      "search": "sql",
+      "questions": [
+        {
+          "id": "sq1",
+          "difficulty": 1,
+          "q": "Which SQL clause filters rows before grouping?",
+          "options": [
+            "WHERE",
+            "HAVING",
+            "ORDER BY",
+            "GROUP BY"
+          ],
+          "answer": 0,
+          "why": "WHERE filters individual rows; HAVING filters groups."
+        },
+        {
+          "id": "sq2",
+          "difficulty": 2,
+          "q": "An INNER JOIN between two tables returns:",
+          "options": [
+            "All rows from both tables",
+            "Only rows with matching keys in both tables",
+            "All rows from the left table",
+            "Only rows without a match"
+          ],
+          "answer": 1,
+          "why": "INNER JOIN keeps only matching rows."
+        },
+        {
+          "id": "sq3",
+          "difficulty": 3,
+          "q": "Which query counts employees per department?",
+          "options": [
+            "SELECT dept, COUNT(*) FROM emp GROUP BY dept",
+            "SELECT COUNT(dept) FROM emp",
+            "SELECT dept FROM emp WHERE COUNT(*) > 0",
+            "SELECT dept, SUM(*) FROM emp"
+          ],
+          "answer": 0,
+          "why": "GROUP BY dept with COUNT(*) counts rows in each department."
+        }
+      ],
+      "mock": {
+        "question": "What is the difference between WHERE and HAVING in SQL?",
+        "key_points": [
+          {
+            "id": "where",
+            "text": "WHERE filters rows before grouping",
+            "weight": 40,
+            "groups": [
+              [
+                "where"
+              ],
+              [
+                "row",
+                "before group",
+                "individual"
+              ]
+            ],
+            "reteach": "WHERE removes individual rows before any grouping happens.",
+            "follow_up": "Can WHERE use COUNT(*)? Explain what happens."
+          },
+          {
+            "id": "having",
+            "text": "HAVING filters groups after aggregation",
+            "weight": 40,
+            "groups": [
+              [
+                "having"
+              ],
+              [
+                "group",
+                "after",
+                "aggregat"
+              ]
+            ],
+            "reteach": "HAVING filters the groups that GROUP BY produced, using aggregates like COUNT or SUM.",
+            "follow_up": "Write a query that lists departments with more than five employees."
+          },
+          {
+            "id": "example",
+            "text": "Gives an aggregate example",
+            "weight": 20,
+            "groups": [
+              [
+                "count",
+                "sum",
+                "avg",
+                "example",
+                "for example"
+              ]
+            ],
+            "reteach": "Example: HAVING COUNT(*) > 5 keeps only departments with more than five rows.",
+            "follow_up": "Give a real report where you would need HAVING."
+          }
+        ]
+      }
+    },
+    {
+      "id": "dsa",
+      "name": "Data structures and algorithms",
+      "aliases": [
+        "data structures",
+        "algorithms",
+        "dsa",
+        "problem solving",
+        "competitive programming"
+      ],
+      "search": "data structures and algorithms",
+      "questions": [
+        {
+          "id": "ds1",
+          "difficulty": 1,
+          "q": "Binary search on a sorted array of n items takes about:",
+          "options": [
+            "O(n)",
+            "O(log n)",
+            "O(n log n)",
+            "O(1)"
+          ],
+          "answer": 1,
+          "why": "Each step halves the search range."
+        },
+        {
+          "id": "ds2",
+          "difficulty": 2,
+          "q": "Which structure follows Last-In-First-Out?",
+          "options": [
+            "Queue",
+            "Stack",
+            "Heap",
+            "Linked list"
+          ],
+          "answer": 1,
+          "why": "A stack removes the most recently added item first."
+        },
+        {
+          "id": "ds3",
+          "difficulty": 3,
+          "q": "The worst-case time of quicksort with a bad pivot choice is:",
+          "options": [
+            "O(n log n)",
+            "O(n)",
+            "O(n²)",
+            "O(log n)"
+          ],
+          "answer": 2,
+          "why": "Always picking the smallest or largest item as pivot gives n levels of n work."
+        }
+      ],
+      "mock": {
+        "question": "When would you use a hash map instead of an array?",
+        "key_points": [
+          {
+            "id": "lookup",
+            "text": "Fast lookup by key",
+            "weight": 40,
+            "groups": [
+              [
+                "key"
+              ],
+              [
+                "o(1)",
+                "constant",
+                "fast",
+                "quick"
+              ]
+            ],
+            "reteach": "A hash map finds a value by its key in about constant time on average.",
+            "follow_up": "What makes a hash map lookup slow in the worst case?"
+          },
+          {
+            "id": "array",
+            "text": "Arrays are indexed by position",
+            "weight": 30,
+            "groups": [
+              [
+                "array"
+              ],
+              [
+                "index",
+                "position",
+                "contiguous"
+              ]
+            ],
+            "reteach": "An array is best when you access items by numeric position or need order.",
+            "follow_up": "When is an array still the better choice than a hash map?"
+          },
+          {
+            "id": "tradeoff",
+            "text": "Trade-offs",
+            "weight": 30,
+            "groups": [
+              [
+                "collision",
+                "memory",
+                "unordered",
+                "worst case",
+                "no order"
+              ]
+            ],
+            "reteach": "Hash maps use more memory, have no order, and can degrade with collisions.",
+            "follow_up": "How does a hash map handle two keys that land in the same bucket?"
+          }
+        ]
+      }
+    },
+    {
+      "id": "machine_learning",
+      "name": "Machine learning",
+      "aliases": [
+        "machine learning",
+        "ml",
+        "deep learning",
+        "scikit",
+        "tensorflow",
+        "pytorch",
+        "data science"
+      ],
+      "search": "machine learning",
+      "questions": [
+        {
+          "id": "ml1",
+          "difficulty": 1,
+          "q": "Training a model on labelled examples is called:",
+          "options": [
+            "Unsupervised learning",
+            "Supervised learning",
+            "Reinforcement learning",
+            "Clustering"
+          ],
+          "answer": 1,
+          "why": "Labels are the supervision."
+        },
+        {
+          "id": "ml2",
+          "difficulty": 2,
+          "q": "A model scores 99% on training data but 60% on test data. It is most likely:",
+          "options": [
+            "Underfitting",
+            "Overfitting",
+            "Well regularised",
+            "Perfectly calibrated"
+          ],
+          "answer": 1,
+          "why": "A large train-test gap is the sign of overfitting."
+        },
+        {
+          "id": "ml3",
+          "difficulty": 3,
+          "q": "If only 1% of cases are positive, accuracy is a poor metric because:",
+          "options": [
+            "Accuracy cannot exceed 99%",
+            "Predicting all negative already gives 99% accuracy",
+            "Accuracy needs balanced features",
+            "Accuracy ignores the training set"
+          ],
+          "answer": 1,
+          "why": "A useless all-negative model scores 99%; use precision, recall or F1."
+        }
+      ],
+      "mock": {
+        "question": "What is overfitting and how do you reduce it?",
+        "key_points": [
+          {
+            "id": "definition",
+            "text": "Fits the training data too closely",
+            "weight": 35,
+            "groups": [
+              [
+                "overfit"
+              ],
+              [
+                "training",
+                "memori",
+                "noise",
+                "too well"
+              ]
+            ],
+            "reteach": "Overfitting means the model learns noise in the training data instead of the general pattern.",
+            "follow_up": "How would you tell overfitting apart from a data leak?"
+          },
+          {
+            "id": "test",
+            "text": "Performs poorly on unseen data",
+            "weight": 30,
+            "groups": [
+              [
+                "test",
+                "unseen",
+                "new data",
+                "validation"
+              ],
+              [
+                "poor",
+                "worse",
+                "bad",
+                "low",
+                "drop"
+              ]
+            ],
+            "reteach": "The sign is good training performance but poor performance on new data.",
+            "follow_up": "Your validation score is great but production accuracy drops. What do you check first?"
+          },
+          {
+            "id": "fix",
+            "text": "Ways to reduce it",
+            "weight": 35,
+            "groups": [
+              [
+                "regulari",
+                "dropout",
+                "more data",
+                "cross-validation",
+                "cross validation",
+                "early stopping",
+                "simpler model",
+                "pruning"
+              ]
+            ],
+            "reteach": "Use more data, regularisation, dropout, early stopping or a simpler model, and check with cross-validation.",
+            "follow_up": "Pick one way to reduce overfitting and explain why it works."
+          }
+        ]
+      }
+    },
+    {
+      "id": "embedded_c",
+      "name": "Embedded C",
+      "aliases": [
+        "embedded c",
+        "embedded",
+        "microcontroller",
+        "firmware",
+        "arm",
+        "stm32",
+        "arduino",
+        "rtos"
+      ],
+      "search": "embedded c programming",
+      "questions": [
+        {
+          "id": "ec1",
+          "difficulty": 1,
+          "q": "The volatile keyword tells the compiler that a variable:",
+          "options": [
+            "Is stored in flash",
+            "May change outside the program's normal flow",
+            "Cannot be modified",
+            "Is allocated on the heap"
+          ],
+          "answer": 1,
+          "why": "Hardware or an ISR may change it, so it must be re-read every time."
+        },
+        {
+          "id": "ec2",
+          "difficulty": 2,
+          "q": "To set bit 3 of register REG without changing other bits, use:",
+          "options": [
+            "REG = 3;",
+            "REG |= (1 << 3);",
+            "REG &= (1 << 3);",
+            "REG ^= 3;"
+          ],
+          "answer": 1,
+          "why": "OR with a mask that has only bit 3 set."
+        },
+        {
+          "id": "ec3",
+          "difficulty": 3,
+          "q": "Interrupt service routines should generally:",
+          "options": [
+            "Run long computations",
+            "Be short and set flags for the main loop",
+            "Call blocking delays",
+            "Allocate memory dynamically"
+          ],
+          "answer": 1,
+          "why": "Keep ISRs short; do the heavy work in the main loop."
+        }
+      ],
+      "mock": {
+        "question": "Why is volatile needed for a variable shared between an interrupt service routine and the main loop?",
+        "key_points": [
+          {
+            "id": "compiler",
+            "text": "The compiler may optimise the read away",
+            "weight": 35,
+            "groups": [
+              [
+                "compiler"
+              ],
+              [
+                "optimi",
+                "cache",
+                "register",
+                "assume"
+              ]
+            ],
+            "reteach": "Without volatile, the compiler may keep the value in a register and never re-read it.",
+            "follow_up": "What could the compiler do to a polling loop on a non-volatile flag?"
+          },
+          {
+            "id": "outside",
+            "text": "The value changes outside normal flow",
+            "weight": 35,
+            "groups": [
+              [
+                "interrupt",
+                "isr",
+                "hardware",
+                "outside"
+              ]
+            ],
+            "reteach": "An ISR or hardware can change the variable at any time, outside the code the compiler sees.",
+            "follow_up": "Name two things other than an ISR that can change a variable behind the program's back."
+          },
+          {
+            "id": "reread",
+            "text": "Forces a fresh read each time",
+            "weight": 30,
+            "groups": [
+              [
+                "memory",
+                "every time",
+                "each time",
+                "re-read",
+                "reread",
+                "fresh"
+              ]
+            ],
+            "reteach": "volatile forces a fresh read from memory on every access.",
+            "follow_up": "Does volatile make an access atomic? Why or why not?"
+          }
+        ]
+      }
+    },
+    {
+      "id": "signal_processing",
+      "name": "Signal processing",
+      "aliases": [
+        "signal processing",
+        "dsp",
+        "signals",
+        "filters",
+        "fft",
+        "matlab"
+      ],
+      "search": "digital signal processing",
+      "questions": [
+        {
+          "id": "sp_1",
+          "difficulty": 1,
+          "q": "The Nyquist rate for a signal with highest frequency 5 kHz is:",
+          "options": [
+            "5 kHz",
+            "10 kHz",
+            "2.5 kHz",
+            "20 kHz"
+          ],
+          "answer": 1,
+          "why": "Twice the highest frequency."
+        },
+        {
+          "id": "sp_2",
+          "difficulty": 2,
+          "q": "An FIR filter differs from an IIR filter because it:",
+          "options": [
+            "Uses feedback",
+            "Has a finite impulse response and no feedback",
+            "Is always unstable",
+            "Cannot have linear phase"
+          ],
+          "answer": 1,
+          "why": "FIR filters have no feedback, so their impulse response ends."
+        },
+        {
+          "id": "sp_3",
+          "difficulty": 3,
+          "q": "An N-point DFT of a signal sampled at fs gives frequency bins spaced by:",
+          "options": [
+            "fs",
+            "fs/N",
+            "N/fs",
+            "1/N"
+          ],
+          "answer": 1,
+          "why": "The bin spacing is fs/N."
+        }
+      ],
+      "mock": {
+        "question": "Explain aliasing and how to prevent it.",
+        "key_points": [
+          {
+            "id": "what",
+            "text": "High frequencies appear as lower ones",
+            "weight": 35,
+            "groups": [
+              [
+                "alias"
+              ],
+              [
+                "lower frequency",
+                "masquerade",
+                "appear",
+                "fold",
+                "different frequency"
+              ]
+            ],
+            "reteach": "Aliasing makes a high frequency show up as a lower one after sampling.",
+            "follow_up": "A 7 kHz tone is sampled at 10 kHz. Where does it appear?"
+          },
+          {
+            "id": "cause",
+            "text": "Caused by sampling below twice the highest frequency",
+            "weight": 35,
+            "groups": [
+              [
+                "below",
+                "less than",
+                "slower",
+                "under"
+              ],
+              [
+                "nyquist",
+                "twice",
+                "2 times",
+                "double"
+              ]
+            ],
+            "reteach": "It happens when the sampling rate is below twice the highest frequency (the Nyquist rate).",
+            "follow_up": "What is the Nyquist rate for audio up to 20 kHz, and why do CDs use 44.1 kHz?"
+          },
+          {
+            "id": "prevent",
+            "text": "Prevented by filtering or faster sampling",
+            "weight": 30,
+            "groups": [
+              [
+                "anti-alias",
+                "anti alias",
+                "low-pass",
+                "low pass",
+                "lowpass",
+                "filter",
+                "higher sampling",
+                "sample faster",
+                "increase the sampling"
+              ]
+            ],
+            "reteach": "Use an anti-aliasing low-pass filter before sampling, or sample faster.",
+            "follow_up": "Where in the signal chain does the anti-aliasing filter go, and why there?"
+          }
+        ]
+      }
+    },
+    {
+      "id": "digital_electronics",
+      "name": "Digital electronics",
+      "aliases": [
+        "digital electronics",
+        "digital logic",
+        "logic design",
+        "vlsi",
+        "verilog",
+        "vhdl",
+        "fpga"
+      ],
+      "search": "digital electronics",
+      "questions": [
+        {
+          "id": "de1",
+          "difficulty": 1,
+          "q": "The output of a NAND gate is 0 only when:",
+          "options": [
+            "Any input is 0",
+            "All inputs are 1",
+            "All inputs are 0",
+            "Exactly one input is 1"
+          ],
+          "answer": 1,
+          "why": "NAND is NOT of AND: AND is 1 only when all inputs are 1."
+        },
+        {
+          "id": "de2",
+          "difficulty": 2,
+          "q": "A flip-flop stores:",
+          "options": [
+            "One bit",
+            "One byte",
+            "An analog voltage",
+            "Nothing"
+          ],
+          "answer": 0,
+          "why": "A flip-flop holds one bit of state."
+        },
+        {
+          "id": "de3",
+          "difficulty": 3,
+          "q": "The minimum number of 2-input NAND gates needed to build an XOR gate is:",
+          "options": [
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "answer": 2,
+          "why": "The standard NAND-only XOR uses 4 gates."
+        }
+      ],
+      "mock": {
+        "question": "What is the difference between combinational and sequential circuits?",
+        "key_points": [
+          {
+            "id": "comb",
+            "text": "Combinational output depends only on current inputs",
+            "weight": 35,
+            "groups": [
+              [
+                "combinational"
+              ],
+              [
+                "current input",
+                "present input",
+                "only on the input",
+                "only on input",
+                "no memory"
+              ]
+            ],
+            "reteach": "A combinational circuit's output depends only on its present inputs.",
+            "follow_up": "Is a multiplexer combinational or sequential? Explain."
+          },
+          {
+            "id": "seq",
+            "text": "Sequential circuits have memory",
+            "weight": 35,
+            "groups": [
+              [
+                "sequential"
+              ],
+              [
+                "memory",
+                "state",
+                "previous",
+                "past",
+                "flip-flop",
+                "flip flop"
+              ]
+            ],
+            "reteach": "A sequential circuit also depends on stored state, kept in flip-flops.",
+            "follow_up": "What does a flip-flop need that a logic gate does not?"
+          },
+          {
+            "id": "example",
+            "text": "Examples or the clock",
+            "weight": 30,
+            "groups": [
+              [
+                "clock",
+                "counter",
+                "register",
+                "adder",
+                "multiplexer",
+                "mux"
+              ]
+            ],
+            "reteach": "Adders and multiplexers are combinational; counters and registers are sequential and use a clock.",
+            "follow_up": "Name one circuit of each kind you have used in a project."
+          }
+        ]
+      }
+    },
+    {
+      "id": "communication",
+      "name": "Communication",
+      "aliases": [
+        "communication",
+        "teamwork",
+        "team player",
+        "stakeholder",
+        "presentation",
+        "interpersonal"
+      ],
+      "search": "communication skills",
+      "questions": [
+        {
+          "id": "cm1",
+          "difficulty": 1,
+          "q": "In the STAR method, R stands for:",
+          "options": [
+            "Reason",
+            "Result",
+            "Role",
+            "Review"
+          ],
+          "answer": 1,
+          "why": "Situation, Task, Action, Result."
+        },
+        {
+          "id": "cm2",
+          "difficulty": 2,
+          "q": "When you don't know an answer in an interview, the best response is to:",
+          "options": [
+            "Guess confidently",
+            "Say you don't know and explain how you would find out",
+            "Change the topic",
+            "Stay silent"
+          ],
+          "answer": 1,
+          "why": "Honesty plus a method shows how you think."
+        },
+        {
+          "id": "cm3",
+          "difficulty": 3,
+          "q": "A strong answer to 'Tell me about yourself' focuses on:",
+          "options": [
+            "Your full life story",
+            "Relevant experience and why it fits this role",
+            "Hobbies only",
+            "Salary expectations"
+          ],
+          "answer": 1,
+          "why": "Keep it short and relevant to the job."
+        }
+      ],
+      "mock": {
+        "question": "Tell me about a time you solved a difficult problem in a team.",
+        "key_points": [
+          {
+            "id": "situation",
+            "text": "Situation and task",
+            "weight": 25,
+            "groups": [
+              [
+                "situation",
+                "project",
+                "when i",
+                "during",
+                "task",
+                "goal",
+                "we had to"
+              ]
+            ],
+            "reteach": "Start with the situation and what had to be done.",
+            "follow_up": "Set the scene again in two sentences: what was at stake?"
+          },
+          {
+            "id": "action",
+            "text": "Your own action",
+            "weight": 30,
+            "groups": [
+              [
+                "i did",
+                "i built",
+                "i wrote",
+                "i led",
+                "i suggested",
+                "i decided",
+                "i implemented",
+                "i fixed",
+                "i found",
+                "my role"
+              ]
+            ],
+            "reteach": "Say what you yourself did, in the first person.",
+            "follow_up": "What exactly did you do yourself, as opposed to the team?"
+          },
+          {
+            "id": "result",
+            "text": "The result",
+            "weight": 25,
+            "groups": [
+              [
+                "result",
+                "outcome",
+                "improved",
+                "reduced",
+                "increased",
+                "finished",
+                "on time",
+                "%",
+                "percent"
+              ]
+            ],
+            "reteach": "End with the outcome, with a number if you can.",
+            "follow_up": "How did you know it worked? Give a number if you can."
+          },
+          {
+            "id": "team",
+            "text": "Working with others",
+            "weight": 20,
+            "groups": [
+              [
+                "team",
+                "together",
+                "colleague",
+                "teammate",
+                "we "
+              ]
+            ],
+            "reteach": "Show how you worked with the team.",
+            "follow_up": "How did you get the rest of the team on board?"
+          }
+        ]
+      }
+    }
+  ],
+  "sample_jobs": [
+    {
+      "id": "job_embedded",
+      "title": "Graduate Engineer Trainee, Embedded Systems (sample posting)",
+      "text": "We are hiring graduate engineers for our embedded systems team. You will write firmware in Embedded C for ARM microcontrollers, work with digital logic and FPGA test boards, and use signal processing to filter sensor data. Good communication and teamwork are essential."
+    },
+    {
+      "id": "job_data",
+      "title": "Junior Data Analyst (sample posting)",
+      "text": "Join our analytics team as a junior data analyst. You will write SQL queries against PostgreSQL, clean data with Python and pandas, build simple machine learning models, and present findings to stakeholders, so strong communication skills matter."
+    }
+  ]
+}

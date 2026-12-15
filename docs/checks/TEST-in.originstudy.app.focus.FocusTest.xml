@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="in.originstudy.app.focus.FocusTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-12-15T07:57:44" hostname="build-host" time="0.001">
+  <properties/>
+  <testcase name="pauseExpiryAndReboot" classname="in.originstudy.app.focus.FocusTest" time="0.001"/>
+  <testcase name="listsExcludeEssentialApps" classname="in.originstudy.app.focus.FocusTest" time="0.0"/>
+  <system-out><![CDATA[Focus policy tests passed
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

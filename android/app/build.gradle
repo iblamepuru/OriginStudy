@@ -1,0 +1,62 @@
+plugins {
+    id 'com.android.application'
+    id 'org.jetbrains.kotlin.android'
+}
+
+def local = new Properties()
+def props = rootProject.file('local.properties')
+if (props.exists()) props.withInputStream { local.load(it) }
+def secret = { key -> System.getenv(key) ?: local.getProperty(key) }
+def signed = ['ORIGINSTUDY_KEYSTORE','ORIGINSTUDY_KEYSTORE_PASSWORD','ORIGINSTUDY_KEY_ALIAS','ORIGINSTUDY_KEY_PASSWORD'].every { secret(it) }
+def server = providers.gradleProperty("DEFAULT_SERVER_URL").getOrElse("http://10.0.2.2:3000")
+
+android {
+    namespace 'in.originstudy.app'
+    compileSdk 35
+    buildToolsVersion '35.0.0'
+    defaultConfig {
+        applicationId 'in.originstudy.app'
+        minSdk 26
+        targetSdk 35
+        versionCode 1
+        versionName "1.0"
+        buildConfigField 'String', 'DEFAULT_SERVER_URL', groovy.json.JsonOutput.toJson(server)
+    }
+    buildFeatures { buildConfig true }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    kotlinOptions { jvmTarget = '17' }
+    signingConfigs {
+        if (signed) {
+            release {
+                storeFile rootProject.file(secret('ORIGINSTUDY_KEYSTORE'))
+                storePassword secret('ORIGINSTUDY_KEYSTORE_PASSWORD')
+                keyAlias secret('ORIGINSTUDY_KEY_ALIAS')
+                keyPassword secret('ORIGINSTUDY_KEY_PASSWORD')
+            }
+        }
+    }
+    buildTypes {
+        release {
+            if (signed) signingConfig signingConfigs.release
+        }
+    }
+}
+
+tasks.register('bundleStudyUi', Exec) {
+    workingDir rootProject.projectDir
+    commandLine 'bash', 'build-web.sh'
+    outputs.dir('src/main/assets/web')
+    outputs.upToDateWhen { false }
+}
+preBuild.dependsOn bundleStudyUi
+
+dependencies {
+    implementation 'androidx.activity:activity-ktx:1.9.3'
+    implementation 'androidx.webkit:webkit:1.12.1'
+    implementation 'androidx.browser:browser:1.8.0'
+    implementation 'androidx.core:core-ktx:1.15.0'
+    testImplementation 'junit:junit:4.13.2'
+}

@@ -1,0 +1,248 @@
+.reader:has(.subject-grid) {
+  width: min(1080px, 93%);
+}
+.library-link,
+.subject-row,
+.reading-link,
+.library-search {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-align: left;
+  min-width: 0;
+}
+.library-link.panel {
+  grid-column: 1/-1;
+  padding: 15px 19px;
+  color: var(--text);
+  background: white;
+  width: 100%;
+}
+.library-link:hover,
+.reading-link:hover {
+  border-color: #9d8cee;
+}
+.library-link small,
+.subject-row small,
+.reading-link small,
+.subject-card small {
+  display: block;
+  color: #636680;
+  font-size: 13px;
+  font-weight: 450;
+  margin-top: 3px;
+}
+.subject-symbol {
+  display: inline-grid;
+  place-items: center;
+  border-radius: 12px;
+  height: 42px;
+  width: 42px;
+  background: #efebff;
+  color: #6244e7;
+  flex-shrink: 0;
+}
+.shade-1 {
+  color: #02665c;
+  background: #dbf8f5;
+}
+.shade-2 {
+  color: #99500e;
+  background: #fff1d9;
+}
+.shade-3 {
+  color: #1455a9;
+  background: #e1eeff;
+}
+.shade-4 {
+  color: #9b316d;
+  background: #fce3f3;
+}
+.shade-5 {
+  color: #397534;
+  background: #e1f5db;
+}
+.library-search {
+  border: 1px solid var(--line);
+  background: white;
+  padding: 0 16px;
+  border-radius: 14px;
+  color: var(--muted);
+}
+.library-search input {
+  padding: 15px 0;
+  background: transparent;
+  border: 0;
+  flex: 1;
+  min-width: 0;
+}
+.subject-filters {
+  display: flex;
+  gap: 7px;
+  flex-wrap: wrap;
+  margin-bottom: 8px;
+}
+.subject-filters button {
+  padding: 8px 12px;
+  border-radius: 22px;
+  color: #515372;
+  background: white;
+  border: 1px solid var(--line);
+  font-size: 14px;
+  font-weight: 550;
+}
+.subject-filters button[aria-pressed="true"] {
+  background: var(--primary);
+  color: white;
+  border-color: var(--primary);
+}
+.subject-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
+  gap: 15px;
+}
+.subject-card.panel,
+.track-next.panel {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  align-items: flex-start;
+  padding: 20px;
+}
+.subject-card h3,
+.library h2,
+.library h3,
+.track-next h2 {
+  margin: 0;
+  line-height: 1.25;
+}
+.subject-card h3 {
+  font-size: 17px;
+}
+.subject-card > div {
+  width: 100%;
+}
+.subject-card .text-link {
+  margin-top: auto;
+}
+.subject-row {
+  width: 100%;
+  border-top: 1px solid var(--line);
+  padding: 13px 0;
+  font-size: 14px;
+  line-height: 1.4;
+  color: var(--text);
+}
+.subject-row svg,
+.reading-link svg {
+  color: #807aaa;
+  flex-shrink: 0;
+}
+.subject-row:hover {
+  color: var(--primary);
+}
+.library-read p {
+  font-size: 16px;
+  line-height: 1.65;
+  color: #343552;
+  margin: 0;
+}
+.library-example {
+  padding: 17px;
+  background: #f4f2ff;
+  border-radius: 14px;
+}
+.library-example b {
+  display: block;
+  color: #5236c7;
+  margin-bottom: 5px;
+}
+.reading-link {
+  color: #5033b8;
+}
+.track-next .btn {
+  margin-top: auto;
+}
+.track-plan h2 {
+  margin-bottom: 15px;
+}
+.library-read .check-q {
+  display: grid;
+  gap: 8px;
+}
+@media (max-width: 540px) {
+  .subject-filters button {
+    padding: 8px 10px;
+    font-size: 13px;
+  }
+  .library-link.panel {
+    padding: 13px 12px;
+    gap: 8px;
+  }
+  .library-link small {
+    font-size: 12px;
+  }
+  .subject-row {
+    gap: 8px;
+  }
+}
+button.bare.subject-row {
+  padding: 11px 0;
+  border-top: 1px solid var(--line);
+  min-height: 44px;
+  text-align: left;
+  justify-content: flex-start;
+}
+.subject-row .subject-symbol svg {
+  color: inherit;
+}
+.subject-card .bare.text-link {
+  min-height: 32px;
+}
+.library .library-search input {
+  border: 0;
+  border-radius: 8px;
+  font-size: 16px;
+}
+.library-search:focus-within {
+  border-color: var(--primary);
+}
+.library-read .check-q .option {
+  text-align: left;
+  min-height: 42px;
+}
+.library .subject-filters button {
+  min-height: 38px;
+}
+.library-read h3 {
+  margin-top: 10px;
+}
+.track-plan .subject-row {
+  line-height: 1.25;
+}
+.bare.library-link {
+  text-align: left;
+}
+.library-link .grow {
+  min-width: 0;
+}
+.subject-card .subject-row .grow {
+  overflow-wrap: anywhere;
+}
+.library .subject-row small {
+  white-space: normal;
+}
+.subject-card .subject-row small {
+  white-space: nowrap;
+}
+@media (max-width: 500px) {
+  .subject-row small {
+    max-width: 48%;
+  }
+  .library .subject-row .grow small {
+    max-width: none;
+  }
+  .library .subject-row {
+    font-size: 15px;
+  }
+}

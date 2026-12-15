@@ -1,0 +1,76 @@
+{
+  "built": "2026-12-13",
+  "builder": "tools/pack-builder/build_pack.py",
+  "packs": [
+    {
+      "file": "gate-ece.json",
+      "kind": "learning",
+      "track": "gate-ece",
+      "version": "0.3.0",
+      "languages": [
+        "en",
+        "hi",
+        "ta",
+        "te",
+        "kn",
+        "ml",
+        "bn",
+        "mr",
+        "gu",
+        "ta-Latn",
+        "hi-Latn"
+      ],
+      "items": 35,
+      "sha256": "f6222b2255dc50fef08af4de4498ae0cddbb8b56401d2ae8c6ec1552fb9cc2a4",
+      "source": "Original content written for OriginStudy; reviewed by the team before release."
+    },
+    {
+      "file": "interview-skills.json",
+      "kind": "interview",
+      "track": null,
+      "version": "0.2.0",
+      "languages": [
+        "en"
+      ],
+      "items": 8,
+      "sha256": "aebb5c8fb50e48d210fd32e3059a0109c2ffca58284aca82cd57815fbd1863b4",
+      "source": "Original content written for OriginStudy; reviewed by the team before release."
+    },
+    {
+      "file": "hr-questions.json",
+      "kind": "hr",
+      "track": "hr-round",
+      "version": "0.1.0",
+      "languages": [
+        "en"
+      ],
+      "items": 7,
+      "sha256": "42c2668e779926ac6c023b7d1ff89dd1476d11877e7ff79364a4b776d130390d",
+      "source": "Original content written for OriginStudy; reviewed by the team before release."
+    },
+    {
+      "file": "library.json",
+      "kind": "library",
+      "track": "library",
+      "version": "1.0.0",
+      "languages": [
+        "en"
+      ],
+      "items": 42,
+      "sha256": "5f51ecfba0ec27de3c99883b69d5c83db4b64579fcd1b2f911a9d94ece423dd5",
+      "source": "OriginStudy introductory lessons and practice questions."
+    },
+    {
+      "file": "recall.json",
+      "kind": "recall",
+      "track": null,
+      "version": "1.0.0",
+      "languages": [
+        "en"
+      ],
+      "items": 47,
+      "sha256": "c3db2f63938cce96e553516c8a370f3f754811ded05e13a80f850a2a2a914e4f",
+      "source": "Original follow-up questions for Daily recall."
+    }
+  ]
+}

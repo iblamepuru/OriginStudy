@@ -1,0 +1,325 @@
+.advisor-banner,
+.ad-question {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  grid-column: 1/-1;
+  color: white;
+  background: linear-gradient(112deg, #232057, #433196 58%, #674cd7);
+  border-radius: 19px;
+  padding: 20px 23px;
+}
+.advisor-banner::after,
+.ad-question::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: -160px -3% -130px 28%;
+  background: repeating-radial-gradient(
+    ellipse at 62% 50%,
+    transparent 0 11px,
+    #c8bfff38 12px 13px,
+    transparent 14px 17px
+  );
+  mask-image: linear-gradient(90deg, transparent, black 60%, transparent);
+  transform: rotate(-21deg);
+}
+.ad-motif {
+  border-radius: 17px;
+  display: grid;
+  place-items: center;
+  background: #ffffff1a;
+  border: 1px solid #ffffff42;
+  color: #b1ffeb;
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+}
+.advisor-banner strong {
+  display: block;
+  font:
+    750 18px/1.36 Manrope,
+    DM,
+    sans-serif;
+  letter-spacing: -0.02em;
+}
+.advisor-banner small,
+.ad-question small {
+  color: #b1ffeb;
+  font-weight: 650;
+  display: block;
+  font-size: 13px;
+  margin-bottom: 3px;
+}
+.ad-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+.advisor-banner .btn,
+.ad-question .btn {
+  background: white;
+  color: #4533ad;
+  border: 0;
+  padding: 11px 17px;
+}
+.advisor-banner .btn:hover,
+.ad-question .btn:hover {
+  background: #eeeaff;
+}
+.advisor-banner .ad-alt {
+  background: #34256e80;
+  color: white;
+  border: 1px solid #ffffff60;
+}
+.advisor-banner .ad-alt:hover {
+  background: #382679;
+}
+.advice .card {
+  gap: 15px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+.advice .card small {
+  color: #60627c;
+  font-size: 13px;
+  line-height: 1.48;
+}
+.advice .ad-question {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 11px;
+  overflow-wrap: anywhere;
+}
+.advice .ad-question h2 {
+  color: white;
+  line-height: 1.4;
+  font-size: 21px;
+}
+.advice .ad-question .btn {
+  padding: 6px 12px;
+  min-height: 36px;
+}
+.advice .card p {
+  margin: 3px 0;
+  line-height: 1.55;
+}
+.advice .card .ad-model,
+.ad-model,
+.ad-caption,
+.ad-duration {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: #5439c5;
+  font-weight: 700;
+}
+.advice svg,
+.ad-actions svg {
+  flex-shrink: 0;
+}
+.ad-duration,
+.ad-metrics small[data-status] {
+  padding: 5px 10px;
+  border-radius: 12px;
+  background: #eef0f8;
+  color: #4a4e72;
+  font-size: 13px;
+  white-space: nowrap;
+}
+.ad-choices {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+.ad-choices button {
+  border: 1px solid #dddcea;
+  background: white;
+  color: #383954;
+  border-radius: 12px;
+  padding: 10px 4px;
+  min-height: 46px;
+  font-weight: 600;
+  font-size: 14px;
+}
+.ad-choices button[aria-pressed="true"] {
+  border-color: #6846e7;
+  color: #4f30ce;
+  background: #f1edff;
+  box-shadow: inset 0 0 0 0.5px #6846e7;
+}
+.ad-fact {
+  background: #eefaf6;
+  color: #165744;
+  padding: 15px;
+  border-radius: 13px;
+}
+.ad-option.bare {
+  border-top: 1px solid var(--line);
+  text-align: left;
+  padding: 13px 0 0;
+  gap: 10px;
+  min-height: 48px;
+}
+.ad-option .grow {
+  font-weight: 680;
+}
+.ad-option .grow small {
+  display: block;
+  margin-top: 4px;
+  font-weight: 450;
+}
+.ad-option > small {
+  white-space: nowrap;
+}
+.ad-source {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  border-top: 1px solid var(--line);
+  padding-top: 12px;
+}
+.advice .ad-picker {
+  gap: 9px;
+}
+.advice select,
+.advice textarea {
+  width: 100%;
+  max-width: 100%;
+  font-size: 16px;
+}
+.advice .ad-draft {
+  white-space: pre-wrap;
+  color: #4d5169;
+}
+.advice .ad-metrics {
+  display: grid;
+  gap: 10px;
+  font-size: 14px;
+}
+.advice .ad-metrics [data-status="covered"] {
+  background: #e6f9f1;
+  color: #117455;
+}
+.advice .ad-metrics [data-status="missing"] {
+  background: #fff0de;
+  color: #934314;
+}
+.advice details summary {
+  cursor: pointer;
+  color: #4a36b1;
+  font-weight: 650;
+}
+.ad-step {
+  display: grid;
+  grid-template-columns: 36px 1fr;
+  gap: 12px;
+}
+.ad-step > span {
+  background: #eeeaff;
+  border-radius: 12px;
+  color: #5032ba;
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  font-weight: 800;
+}
+.ad-step:nth-of-type(2) > span {
+  background: #e1f9f2;
+  color: #06694e;
+}
+.ad-step:nth-of-type(3) > span {
+  background: #fff0de;
+  color: #994408;
+}
+.ad-step small {
+  white-space: nowrap;
+}
+@media (max-width: 760px) {
+  .advisor-banner {
+    gap: 12px;
+    flex-wrap: wrap;
+    padding: 17px;
+  }
+  .advisor-banner .ad-actions {
+    width: 100%;
+    gap: 8px;
+  }
+  .advisor-banner .btn {
+    flex: 1;
+    padding: 10px 7px;
+    font-size: 14px;
+  }
+  .advisor-banner strong {
+    font-size: 16px;
+  }
+  .ad-motif {
+    width: 39px;
+    height: 39px;
+    border-radius: 12px;
+  }
+  .advice .card {
+    gap: 13px;
+    padding: 17px;
+  }
+  .advice .ad-question {
+    padding: 17px;
+  }
+  .advice .ad-question h2 {
+    font-size: 19px;
+  }
+  .ad-choices button {
+    font-size: 13px;
+  }
+  .ad-choice button {
+    min-height: 45px;
+  }
+  .advice .ad-source {
+    font-size: 12px;
+    gap: 5px;
+  }
+}
+.advice .ad-question .btn.outline {
+  background: white;
+  border: none;
+  color: #46349c;
+}
+.advice .ad-question .listen .muted {
+  color: white;
+}
+.advice:has(.ad-response) .ad-picker {
+  order: 2;
+}
+.card.countdown {
+  color: var(--text);
+  background: white;
+  gap: 5px;
+  padding: 15px 20px;
+  overflow-wrap: anywhere;
+}
+.card.countdown .muted {
+  color: #6354b0;
+  font-weight: 650;
+}
+.card.countdown .big-white {
+  font-size: 20px;
+  font-weight: 750;
+}
+.advisor-banner .ad-actions {
+  align-items: stretch;
+}
+@media (max-width: 460px) {
+  .advisor-banner .ad-actions .ad-alt {
+    flex: 1.32;
+  }
+  .advisor-banner .ad-actions .ad-alt svg {
+    display: none;
+  }
+}

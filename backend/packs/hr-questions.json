@@ -1,0 +1,480 @@
+{
+  "version": "0.1.0",
+  "track": "hr-round",
+  "note": "HR-round practice questions written for OriginStudy. Frames and rubrics are guidance, not company policy.",
+  "questions": [
+    {
+      "id": "hr_intro",
+      "q": "Tell me about yourself.",
+      "why": "Checks whether you can summarise your background and link it to this role in about a minute.",
+      "frame": [
+        "Present: your degree or current role, in one line",
+        "Past: one or two experiences that prove a relevant skill",
+        "Future: why this role is the next step"
+      ],
+      "pitfalls": [
+        "Reciting your whole résumé",
+        "Starting with your hometown and family",
+        "Ending without linking to the role"
+      ],
+      "key_points": [
+        {
+          "id": "present",
+          "text": "Current role or studies",
+          "weight": 30,
+          "groups": [
+            [
+              "final year",
+              "graduate",
+              "student",
+              "currently",
+              "i am a",
+              "i'm a",
+              "working as",
+              "degree",
+              "b.tech",
+              "btech",
+              "b.e",
+              "engineering"
+            ]
+          ],
+          "reteach": "Open with who you are now: your degree or current role."
+        },
+        {
+          "id": "proof",
+          "text": "A relevant experience with evidence",
+          "weight": 40,
+          "groups": [
+            [
+              "project",
+              "internship",
+              "built",
+              "worked",
+              "developed",
+              "designed",
+              "led",
+              "intern"
+            ]
+          ],
+          "reteach": "Give one experience that proves a skill this job needs, with what you did."
+        },
+        {
+          "id": "fit",
+          "text": "Why this role",
+          "weight": 30,
+          "groups": [
+            [
+              "this role",
+              "this position",
+              "this job",
+              "your team",
+              "your company",
+              "looking for",
+              "next step",
+              "excited",
+              "interested"
+            ]
+          ],
+          "reteach": "Close by linking your experience to this role."
+        }
+      ]
+    },
+    {
+      "id": "hr_ctc",
+      "q": "What are your salary expectations?",
+      "why": "Checks whether you know your market range and can negotiate without closing the conversation.",
+      "frame": [
+        "Show you researched the range for this role and city",
+        "Give a range rather than one number",
+        "Say you are flexible for the right role and learning"
+      ],
+      "pitfalls": [
+        "Quoting a number with no basis",
+        "Saying \"anything is fine\"",
+        "Asking about salary before showing interest in the work"
+      ],
+      "key_points": [
+        {
+          "id": "research",
+          "text": "Based on research",
+          "weight": 35,
+          "groups": [
+            [
+              "research",
+              "market",
+              "industry",
+              "standard",
+              "similar roles",
+              "range for",
+              "per annum",
+              "lpa",
+              "ctc"
+            ]
+          ],
+          "reteach": "Mention that your figure is based on what similar roles pay."
+        },
+        {
+          "id": "range",
+          "text": "Gives a range",
+          "weight": 35,
+          "groups": [
+            [
+              "range",
+              "between",
+              "to "
+            ]
+          ],
+          "reteach": "Give a range, for example \"between 4 and 5 LPA\"."
+        },
+        {
+          "id": "flexible",
+          "text": "Open to discussion",
+          "weight": 30,
+          "groups": [
+            [
+              "flexible",
+              "negotiable",
+              "open to",
+              "discuss",
+              "depends on",
+              "learning",
+              "growth"
+            ]
+          ],
+          "reteach": "Show you are open to discussing the full offer."
+        }
+      ]
+    },
+    {
+      "id": "hr_notice",
+      "q": "What is your notice period, and can you join early?",
+      "why": "Checks your availability and whether you handle commitments honestly.",
+      "frame": [
+        "State your notice period exactly",
+        "Say whether a buyout or early release is possible",
+        "Show you will hand over your work properly"
+      ],
+      "pitfalls": [
+        "Promising an early date you cannot keep",
+        "Saying you will leave without serving notice"
+      ],
+      "key_points": [
+        {
+          "id": "period",
+          "text": "States the period",
+          "weight": 40,
+          "groups": [
+            [
+              "notice period",
+              "days",
+              "month",
+              "weeks",
+              "immediately",
+              "immediate joiner",
+              "available from"
+            ]
+          ],
+          "reteach": "Say your notice period clearly, for example \"60 days\"."
+        },
+        {
+          "id": "early",
+          "text": "Early joining option",
+          "weight": 30,
+          "groups": [
+            [
+              "buyout",
+              "early release",
+              "negotiate",
+              "earlier",
+              "try to",
+              "release"
+            ]
+          ],
+          "reteach": "Say whether an early release or buyout is possible."
+        },
+        {
+          "id": "handover",
+          "text": "Responsible handover",
+          "weight": 30,
+          "groups": [
+            [
+              "handover",
+              "hand over",
+              "transition",
+              "complete",
+              "wrap up",
+              "responsib"
+            ]
+          ],
+          "reteach": "Show you will complete your handover properly."
+        }
+      ]
+    },
+    {
+      "id": "hr_relocate",
+      "q": "Are you willing to relocate?",
+      "why": "Checks your flexibility and whether location could block the offer.",
+      "frame": [
+        "Answer directly",
+        "If yes, show you have thought about it",
+        "If there are limits, state them with a reason and an alternative"
+      ],
+      "pitfalls": [
+        "A vague \"maybe\"",
+        "Agreeing and then refusing after the offer"
+      ],
+      "key_points": [
+        {
+          "id": "answer",
+          "text": "A direct answer",
+          "weight": 40,
+          "groups": [
+            [
+              "yes",
+              "willing",
+              "open to",
+              "happy to",
+              "prefer",
+              "can relocate",
+              "no,"
+            ]
+          ],
+          "reteach": "Give a direct yes or no first."
+        },
+        {
+          "id": "reason",
+          "text": "Reason or plan",
+          "weight": 35,
+          "groups": [
+            [
+              "because",
+              "family",
+              "plan",
+              "already",
+              "opportunity",
+              "learn",
+              "city"
+            ]
+          ],
+          "reteach": "Add a short reason or how you would manage the move."
+        },
+        {
+          "id": "alternative",
+          "text": "Alternative if limited",
+          "weight": 25,
+          "groups": [
+            [
+              "remote",
+              "hybrid",
+              "after",
+              "within",
+              "time",
+              "alternative",
+              "for the first"
+            ]
+          ],
+          "reteach": "If you have limits, offer an alternative such as a start date or hybrid work."
+        }
+      ]
+    },
+    {
+      "id": "hr_gap",
+      "q": "Can you explain the gap in your education or career?",
+      "why": "Checks honesty and what you did with the time.",
+      "frame": [
+        "State the reason briefly and honestly",
+        "Say what you learned or did during the gap",
+        "Show you are ready now"
+      ],
+      "pitfalls": [
+        "Hiding or inventing the reason",
+        "Over-explaining personal details"
+      ],
+      "key_points": [
+        {
+          "id": "reason",
+          "text": "Honest reason",
+          "weight": 30,
+          "groups": [
+            [
+              "because",
+              "preparing",
+              "health",
+              "family",
+              "exam",
+              "upsc",
+              "gate",
+              "took time"
+            ]
+          ],
+          "reteach": "Give the reason in one sentence."
+        },
+        {
+          "id": "used",
+          "text": "Productive use of the time",
+          "weight": 40,
+          "groups": [
+            [
+              "learned",
+              "course",
+              "certificat",
+              "project",
+              "practised",
+              "practiced",
+              "freelance",
+              "built",
+              "studied"
+            ]
+          ],
+          "reteach": "Say what you learned or built during the gap."
+        },
+        {
+          "id": "ready",
+          "text": "Ready now",
+          "weight": 30,
+          "groups": [
+            [
+              "ready",
+              "now",
+              "focused",
+              "committed",
+              "looking forward",
+              "excited"
+            ]
+          ],
+          "reteach": "End by showing you are ready to start."
+        }
+      ]
+    },
+    {
+      "id": "hr_why_company",
+      "q": "Why do you want to join our company?",
+      "why": "Checks whether you researched the company and want this role, not just any job.",
+      "frame": [
+        "One specific fact about the company or its products",
+        "How it connects to your skills or goals",
+        "What you would contribute"
+      ],
+      "pitfalls": [
+        "Generic praise (\"good company\", \"good brand\")",
+        "Only talking about salary or location"
+      ],
+      "key_points": [
+        {
+          "id": "specific",
+          "text": "A specific fact about the company",
+          "weight": 40,
+          "groups": [
+            [
+              "product",
+              "project",
+              "customers",
+              "work on",
+              "known for",
+              "recently",
+              "your team",
+              "technology"
+            ]
+          ],
+          "reteach": "Name something specific the company does."
+        },
+        {
+          "id": "connect",
+          "text": "Connects to your skills",
+          "weight": 30,
+          "groups": [
+            [
+              "my skills",
+              "my experience",
+              "i have",
+              "background",
+              "interested in",
+              "matches"
+            ]
+          ],
+          "reteach": "Link that fact to your own skills or interests."
+        },
+        {
+          "id": "contribute",
+          "text": "What you will contribute",
+          "weight": 30,
+          "groups": [
+            [
+              "contribute",
+              "bring",
+              "help",
+              "add value",
+              "deliver"
+            ]
+          ],
+          "reteach": "Say what you would bring to the team."
+        }
+      ]
+    },
+    {
+      "id": "hr_weakness",
+      "q": "What is your biggest weakness?",
+      "why": "Checks self-awareness and whether you work on your gaps.",
+      "frame": [
+        "A real weakness that is not core to the job",
+        "A concrete example",
+        "What you are doing about it, with progress"
+      ],
+      "pitfalls": [
+        "A disguised strength (\"I work too hard\")",
+        "A weakness central to the role"
+      ],
+      "key_points": [
+        {
+          "id": "real",
+          "text": "A real weakness",
+          "weight": 30,
+          "groups": [
+            [
+              "weakness",
+              "i struggle",
+              "i used to",
+              "not good at",
+              "difficult for me",
+              "i tend to"
+            ]
+          ],
+          "reteach": "Name a real weakness honestly."
+        },
+        {
+          "id": "example",
+          "text": "An example",
+          "weight": 30,
+          "groups": [
+            [
+              "for example",
+              "once",
+              "when i",
+              "in my",
+              "during"
+            ]
+          ],
+          "reteach": "Give one short example."
+        },
+        {
+          "id": "improve",
+          "text": "Steps to improve",
+          "weight": 40,
+          "groups": [
+            [
+              "now i",
+              "improving",
+              "working on",
+              "practise",
+              "practice",
+              "started",
+              "course",
+              "learned to"
+            ]
+          ],
+          "reteach": "Say what you are doing to improve, and how it is going."
+        }
+      ]
+    }
+  ]
+}

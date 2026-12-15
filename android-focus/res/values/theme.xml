@@ -1,0 +1,9 @@
+<resources>
+    <string name="description">Return to Home when you open an app on your block list during an active focus session. Only app IDs are checked. No screen contents are read. Pause or finish to stop blocking.</string>
+    <style name="FocusTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#F7F8FC</item>
+        <item name="android:statusBarColor">#F7F8FC</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">#231F42</item>
+    </style>
+</resources>

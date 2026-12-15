@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta charset="UTF-8">
+<link rel="icon" href="data:,">
+<title>OriginStudy · Pocket revision</title>
+<style>
+*{box-sizing:border-box}body{color:#201d39;background:#f5f4fc;margin:auto;padding:24px;max-width:650px;font:16px/1.6 system-ui,sans-serif}
+header,footer{display:flex;justify-content:space-between;align-items:center;gap:12px}strong,a{color:#563ad2}
+select,button{border:1px solid #dedbee;background:white;font:inherit;color:inherit;padding:10px;border-radius:12px;cursor:pointer;max-width:100%}
+h1{margin:26px 0 4px;letter-spacing:-1px;font-size:27px}#topic{width:100%;margin-top:16px}
+article{margin:16px 0;background:white;border:1px solid #dedbee;border-radius:18px;padding:19px}
+article button{display:block;width:100%;text-align:left;margin-top:9px}
+footer button{background:#6244e7;color:#fff;padding:10px 22px}
+small{color:#676281}button.correct{background:#e4faf2;border-color:#178666}button.wrong{background:#fff3ee;border-color:#e96339}
+</style>
+<header><strong>OriginStudy</strong><select aria-label="Language" id="language"><option value="en">English</option><option value="ta">தமிழ்</option><option value="hi">हिन्दी</option><option value="te">తెలుగు</option><option value="mr">मराठी</option><option value="bn">বাংলা</option><option value="gu">ગુજરાતી</option><option value="kn">ಕನ್ನಡ</option><option value="ml">മലയാളം</option></select></header>
+<h1>Pocket revision</h1>
+<small>Works offline. Multilingual summaries are available for ECE. Other lessons are in English. Scores stay on this page.</small>
+<select id="topic" aria-label="Topic"></select>
+<p id="lesson"></p>
+<article><b id="prompt"></b><div id="options"></div><p id="why" aria-live="polite"></p></article>
+<footer><small id="progress"></small><button id="next">Next question →</button></footer>
+<p id="lab"><a href="/?practice=lab">Open Pocket Lab · offline sound experiments</a></p>
+<p id="retry"><a href="/">Reconnect to OriginStudy</a></p>
+<script>
+const pack = __PACK__;
+const get = id=>document.getElementById(id);
+if(location.protocol==="file:")get("retry").hidden=get("lab").hidden=true;
+let i=0;
+pack.forEach((c,n)=> get("topic").add(new Option(c.title,n)));
+function show(){
+  const c=pack[get("topic").value], q=c.questions[i];
+  get("lesson").textContent=c.briefs[get("language").value] || c.lesson;
+  get("prompt").textContent=q.q;
+  get("progress").textContent=(i+1)+" of "+c.questions.length;
+  get("why").textContent="";
+  const choices=q.options.map((o,k)=>{
+    const btn=document.createElement("button");
+    btn.textContent=o;
+    btn.onclick=()=>{
+      choices.forEach(x=>x.disabled=true);
+      choices[q.answer].className="correct";
+      if(k!==q.answer)btn.className="wrong";
+      get("why").textContent=(k===q.answer?"Correct. ":"Try again next time. ")+q.why;
+    };
+    return btn;
+  });
+  get("options").replaceChildren(...choices);
+}
+get("topic").onchange=()=>{i=0;show()};
+get("language").onchange=show;
+get("next").onclick=()=>{
+ if(++i>=pack[get("topic").value].questions.length){i=0;get("topic").value=(Number(get("topic").value)+1)%pack.length}
+ show();
+};
+show();
+</script>
+</html>

@@ -1,0 +1,10 @@
+{
+  "name": "originstudy-browser-checks",
+  "private": true,
+  "scripts": {
+    "test": "node flows.cjs && node lab.cjs && node roles.cjs && node library.cjs && node chat.cjs && node advisor.cjs && node studio.cjs && node focus.cjs"
+  },
+  "devDependencies": {
+    "playwright": "1.56.1"
+  }
+}

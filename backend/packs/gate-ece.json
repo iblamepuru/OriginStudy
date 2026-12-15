@@ -1,0 +1,1694 @@
+{
+  "track": "gate-ece",
+  "name": "GATE ECE: Signals and Sampling",
+  "version": "0.3.0",
+  "language": "en",
+  "concepts": [
+    {
+      "id": "sine_waves",
+      "title": "Sine waves",
+      "prerequisites": [],
+      "simulation": null,
+      "lesson": "A sine wave is the smoothest repeating wave there is. It rises, falls and repeats every full turn of 360 degrees (2π radians). Any sine wave is described by three numbers: its amplitude A (how tall it is), its frequency f (how often it repeats each second) and its phase φ (where it starts). We write it as x(t) = A sin(2πft + φ). Example: the AC supply at home is a sine wave that repeats 50 times every second.",
+      "methods": {
+        "analogy": "Think of a point on a spinning cycle wheel. If you track only its height as the wheel turns, the height goes up and down smoothly and repeats every turn. That up-and-down trace is a sine wave.",
+        "step_by_step": "Step 1: draw a circle. Step 2: walk around it at a steady speed. Step 3: at each moment, mark your height. Step 4: plot height against time. The curve you get is sin, and one full trip round the circle is one cycle.",
+        "memory_trick": "Remember 'A-F-P': Amplitude is how tall, Frequency is how fast, Phase is where it starts."
+      },
+      "key_points": [
+        {
+          "id": "repeat",
+          "text": "A sine wave is a smooth wave that repeats",
+          "weight": 40,
+          "groups": [
+            [
+              "repeat",
+              "periodic",
+              "oscillat",
+              "again and again",
+              "cycle",
+              "திரும்ப",
+              "மீண்டும் மீண்டும்",
+              "சுழற்சி",
+              "thirumba",
+              "meendum",
+              "दोहरा",
+              "पुनरावृत्ती",
+              "పునరావృత",
+              "ಪುನರಾವರ್ತ",
+              "ആവർത്ത",
+              "পুনরাবৃত্ত",
+              "પુનરાવર્ત",
+              "चक्र",
+              "చక్ర",
+              "ಚಕ್ರ",
+              "ചക്ര",
+              "চক্র",
+              "ચક્ર"
+            ],
+            [
+              "smooth",
+              "curve",
+              "wave",
+              "sin",
+              "அலை",
+              "வளைவு",
+              "சைன்",
+              "alai",
+              "तरंग",
+              "తరంగ",
+              "ತರಂಗ",
+              "തരംഗ",
+              "তরঙ্গ",
+              "તરંગ",
+              "साइन",
+              "సైన్",
+              "ಸೈನ್",
+              "സൈൻ",
+              "সাইন",
+              "સાઇન"
+            ]
+          ],
+          "reteach": "The key idea: a sine wave repeats the same smooth shape again and again. One full repeat is one cycle."
+        },
+        {
+          "id": "afp",
+          "text": "It is described by amplitude, frequency and phase",
+          "weight": 40,
+          "groups": [
+            [
+              "amplitude",
+              "height",
+              "peak",
+              "வீச்ச",
+              "உயர",
+              "ஆம்ப்ளிட்யூட்",
+              "veechu",
+              "uyaram",
+              "आयाम",
+              "వ్యాప్తి",
+              "ವೈಶಾಲ್ಯ",
+              "ആയതി",
+              "বিস্তার",
+              "કંપવિસ્તાર"
+            ],
+            [
+              "frequenc",
+              "how fast",
+              "cycles per second",
+              "அதிர்வெண்",
+              "ஃப்ரீக்வன்ஸி",
+              "ஃப்ரீக்வென்சி",
+              "ஃப்ரீக்வன்சி",
+              "athirvenn",
+              "adhirvenn",
+              "आवृत्ति",
+              "वारंवार",
+              "పౌనఃపున",
+              "ಆವೃತ್ತಿ",
+              "ആവൃത്തി",
+              "কম্পাঙ্ক",
+              "આવૃત્તિ"
+            ],
+            [
+              "phase",
+              "start",
+              "shift",
+              "கட்டம்",
+              "ஃபேஸ்",
+              "kattam",
+              "फेज़",
+              "कला",
+              "దశ",
+              "ಹಂತ",
+              "ഫേസ്",
+              "দশা",
+              "કળા"
+            ]
+          ],
+          "reteach": "Every sine wave needs three numbers: amplitude (height), frequency (speed of repeating) and phase (where it starts)."
+        },
+        {
+          "id": "formula",
+          "text": "x(t) = A sin(2πft + φ)",
+          "weight": 20,
+          "groups": [
+            [
+              "sin(",
+              "2π",
+              "2pi",
+              "2 pi",
+              "formula",
+              "a sin",
+              "சூத்திர",
+              "ஃபார்முலா",
+              "soothiram",
+              "sooththiram"
+            ]
+          ],
+          "reteach": "The formula ties it together: x(t) = A sin(2πft + φ). A sets the height, f the speed, φ the start."
+        }
+      ],
+      "misconceptions": [
+        {
+          "label": "Thinks amplitude and frequency are the same thing",
+          "patterns": [
+            "amplitude is frequency",
+            "amplitude means frequency",
+            "frequency is the height"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "sw1",
+          "difficulty": 1,
+          "tag": "cycle",
+          "q": "The value of sin(θ) repeats every:",
+          "options": [
+            "90°",
+            "180°",
+            "360° (2π radians)",
+            "720°"
+          ],
+          "answer": 2,
+          "why": "One full cycle of a sine is 360°, which is 2π radians."
+        },
+        {
+          "id": "sw2",
+          "difficulty": 2,
+          "tag": "amplitude",
+          "q": "In x(t) = 5 sin(2π·50t), the amplitude is:",
+          "options": [
+            "50",
+            "5",
+            "2π",
+            "100"
+          ],
+          "answer": 1,
+          "why": "The number in front of sin is the amplitude: 5."
+        },
+        {
+          "id": "sw3",
+          "difficulty": 3,
+          "tag": "phase",
+          "q": "Shifting a sine wave left or right in time changes its:",
+          "options": [
+            "Amplitude",
+            "Frequency",
+            "Phase",
+            "Period"
+          ],
+          "answer": 2,
+          "why": "A time shift changes where the wave starts, which is its phase."
+        },
+        {
+          "id": "sw4",
+          "difficulty": 2,
+          "tag": "cycle",
+          "q": "In x(t) = A sin(2πft), what is x at t = 0?",
+          "options": [
+            "A",
+            "0",
+            "2πf",
+            "1"
+          ],
+          "answer": 1,
+          "why": "sin(0) = 0, so x(0) = 0."
+        }
+      ],
+      "teach": {
+        "core_idea": "A sine wave is the basic repeating wave, and three numbers describe it completely: x(t) = A sin(2πft + φ), with amplitude A, frequency f and phase φ.",
+        "keywords": [
+          "sine wave",
+          "amplitude",
+          "frequency",
+          "phase",
+          "period",
+          "cycle",
+          "2π radians"
+        ],
+        "shortcuts": [
+          {
+            "rule": "Read A, f and φ straight off x(t) = A sin(2πft + φ): the number in front is A, the number multiplying 2πt is f.",
+            "applies_when": "The expression is written exactly in the form A sin(2πft + φ).",
+            "fails_when": "It is written as A sin(ωt): then f = ω/2π, not ω."
+          },
+          {
+            "rule": "sin starts at 0 and rises; cos starts at its peak.",
+            "applies_when": "The phase is zero and time starts at t = 0.",
+            "fails_when": "A phase φ is present: the starting value is A sin(φ)."
+          }
+        ],
+        "analogies": [
+          "A giant wheel at a mela: turning at a steady speed, the height of your seat rises and falls smoothly like a sine wave. Its radius is the amplitude and turns per second is the frequency.",
+          "A child on a jhoola: how high it swings is the amplitude, how many swings per second is the frequency, and when you first pushed is the phase."
+        ],
+        "class_flow": [
+          {
+            "minutes": 1,
+            "step": "Hook: ask what repeats on a giant wheel or a swing."
+          },
+          {
+            "minutes": 1,
+            "step": "Draw one cycle and mark amplitude and period."
+          },
+          {
+            "minutes": 1,
+            "step": "Write x(t) = A sin(2πft + φ) and read A, f, φ from 5 sin(2π·50t)."
+          },
+          {
+            "minutes": 1,
+            "step": "Pairs: change one number and sketch what changes."
+          },
+          {
+            "minutes": 1,
+            "step": "Exit check: the 3 questions below."
+          }
+        ],
+        "check_questions": [
+          "sw1",
+          "sw2",
+          "sw3"
+        ]
+      },
+      "flashcards": [
+        {
+          "id": "sine_waves_fc1",
+          "front": "What three numbers describe a sine wave?",
+          "back": "Amplitude A, frequency f and phase φ: x(t) = A sin(2πft + φ)."
+        },
+        {
+          "id": "sine_waves_fc2",
+          "front": "How many radians is one full cycle?",
+          "back": "2π radians (360 degrees)."
+        },
+        {
+          "id": "sine_waves_fc3",
+          "front": "In 5 sin(2π·50t), what are A and f?",
+          "back": "A = 5, f = 50 Hz."
+        }
+      ],
+      "briefs": {
+        "hi": "साइन तरंग हर 360° पर दोहराती है। आयाम A उसकी ऊँचाई, आवृत्ति f प्रति सेकंड चक्रों की संख्या और फेज़ φ शुरुआती स्थिति है। x(t) = A sin(2πft + φ)",
+        "ta": "சைன் அலை ஒவ்வொரு 360° கோணத்திலும் மீண்டும் மீண்டும் வருகிறது. வீச்சு A அலையின் உயரம், அதிர்வெண் f நொடிக்கு வரும் சுழற்சிகளின் எண்ணிக்கை, கட்டம் φ தொடக்க நிலை. x(t) = A sin(2πft + φ)",
+        "te": "సైన్ తరంగం ప్రతి 360°కి పునరావృతం అవుతుంది. వ్యాప్తి A ఎత్తును, పౌనఃపున్యం f సెకనులో చక్రాల సంఖ్యను, దశ φ ప్రారంభ స్థితిని తెలుపుతాయి. x(t) = A sin(2πft + φ)",
+        "kn": "ಸೈನ್ ತರಂಗ ಪ್ರತಿ 360°ಗೆ ಪುನರಾವರ್ತಿಸುತ್ತದೆ. ವೈಶಾಲ್ಯ A ಎತ್ತರವನ್ನು, ಆವೃತ್ತಿ f ಪ್ರತಿ ಸೆಕೆಂಡಿನ ಚಕ್ರಗಳ ಸಂಖ್ಯೆಯನ್ನು ಮತ್ತು ಹಂತ φ ಆರಂಭದ ಸ್ಥಿತಿಯನ್ನು ಸೂಚಿಸುತ್ತವೆ. x(t) = A sin(2πft + φ)",
+        "ml": "സൈൻ തരംഗം ഓരോ 360° കഴിയുമ്പോഴും ആവർത്തിക്കുന്നു. ആയതി A ഉയരവും ആവൃത്തി f സെക്കൻഡിലെ ചക്രങ്ങളുടെ എണ്ണവും ഫേസ് φ തുടക്കത്തിലെ നിലയും സൂചിപ്പിക്കുന്നു. x(t) = A sin(2πft + φ)",
+        "bn": "সাইন তরঙ্গ প্রতি 360° পর পুনরাবৃত্ত হয়। বিস্তার A উচ্চতা, কম্পাঙ্ক f প্রতি সেকেন্ডে চক্রের সংখ্যা আর দশা φ শুরুর অবস্থান বোঝায়। x(t) = A sin(2πft + φ)",
+        "mr": "साइन तरंगाची दर 360° नंतर पुनरावृत्ती होते. आयाम A उंची, वारंवारता f सेकंदातील चक्रांची संख्या आणि कला φ सुरुवातीची स्थिती दाखवतात. x(t) = A sin(2πft + φ)",
+        "gu": "સાઇન તરંગ દર 360° પછી પુનરાવર્તિત થાય છે. કંપવિસ્તાર A ઊંચાઈ, આવૃત્તિ f સેકન્ડ દીઠ ચક્રોની સંખ્યા અને કળા φ શરૂઆતની સ્થિતિ દર્શાવે છે. x(t) = A sin(2πft + φ)"
+      },
+      "search_terms": [
+        "साइन",
+        "साइन",
+        "సైన్",
+        "ಸೈನ್",
+        "സൈൻ",
+        "সাইন",
+        "સાઇન",
+        "சைன்"
+      ]
+    },
+    {
+      "id": "freq_amp",
+      "title": "Frequency and amplitude",
+      "prerequisites": [
+        "sine_waves"
+      ],
+      "simulation": null,
+      "lesson": "Frequency f is how many complete cycles a wave makes in one second, measured in hertz (Hz). Amplitude is the peak height of the wave: how strong it is. The period T is the time for one cycle, and T = 1/f. Example: a 50 Hz supply completes 50 cycles per second, so one cycle takes 1/50 s = 20 ms. Changing amplitude makes the wave taller; it does not change how fast it repeats.",
+      "methods": {
+        "analogy": "On a swing, how many times you swing each second is the frequency, and how high you go is the amplitude. Swinging higher doesn't mean swinging more often.",
+        "step_by_step": "Step 1: count cycles in one second, that's f in Hz. Step 2: time for one cycle is T. Step 3: T = 1/f. Step 4: the tallest point above zero is the amplitude.",
+        "memory_trick": "'Fast is F, Tall is A, and T flips F' (T = 1/f)."
+      },
+      "key_points": [
+        {
+          "id": "freq",
+          "text": "Frequency is cycles per second, in hertz",
+          "weight": 40,
+          "groups": [
+            [
+              "cycle",
+              "oscillation",
+              "repeat",
+              "times",
+              "சுழற்சி",
+              "முறை",
+              "திரும்ப",
+              "thadavai",
+              "தடவை",
+              "murai",
+              "चक्र",
+              "చక్ర",
+              "ಚಕ್ರ",
+              "ചക്ര",
+              "চক্র",
+              "ચક્ર"
+            ],
+            [
+              "second",
+              "hz",
+              "hertz",
+              "நொடி",
+              "விநாடி",
+              "ஹெர்ட்ஸ்",
+              "செகண்ட்",
+              "nodi",
+              "vinadi",
+              "सेकंड",
+              "सेकंद",
+              "సెకన",
+              "ಸೆಕೆಂಡ",
+              "സെക്കൻ",
+              "সেকেন্ড",
+              "સેકન્ડ"
+            ]
+          ],
+          "reteach": "Frequency counts how many full cycles happen in one second. 100 cycles in a second is 100 Hz."
+        },
+        {
+          "id": "amp",
+          "text": "Amplitude is the peak height or strength",
+          "weight": 35,
+          "groups": [
+            [
+              "amplitude",
+              "வீச்ச",
+              "ஆம்ப்ளிட்யூட்",
+              "veechu",
+              "आयाम",
+              "వ్యాప్తి",
+              "ವೈಶಾಲ್ಯ",
+              "ആയതി",
+              "বিস্তার",
+              "કંપવિસ્તાર"
+            ],
+            [
+              "peak",
+              "height",
+              "maximum",
+              "strength",
+              "tall",
+              "size",
+              "உயர",
+              "உச்ச",
+              "அதிகபட்ச",
+              "uyaram",
+              "uchcham",
+              "ucham",
+              "ऊँचाई",
+              "उंची",
+              "ఎత్తు",
+              "ಎತ್ತರ",
+              "ഉയര",
+              "উচ্চতা",
+              "ઊંચાઈ",
+              "ऊँची",
+              "कमाल",
+              "గరిష్ఠ",
+              "ಗರಿಷ್ಠ",
+              "പരമാവധി",
+              "সর্বোচ্চ",
+              "મહત્તમ",
+              "ऊंचाई"
+            ]
+          ],
+          "reteach": "Amplitude is the height of the peak from zero. It shows how strong the signal is, not how fast it repeats."
+        },
+        {
+          "id": "period",
+          "text": "Period T = 1/f",
+          "weight": 25,
+          "groups": [
+            [
+              "period",
+              "1/f",
+              "one by f",
+              "inverse",
+              "t = 1",
+              "காலம்",
+              "கால அளவு",
+              "பீரியட்",
+              "kaalam",
+              "आवर्तकाल",
+              "కాలం",
+              "ಅವಧಿ",
+              "കാലം",
+              "পর্যায়কাল",
+              "આવર્તકાળ"
+            ]
+          ],
+          "reteach": "Period is the time for one cycle, and it is the inverse of frequency: T = 1/f. 50 Hz means T = 20 ms."
+        }
+      ],
+      "misconceptions": [
+        {
+          "label": "Thinks a bigger amplitude means a higher frequency",
+          "patterns": [
+            "higher amplitude means higher frequency",
+            "bigger amplitude more frequency",
+            "amplitude increases frequency"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "fa1",
+          "difficulty": 1,
+          "tag": "freq",
+          "q": "A signal completes 100 cycles in one second. Its frequency is:",
+          "options": [
+            "1 Hz",
+            "10 Hz",
+            "100 Hz",
+            "1000 Hz"
+          ],
+          "answer": 2,
+          "why": "Cycles per second is frequency: 100 Hz."
+        },
+        {
+          "id": "fa2",
+          "difficulty": 2,
+          "tag": "period_inverse",
+          "q": "A sine wave has period 20 ms. Its frequency is:",
+          "options": [
+            "20 Hz",
+            "50 Hz",
+            "200 Hz",
+            "500 Hz"
+          ],
+          "answer": 1,
+          "why": "f = 1/T = 1/0.02 s = 50 Hz."
+        },
+        {
+          "id": "fa3",
+          "difficulty": 3,
+          "tag": "amp_vs_freq",
+          "q": "Doubling a sine wave's amplitude while keeping frequency the same:",
+          "options": [
+            "Halves its period",
+            "Doubles its frequency",
+            "Makes its peaks twice as high",
+            "Changes its phase"
+          ],
+          "answer": 2,
+          "why": "Amplitude only changes height; frequency and period stay the same."
+        },
+        {
+          "id": "fa4",
+          "difficulty": 2,
+          "tag": "period_inverse",
+          "q": "Frequency and period are related by:",
+          "options": [
+            "f = T",
+            "f = 1/T",
+            "f = 2T",
+            "f = T²"
+          ],
+          "answer": 1,
+          "why": "Frequency is the inverse of period."
+        }
+      ],
+      "teach": {
+        "core_idea": "Frequency is how often a wave repeats each second (hertz); amplitude is how strong it is. They are independent of each other, and the period is T = 1/f.",
+        "keywords": [
+          "frequency",
+          "hertz",
+          "amplitude",
+          "period",
+          "T = 1/f",
+          "cycles per second"
+        ],
+        "shortcuts": [
+          {
+            "rule": "f in Hz = 1000 ÷ T in milliseconds (20 ms gives 50 Hz).",
+            "applies_when": "The period is given in milliseconds.",
+            "fails_when": "The period is in microseconds: then f = 1,000,000 ÷ T."
+          },
+          {
+            "rule": "Louder, taller or stronger means amplitude; higher pitch or faster means frequency.",
+            "applies_when": "Deciding which property changed in a sound or a plot.",
+            "fails_when": "Both changed at once: compare each number separately."
+          }
+        ],
+        "analogies": [
+          "The 50 Hz mains supply at home: the voltage swings back and forth 50 times every second. A voltage stabiliser keeps the size of the swing (amplitude) steady; it does not change how often it swings (frequency).",
+          "A temple bell: striking it harder makes it louder (amplitude), but its pitch (frequency) stays the same."
+        ],
+        "class_flow": [
+          {
+            "minutes": 1,
+            "step": "Hook: strike a steel tumbler softly, then hard. What changed, what did not?"
+          },
+          {
+            "minutes": 1,
+            "step": "Define frequency in Hz and amplitude as peak height."
+          },
+          {
+            "minutes": 1,
+            "step": "Work T = 20 ms to f = 50 Hz on the board."
+          },
+          {
+            "minutes": 1,
+            "step": "Pairs: two plots, say which property differs."
+          },
+          {
+            "minutes": 1,
+            "step": "Exit check: the 3 questions below."
+          }
+        ],
+        "check_questions": [
+          "fa1",
+          "fa2",
+          "fa3"
+        ]
+      },
+      "flashcards": [
+        {
+          "id": "freq_amp_fc1",
+          "front": "Define frequency.",
+          "back": "The number of complete cycles per second, in hertz (Hz)."
+        },
+        {
+          "id": "freq_amp_fc2",
+          "front": "Relation between period and frequency?",
+          "back": "T = 1/f. Example: 20 ms gives 50 Hz."
+        },
+        {
+          "id": "freq_amp_fc3",
+          "front": "Does doubling amplitude change frequency?",
+          "back": "No. Amplitude and frequency are independent."
+        }
+      ],
+      "worked_problems": [
+        {
+          "id": "wp_fa1",
+          "question": "A sine wave has a period of 2 ms and peaks at 5 V. Find its frequency and amplitude. What is the frequency if the period doubles?",
+          "steps": [
+            {
+              "n": 1,
+              "text": "f = 1/T = 1/0.002 s = 500 Hz",
+              "value": 500,
+              "hint": "Frequency and period are inverses. What is 1 divided by 2 ms, in hertz?",
+              "traps": [
+                {
+                  "value": 0.5,
+                  "message": "0.5 is 1/2 without converting ms to seconds; 2 ms is 0.002 s."
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "text": "Amplitude = peak value = 5 V",
+              "value": 5,
+              "hint": "Amplitude is the peak height. Which number in the question is the peak?"
+            },
+            {
+              "n": 3,
+              "text": "Period doubles to 4 ms, so f = 1/0.004 s = 250 Hz",
+              "value": 250,
+              "hint": "If T doubles, what happens to 1/T?",
+              "traps": [
+                {
+                  "value": 1000,
+                  "message": "Doubling the period halves the frequency; it does not double it."
+                }
+              ]
+            }
+          ],
+          "answer": "f = 500 Hz, amplitude 5 V. With a 4 ms period, f = 250 Hz."
+        }
+      ],
+      "briefs": {
+        "hi": "एक सेकंड में पूरे चक्रों की संख्या आवृत्ति f है। आयाम तरंग की अधिकतम ऊँचाई है। एक चक्र का समय आवर्तकाल T = 1/f है। 50 Hz पर T = 20 ms है।",
+        "ta": "ஒரு நொடியில் நடக்கும் சுழற்சிகளின் எண்ணிக்கை அதிர்வெண். வீச்சு என்பது அலையின் உச்ச உயரம். ஒரு சுழற்சிக்கான காலம் T = 1/f. 50 Hz என்றால் T = 20 ms.",
+        "te": "ఒక సెకనులో పూర్తయ్యే చక్రాల సంఖ్య పౌనఃపున్యం. వ్యాప్తి అంటే తరంగం గరిష్ఠ ఎత్తు. ఒక చక్రం పట్టే కాలం T = 1/f. 50 Hz వద్ద T = 20 ms.",
+        "kn": "ಒಂದು ಸೆಕೆಂಡಿನಲ್ಲಿ ಪೂರ್ಣಗೊಳ್ಳುವ ಚಕ್ರಗಳ ಸಂಖ್ಯೆ ಆವೃತ್ತಿ. ವೈಶಾಲ್ಯವು ತರಂಗದ ಗರಿಷ್ಠ ಎತ್ತರ. ಒಂದು ಚಕ್ರದ ಅವಧಿ T = 1/f. 50 Hz ಆಗಿದ್ದರೆ T = 20 ms.",
+        "ml": "ഒരു സെക്കൻഡിൽ പൂർത്തിയാകുന്ന ചക്രങ്ങളുടെ എണ്ണമാണ് ആവൃത്തി. തരംഗത്തിന്റെ പരമാവധി ഉയരമാണ് ആയതി. ഒരു ചക്രത്തിന്റെ കാലം T = 1/f. 50 Hz ആണെങ്കിൽ T = 20 ms.",
+        "bn": "এক সেকেন্ডে সম্পূর্ণ চক্রের সংখ্যা হল কম্পাঙ্ক। বিস্তার হল তরঙ্গের সর্বোচ্চ উচ্চতা। এক চক্রের পর্যায়কাল T = 1/f। 50 Hz হলে T = 20 ms।",
+        "mr": "एका सेकंदात पूर्ण होणाऱ्या चक्रांची संख्या म्हणजे वारंवारता. आयाम म्हणजे तरंगाची कमाल उंची. एका चक्राचा आवर्तकाल T = 1/f. 50 Hz साठी T = 20 ms.",
+        "gu": "એક સેકન્ડમાં પૂરાં થતાં ચક્રોની સંખ્યા એટલે આવૃત્તિ. કંપવિસ્તાર તરંગની મહત્તમ ઊંચાઈ છે. એક ચક્રનો આવર્તકાળ T = 1/f. 50 Hz માટે T = 20 ms."
+      },
+      "search_terms": [
+        "आयाम",
+        "आयाम",
+        "వ్యాప్తి",
+        "ವೈಶಾಲ್ಯ",
+        "ആയതി",
+        "বিস্তার",
+        "કંપવિસ્તાર",
+        "आवृत्ति",
+        "वारंवार",
+        "పౌనఃపున",
+        "ಆವೃತ್ತಿ",
+        "ആവൃത്തി",
+        "কম্পাঙ্ক",
+        "આવૃત્તિ",
+        "வீச்சு",
+        "அதிர்வெண்"
+      ]
+    },
+    {
+      "id": "signals",
+      "title": "Signals fundamentals",
+      "prerequisites": [
+        "freq_amp"
+      ],
+      "simulation": null,
+      "lesson": "A signal is a quantity that varies with time and carries information, like the voltage from a microphone. A continuous-time signal has a value at every instant; a discrete-time signal has values only at separate instants. A powerful idea: practical signals can be built by adding sine waves of different frequencies (Fourier). The highest frequency present sets the signal's bandwidth, which matters a lot when we sample.",
+      "methods": {
+        "analogy": "A song is a signal: the air pressure changes with time and carries the music. A recording that stores the sound at every instant is continuous; a list of readings taken now and then is discrete.",
+        "step_by_step": "Step 1: a signal changes with time and carries information. Step 2: continuous = a value at every instant. Step 3: discrete = values only at chosen instants. Step 4: signals can be split into sine waves; the fastest one sets the bandwidth.",
+        "memory_trick": "'Signals are sines in disguise': every practical signal is a mix of sine waves."
+      },
+      "key_points": [
+        {
+          "id": "definition",
+          "text": "A signal varies with time and carries information",
+          "weight": 35,
+          "groups": [
+            [
+              "vary",
+              "varies",
+              "change",
+              "changing",
+              "மாறு",
+              "மாற்ற",
+              "maarum",
+              "maaru",
+              "बदल",
+              "మారు",
+              "ಬದಲಾಗ",
+              "മാറു",
+              "পরিবর্ত",
+              "બદલા",
+              "badal"
+            ],
+            [
+              "time",
+              "நேர",
+              "டைம்",
+              "neram",
+              "kaalaththai",
+              "kalathai",
+              "समय",
+              "वेळ",
+              "కాల",
+              "ಸಮಯ",
+              "സമയ",
+              "সময়",
+              "સમય",
+              "samay"
+            ],
+            [
+              "information",
+              "info",
+              "message",
+              "data",
+              "தகவல",
+              "செய்தி",
+              "இன்ஃபர்மேஷன்",
+              "thagaval",
+              "thakaval",
+              "seidhi",
+              "सूचना",
+              "माहिती",
+              "సమాచార",
+              "ಮಾಹಿತಿ",
+              "വിവര",
+              "তথ্য",
+              "માહિતી",
+              "जानकारी",
+              "jaankari"
+            ]
+          ],
+          "reteach": "A signal is anything that changes with time and carries information, such as a microphone voltage."
+        },
+        {
+          "id": "ct_dt",
+          "text": "Signals are continuous-time or discrete-time",
+          "weight": 35,
+          "groups": [
+            [
+              "continuous",
+              "தொடர்ச்சி",
+              "கன்டினியூஸ்",
+              "thodarchi",
+              "thodarchiyana",
+              "सतत",
+              "सलग",
+              "నిరంతర",
+              "ನಿರಂತರ",
+              "തുടർച്ച",
+              "অবিচ্ছিন্ন",
+              "સતત",
+              "निरंतर"
+            ],
+            [
+              "discrete",
+              "தனித்த",
+              "தனித்தனி",
+              "டிஸ்க்ரீட்",
+              "thanitha",
+              "thanithani",
+              "असतत",
+              "विविक्त",
+              "వివిక్త",
+              "ವಿವಿಕ್ತ",
+              "ഡിസ്ക്രീറ്റ്",
+              "বিচ্ছিন্ন",
+              "વિવિક્ત",
+              "विविक्त"
+            ]
+          ],
+          "reteach": "Continuous-time signals exist at every instant; discrete-time signals exist only at separate instants."
+        },
+        {
+          "id": "fourier",
+          "text": "Signals are built from sine waves of different frequencies",
+          "weight": 30,
+          "groups": [
+            [
+              "sine",
+              "sinusoid",
+              "சைன்",
+              "அலை",
+              "alai",
+              "साइन",
+              "సైన్",
+              "ಸೈನ್",
+              "സൈൻ",
+              "সাইন",
+              "સાઇન"
+            ],
+            [
+              "frequenc",
+              "அதிர்வெண்",
+              "ஃப்ரீக்வன்ஸி",
+              "ஃப்ரீக்வென்சி",
+              "ஃப்ரீக்வன்சி",
+              "athirvenn",
+              "adhirvenn",
+              "आवृत्ति",
+              "वारंवार",
+              "పౌనఃపున",
+              "ಆವೃತ್ತಿ",
+              "ആവൃത്തി",
+              "কম্পাঙ্ক",
+              "આવૃત્તિ"
+            ],
+            [
+              "sum",
+              "add",
+              "combination",
+              "made of",
+              "built",
+              "mix",
+              "சேர்த்",
+              "கூட்டி",
+              "கலவை",
+              "serthu",
+              "sernthu",
+              "kootti",
+              "जोड़",
+              "बेरीज",
+              "కలిపి",
+              "ಸೇರಿಸಿ",
+              "ചേർത്ത്",
+              "যোগ",
+              "ઉમેરી"
+            ]
+          ],
+          "reteach": "Any practical signal can be built by adding sine waves of different frequencies. The highest one sets the bandwidth."
+        }
+      ],
+      "misconceptions": [
+        {
+          "label": "Thinks a signal must be a single sine wave",
+          "patterns": [
+            "signal is only one sine",
+            "every signal is a single sine",
+            "signal has only one frequency"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "sg1",
+          "difficulty": 1,
+          "tag": "definition",
+          "q": "A signal is best described as:",
+          "options": [
+            "A quantity that varies with time and carries information",
+            "A constant voltage",
+            "A type of resistor",
+            "A unit of frequency"
+          ],
+          "answer": 0,
+          "why": "Signals change with time and carry information."
+        },
+        {
+          "id": "sg2",
+          "difficulty": 2,
+          "tag": "ct_dt",
+          "q": "A signal defined only at separate time instants is:",
+          "options": [
+            "Continuous-time",
+            "Discrete-time",
+            "Analog only",
+            "Periodic"
+          ],
+          "answer": 1,
+          "why": "Values only at separate instants means discrete-time."
+        },
+        {
+          "id": "sg3",
+          "difficulty": 3,
+          "tag": "fourier",
+          "q": "A periodic signal written as a sum of sinusoids is called its:",
+          "options": [
+            "Ohm's law",
+            "Fourier series",
+            "Nyquist rate",
+            "Thevenin equivalent"
+          ],
+          "answer": 1,
+          "why": "The Fourier series writes a periodic signal as a sum of sinusoids."
+        },
+        {
+          "id": "sg4",
+          "difficulty": 2,
+          "tag": "bandwidth",
+          "q": "For a baseband signal, the highest frequency present is related to its:",
+          "options": [
+            "Bandwidth",
+            "Amplitude",
+            "Phase",
+            "Power supply"
+          ],
+          "answer": 0,
+          "why": "For a baseband signal, the highest frequency present sets the bandwidth."
+        }
+      ],
+      "teach": {
+        "core_idea": "A signal is a quantity that changes with time and carries information. It is continuous-time or discrete-time, and practical signals can be built by adding sine waves of different frequencies.",
+        "keywords": [
+          "signal",
+          "information",
+          "continuous-time",
+          "discrete-time",
+          "Fourier series",
+          "bandwidth",
+          "sinusoid"
+        ],
+        "shortcuts": [
+          {
+            "rule": "Ask: is there a value between two time points? Yes means continuous-time; no means discrete-time.",
+            "applies_when": "Classifying the time axis of a signal.",
+            "fails_when": "Classifying the amplitude: a discrete-time signal can still take any amplitude value (limiting the values is quantisation, a separate idea)."
+          },
+          {
+            "rule": "The bandwidth of a baseband signal equals its highest frequency.",
+            "applies_when": "The spectrum starts near 0 Hz (baseband).",
+            "fails_when": "Bandpass signals, such as an FM channel from 98 to 98.2 MHz: the bandwidth is 0.2 MHz, not 98.2 MHz."
+          }
+        ],
+        "analogies": [
+          "Cricket: live commentary flows continuously like a continuous-time signal, while the score updated after each over is a discrete-time signal.",
+          "A tabla and a flute playing together: what you hear is one signal made by adding many sine waves of different frequencies."
+        ],
+        "class_flow": [
+          {
+            "minutes": 1,
+            "step": "Hook: play a short tabla and flute clip. Is it one wave or many?"
+          },
+          {
+            "minutes": 1,
+            "step": "Define a signal: varies with time, carries information."
+          },
+          {
+            "minutes": 1,
+            "step": "Continuous vs discrete time with the cricket example."
+          },
+          {
+            "minutes": 1,
+            "step": "Show a square wave built from 3 sine waves."
+          },
+          {
+            "minutes": 1,
+            "step": "Exit check: the 3 questions below."
+          }
+        ],
+        "check_questions": [
+          "sg1",
+          "sg2",
+          "sg3"
+        ]
+      },
+      "flashcards": [
+        {
+          "id": "signals_fc1",
+          "front": "What is a signal?",
+          "back": "A quantity that varies with time and carries information."
+        },
+        {
+          "id": "signals_fc2",
+          "front": "Continuous-time vs discrete-time?",
+          "back": "Continuous-time has a value at every instant; discrete-time only at separate instants."
+        },
+        {
+          "id": "signals_fc3",
+          "front": "What is a Fourier series?",
+          "back": "Writing a periodic signal as a sum of sinusoids at different frequencies."
+        }
+      ],
+      "briefs": {
+        "hi": "सिग्नल समय के साथ बदलता है और सूचना देता है। सतत सिग्नल का मान हर पल मिलता है, असतत का केवल अलग-अलग क्षणों पर। अलग आवृत्तियों की साइन तरंगों को जोड़कर जटिल सिग्नल बना सकते हैं।",
+        "ta": "நேரத்துடன் மாறும் சிக்னல் தகவலைத் தருகிறது. தொடர்ச்சியான சிக்னலுக்கு ஒவ்வொரு கணத்திலும் மதிப்பு உண்டு. தனித்தனி நேரங்களில் மட்டும் மதிப்பு இருந்தால் அது தனித்த நேர சிக்னல். பல அதிர்வெண்களின் சைன் அலைகளைக் கூட்டி சிக்னலை உருவாக்கலாம்.",
+        "te": "సంకేతం కాలంతో మారుతూ సమాచారాన్ని అందిస్తుంది. నిరంతర సంకేతానికి ప్రతి క్షణం విలువ ఉంటుంది. వివిక్త సంకేతానికి కొన్ని క్షణాల్లోనే విలువ ఉంటుంది. వేర్వేరు పౌనఃపున్యాల సైన్ తరంగాలను కలిపి సంకేతాన్ని నిర్మించవచ్చు.",
+        "kn": "ಸಂಕೇತವು ಸಮಯದೊಂದಿಗೆ ಬದಲಾಗುತ್ತಾ ಮಾಹಿತಿ ನೀಡುತ್ತದೆ. ನಿರಂತರ ಸಂಕೇತಕ್ಕೆ ಪ್ರತಿ ಕ್ಷಣವೂ ಮೌಲ್ಯವಿದೆ. ಪ್ರತ್ಯೇಕ ಸಮಯಗಳಲ್ಲಿ ಮಾತ್ರ ಮೌಲ್ಯವಿರುವುದು ವಿವಿಕ್ತ ಸಂಕೇತ. ವಿವಿಧ ಆವೃತ್ತಿಗಳ ಸೈನ್ ತರಂಗಗಳನ್ನು ಸೇರಿಸಿ ಸಂಕೇತ ರಚಿಸಬಹುದು.",
+        "ml": "സമയം അനുസരിച്ച് മാറുന്ന സിഗ്നൽ വിവരം നൽകുന്നു. തുടർച്ചയായ സിഗ്നലിന് ഓരോ നിമിഷത്തിലും മൂല്യമുണ്ട്. പ്രത്യേക നിമിഷങ്ങളിൽ മാത്രം മൂല്യമുള്ളത് ഡിസ്ക്രീറ്റ് സിഗ്നലാണ്. പല ആവൃത്തികളിലെ സൈൻ തരംഗങ്ങൾ ചേർത്ത് സിഗ്നൽ ഉണ്ടാക്കാം.",
+        "bn": "সময়ের সঙ্গে পরিবর্তিত সংকেত তথ্য বহন করে। অবিচ্ছিন্ন সংকেতের প্রতি মুহূর্তে মান থাকে, বিচ্ছিন্ন সংকেতের মান থাকে আলাদা আলাদা মুহূর্তে। বিভিন্ন কম্পাঙ্কের সাইন তরঙ্গ যোগ করে সংকেত তৈরি করা যায়।",
+        "mr": "वेळेनुसार बदलणारा संकेत माहिती देतो. सलग संकेताचे मूल्य प्रत्येक क्षणी मिळते. विविक्त संकेताचे मूल्य ठरावीक क्षणी मिळते. वेगवेगळ्या वारंवारतेच्या साइन तरंगांची बेरीज करून संकेत तयार करता येतो.",
+        "gu": "સમય સાથે બદલાતો સંકેત માહિતી આપે છે. સતત સંકેતનું મૂલ્ય દરેક ક્ષણે હોય છે. વિવિક્ત સંકેતનું મૂલ્ય ચોક્કસ ક્ષણોએ જ હોય છે. વિવિધ આવૃત્તિના સાઇન તરંગો ઉમેરીને સંકેત બનાવી શકાય છે."
+      },
+      "search_terms": [
+        "सिग्नल",
+        "संकेत",
+        "సంకేత",
+        "ಸಂಕೇತ",
+        "സിഗ്നൽ",
+        "সংকেত",
+        "સંકેત",
+        "சிக்னல்"
+      ]
+    },
+    {
+      "id": "sampling",
+      "title": "Sampling",
+      "prerequisites": [
+        "signals"
+      ],
+      "simulation": "sampling_aliasing",
+      "lesson": "Sampling means measuring a continuous signal at regular time intervals. If we take one sample every Ts seconds, the sampling frequency is fs = 1/Ts samples per second. Sampling turns a continuous-time signal into a discrete-time one, which is what a phone or computer can store. Example: sampling every 1 ms gives fs = 1 kHz. Sample too slowly and a fast wave can look like a slower one.",
+      "methods": {
+        "analogy": "Filming a spinning fan: the camera takes snapshots at a fixed rate. If the fan spins too fast for the camera, it can look like it is turning slowly or even backwards.",
+        "step_by_step": "Step 1: choose a time gap Ts. Step 2: measure the signal every Ts. Step 3: fs = 1/Ts. Step 4: the list of measurements is a discrete-time signal.",
+        "memory_trick": "'Ts is the gap, fs is the rate': fs = 1/Ts."
+      },
+      "key_points": [
+        {
+          "id": "regular",
+          "text": "Sampling measures the signal at regular intervals",
+          "weight": 40,
+          "groups": [
+            [
+              "regular",
+              "equal",
+              "fixed",
+              "uniform",
+              "every",
+              "intervals",
+              "சம இடைவெளி",
+              "இடைவெளி",
+              "ஒவ்வொரு",
+              "sama idaiveli",
+              "idaiveli",
+              "ovvoru",
+              "समान",
+              "సమాన",
+              "ಸಮಾನ",
+              "തുല്യ",
+              "সমান",
+              "સમાન",
+              "नियमित"
+            ],
+            [
+              "measur",
+              "value",
+              "sample",
+              "reading",
+              "taking",
+              "மதிப்ப",
+              "மாதிரி",
+              "அளவ",
+              "சாம்பிள்",
+              "madhippu",
+              "mathippu",
+              "maadhiri",
+              "alavu",
+              "मान",
+              "मूल्य",
+              "విలువ",
+              "ಮೌಲ್ಯ",
+              "മൂല്യ",
+              "মান",
+              "મૂલ્ય",
+              "नमूना",
+              "माप"
+            ]
+          ],
+          "reteach": "Sampling means reading the signal's value again and again at equal time gaps."
+        },
+        {
+          "id": "fs",
+          "text": "Sampling frequency fs = samples per second = 1/Ts",
+          "weight": 35,
+          "groups": [
+            [
+              "samples per second",
+              "sampling rate",
+              "sampling frequency",
+              "fs",
+              "1/ts",
+              "per second",
+              "நொடிக்கு",
+              "விநாடிக்கு",
+              "சாம்ப்ளிங் ரேட்",
+              "சாம்பிளிங் ரேட்",
+              "nodikku",
+              "vinadikku",
+              "सैंपलिंग",
+              "सॅम्पलिंग",
+              "శాంప్లింగ్",
+              "ಸ್ಯಾಂಪ್ಲಿಂಗ್",
+              "സാംപ്ലിങ്",
+              "স্যাম্পলিং",
+              "સેમ્પલિંગ",
+              "प्रति सेकंड",
+              "सैंपलिंग दर"
+            ]
+          ],
+          "reteach": "The sampling frequency counts samples per second: fs = 1/Ts. A sample every 1 ms is 1000 samples per second."
+        },
+        {
+          "id": "discrete",
+          "text": "Sampling converts continuous-time to discrete-time",
+          "weight": 25,
+          "groups": [
+            [
+              "discrete",
+              "தனித்த",
+              "தனித்தனி",
+              "டிஸ்க்ரீட்",
+              "thanitha",
+              "thanithani",
+              "असतत",
+              "विविक्त",
+              "వివిక్త",
+              "ವಿವಿಕ್ತ",
+              "ഡിസ്ക്രീറ്റ്",
+              "বিচ্ছিন্ন",
+              "વિવિક્ત"
+            ]
+          ],
+          "reteach": "After sampling, the signal exists only at the sample instants: it has become a discrete-time signal."
+        }
+      ],
+      "misconceptions": [
+        {
+          "label": "Thinks sampling changes the signal's amplitude",
+          "patterns": [
+            "sampling increases amplitude",
+            "sampling makes it louder",
+            "sampling amplifies"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "sp1",
+          "difficulty": 1,
+          "tag": "definition",
+          "q": "Sampling a signal means:",
+          "options": [
+            "Measuring its value at regular time intervals",
+            "Amplifying it",
+            "Filtering out noise",
+            "Converting it to light"
+          ],
+          "answer": 0,
+          "why": "Sampling is measuring the value at regular intervals."
+        },
+        {
+          "id": "sp2",
+          "difficulty": 2,
+          "tag": "fs_ts",
+          "q": "If samples are taken every 1 ms, the sampling frequency is:",
+          "options": [
+            "1 Hz",
+            "100 Hz",
+            "1 kHz",
+            "1 MHz"
+          ],
+          "answer": 2,
+          "why": "fs = 1/Ts = 1/0.001 s = 1000 Hz."
+        },
+        {
+          "id": "sp3",
+          "difficulty": 3,
+          "tag": "ct_dt",
+          "q": "Sampling turns a continuous-time signal into a:",
+          "options": [
+            "Discrete-time signal",
+            "Analog signal",
+            "DC signal",
+            "Random signal"
+          ],
+          "answer": 0,
+          "why": "Sampling keeps values only at the sample instants."
+        },
+        {
+          "id": "sp4",
+          "difficulty": 3,
+          "tag": "aliasing",
+          "q": "A 3 Hz sine sampled at 4 Hz appears as a sine of:",
+          "options": [
+            "1 Hz",
+            "3 Hz",
+            "4 Hz",
+            "7 Hz"
+          ],
+          "answer": 0,
+          "why": "The alias appears at |3 − 4| = 1 Hz because 4 Hz is below 2 × 3 Hz."
+        }
+      ],
+      "teach": {
+        "core_idea": "Sampling measures a continuous signal at regular intervals Ts. That gives fs = 1/Ts samples per second and turns the signal into a discrete-time signal that a phone can store.",
+        "keywords": [
+          "sampling",
+          "sampling interval Ts",
+          "sampling frequency fs",
+          "fs = 1/Ts",
+          "discrete-time",
+          "samples per second"
+        ],
+        "shortcuts": [
+          {
+            "rule": "fs = 1/Ts: 1 ms gives 1 kHz and 1 µs gives 1 MHz.",
+            "applies_when": "The samples are equally spaced.",
+            "fails_when": "Sampling is non-uniform: there is no single fs."
+          },
+          {
+            "rule": "Ideal sampling never changes the amplitude; it only picks values.",
+            "applies_when": "Ideal sampling, as in GATE questions.",
+            "fails_when": "A real ADC also rounds each value to fixed levels (quantisation), which adds a small error."
+          }
+        ],
+        "analogies": [
+          "A nurse noting a patient's temperature every 4 hours: each reading is a sample, and 4 hours is the sampling interval.",
+          "A cricket broadcast camera records frames at fixed instants; whatever happens between frames is not captured."
+        ],
+        "class_flow": [
+          {
+            "minutes": 1,
+            "step": "Hook: the nurse's 4-hourly temperature chart."
+          },
+          {
+            "minutes": 1,
+            "step": "Define Ts and fs = 1/Ts."
+          },
+          {
+            "minutes": 1,
+            "step": "Work Ts = 1 ms to fs = 1 kHz."
+          },
+          {
+            "minutes": 1,
+            "step": "Open the sampling simulation and drag fs."
+          },
+          {
+            "minutes": 1,
+            "step": "Exit check: the 3 questions below."
+          }
+        ],
+        "check_questions": [
+          "sp1",
+          "sp2",
+          "sp3"
+        ]
+      },
+      "flashcards": [
+        {
+          "id": "sampling_fc1",
+          "front": "What is sampling?",
+          "back": "Measuring a continuous signal at regular time intervals."
+        },
+        {
+          "id": "sampling_fc2",
+          "front": "Sampling frequency formula?",
+          "back": "fs = 1/Ts samples per second. 1 ms gives 1 kHz."
+        },
+        {
+          "id": "sampling_fc3",
+          "front": "What does sampling produce?",
+          "back": "A discrete-time signal."
+        }
+      ],
+      "worked_problems": [
+        {
+          "id": "wp_sp1",
+          "question": "Samples are taken every 0.25 ms. Find the sampling frequency and the highest frequency that can be captured without aliasing.",
+          "steps": [
+            {
+              "n": 1,
+              "text": "Ts = 0.25 ms = 0.00025 s",
+              "value": 0.00025,
+              "hint": "Write the sampling interval in seconds first."
+            },
+            {
+              "n": 2,
+              "text": "fs = 1/Ts = 1/0.00025 s = 4000 Hz = 4 kHz",
+              "value": 4000,
+              "hint": "Sampling frequency is the inverse of the interval. What is 1/Ts?",
+              "traps": [
+                {
+                  "value": 4,
+                  "message": "4 is right only in kHz; write the unit so the value is clear (4 kHz = 4000 Hz)."
+                }
+              ]
+            },
+            {
+              "n": 3,
+              "text": "Highest frequency without aliasing = fs/2 = 2 kHz",
+              "value": 2000,
+              "hint": "By Nyquist, fs must be at least twice the highest frequency. So the highest frequency is at most what fraction of fs?",
+              "traps": [
+                {
+                  "value": 8000,
+                  "message": "Doubling fs gives the wrong direction: the highest frequency is fs/2, not 2·fs."
+                }
+              ]
+            }
+          ],
+          "answer": "fs = 4 kHz; the highest frequency without aliasing is 2 kHz."
+        }
+      ],
+      "briefs": {
+        "hi": "सैंपलिंग में हम समान अंतराल पर सिग्नल का मान मापते हैं। हर Ts सेकंड में एक नमूना लेने पर सैंपलिंग दर fs = 1/Ts होती है। इससे असतत सिग्नल मिलता है।",
+        "ta": "சம இடைவெளியில் ஒரு சிக்னலின் மதிப்பை அளப்பதே சாம்பிளிங். ஒவ்வொரு Ts நொடிக்கும் ஒரு மாதிரி எடுத்தால் சாம்பிளிங் ரேட் fs = 1/Ts. இதனால் தனித்தனி மாதிரிகள் கிடைக்கும்.",
+        "te": "సమాన విరామాల్లో సంకేతం విలువను కొలవడం శాంప్లింగ్. ప్రతి Ts సెకన్లకు ఒక నమూనా తీస్తే శాంప్లింగ్ రేటు fs = 1/Ts. ఇలా వివిక్త నమూనాలు వస్తాయి.",
+        "kn": "ಸಮಾನ ಅಂತರದಲ್ಲಿ ಸಂಕೇತದ ಮೌಲ್ಯವನ್ನು ಅಳೆಯುವುದು ಸ್ಯಾಂಪ್ಲಿಂಗ್. ಪ್ರತಿ Ts ಸೆಕೆಂಡಿಗೆ ಒಂದು ಮಾದರಿ ತೆಗೆದರೆ ಸ್ಯಾಂಪ್ಲಿಂಗ್ ದರ fs = 1/Ts. ಇದರಿಂದ ವಿವಿಕ್ತ ಮಾದರಿಗಳು ಸಿಗುತ್ತವೆ.",
+        "ml": "തുല്യ ഇടവേളകളിൽ സിഗ്നലിന്റെ മൂല്യം അളക്കുന്നതാണ് സാംപ്ലിങ്. ഓരോ Ts സെക്കൻഡിലും ഒരു സാമ്പിൾ എടുത്താൽ സാംപ്ലിങ് നിരക്ക് fs = 1/Ts. ഇങ്ങനെ ഡിസ്ക്രീറ്റ് സാമ്പിളുകൾ ലഭിക്കുന്നു.",
+        "bn": "সমান ব্যবধানে সংকেতের মান মাপাকে স্যাম্পলিং বলে। প্রতি Ts সেকেন্ডে একটি নমুনা নিলে স্যাম্পলিং হার fs = 1/Ts। এতে বিচ্ছিন্ন নমুনা পাওয়া যায়।",
+        "mr": "समान अंतराने संकेताचे मूल्य मोजणे म्हणजे सॅम्पलिंग. प्रत्येक Ts सेकंदांनी एक नमुना घेतल्यास सॅम्पलिंग दर fs = 1/Ts असतो. यातून विविक्त नमुने मिळतात.",
+        "gu": "સમાન અંતરે સંકેતનું મૂલ્ય માપવું એટલે સેમ્પલિંગ. દર Ts સેકન્ડે એક નમૂનો લઈએ તો સેમ્પલિંગ દર fs = 1/Ts થાય છે. આમ વિવિક્ત નમૂનાઓ મળે છે."
+      },
+      "search_terms": [
+        "सैंपलिंग",
+        "सॅम्पलिंग",
+        "శాంప్లింగ్",
+        "ಸ್ಯಾಂಪ್ಲಿಂಗ್",
+        "സാംപ്ലിങ്",
+        "স্যাম্পলিং",
+        "સેમ્પલિંગ",
+        "சாம்பிளிங்",
+        "மாதிரி எடுத்தல்"
+      ]
+    },
+    {
+      "id": "nyquist",
+      "title": "Nyquist sampling theorem",
+      "prerequisites": [
+        "sampling"
+      ],
+      "simulation": "sampling_aliasing",
+      "lesson": "The Nyquist sampling theorem says: if a signal contains no frequency higher than fmax, sampling it at fs ≥ 2·fmax lets us reconstruct it exactly. The minimum rate 2·fmax is the Nyquist rate. Sampling slower causes aliasing: high frequencies masquerade as lower ones and the original cannot be recovered. Example: audio up to about 20 kHz is sampled at 44.1 kHz on CDs.",
+      "methods": {
+        "analogy": "To tell whether a light is blinking, you must look at least twice per blink: once when it's on and once when it's off. Look less often and you'd think it blinks slower than it does.",
+        "step_by_step": "Step 1: find the highest frequency fmax. Step 2: double it, that is the Nyquist rate. Step 3: sample at least that fast. Step 4: if you sample slower, frequencies above fs/2 fold back as aliases.",
+        "memory_trick": "'Twice the top, or aliases pop.'"
+      },
+      "key_points": [
+        {
+          "id": "twice",
+          "text": "Sample at least twice the highest frequency",
+          "weight": 50,
+          "groups": [
+            [
+              "twice",
+              "2 times",
+              "two times",
+              "double",
+              "2f",
+              "2 f",
+              "2x",
+              "இரண்டு மடங்கு",
+              "இருமடங்கு",
+              "இரு மடங்கு",
+              "ரெண்டு மடங்கு",
+              "rendu madangu",
+              "irandu madangu",
+              "iru madangu",
+              "दोगुन",
+              "दुप्पट",
+              "రెండింత",
+              "ഇരട്ടി",
+              "দ্বিগুণ",
+              "બમણ",
+              "दुगुनी",
+              "दुगुना",
+              "दो गुना",
+              "दोगुना",
+              "dugna",
+              "doguna",
+              "do guna",
+              "ಎರಡು ಪಟ್ಟು"
+            ],
+            [
+              "highest",
+              "maximum",
+              "max",
+              "bandwidth",
+              "fmax",
+              "top",
+              "அதிகபட்ச",
+              "அதிக",
+              "உயர்ந்த",
+              "athigapatcha",
+              "adhigapatcha",
+              "adhiga",
+              "athiga",
+              "ऊँची",
+              "कमाल",
+              "గరిష్ఠ",
+              "ಗರಿಷ್ಠ",
+              "പരമാവധി",
+              "সর্বোচ্চ",
+              "મહત્તમ",
+              "अधिकतम",
+              "सबसे ऊंची",
+              "sabse zyada",
+              "sabse unchi",
+              "उच्चतम"
+            ]
+          ],
+          "reteach": "The rule: the sampling rate must be at least twice the highest frequency in the signal, fs ≥ 2·fmax."
+        },
+        {
+          "id": "aliasing",
+          "text": "Sampling slower causes aliasing",
+          "weight": 30,
+          "groups": [
+            [
+              "alias",
+              "அலியாசிங்",
+              "அலியாஸிங்",
+              "ஏலியாசிங்",
+              "ஏலியாஸிங்",
+              "aliyasing",
+              "एलियासिंग",
+              "అలియాసింగ్",
+              "ಅಲಿಯಾಸಿಂಗ್",
+              "അലിയാസിങ്",
+              "এলিয়াসিং",
+              "એલિયાસિંગ",
+              "एलियास",
+              "अलियास",
+              "एलियाज़िंग",
+              "अलायसिंग"
+            ]
+          ],
+          "reteach": "If you sample slower than 2·fmax, fast frequencies disguise themselves as slower ones. This is aliasing."
+        },
+        {
+          "id": "reconstruct",
+          "text": "Above the Nyquist rate the signal can be reconstructed",
+          "weight": 20,
+          "groups": [
+            [
+              "reconstruct",
+              "recover",
+              "get back",
+              "rebuild",
+              "original",
+              "மீண்டும் உருவாக்க",
+              "திரும்ப பெற",
+              "அசல்",
+              "திரும்பப் பெற",
+              "meendum uruvaakka",
+              "thirumba pera",
+              "asal",
+              "मूल",
+              "मूळ",
+              "అసలు",
+              "ಮೂಲ",
+              "യഥാർഥ",
+              "মূল",
+              "મૂળ",
+              "फिर से",
+              "पुनर्निर्माण",
+              "वापस",
+              "asli",
+              "wapas",
+              "dobara",
+              "திரும்பப் பெற"
+            ]
+          ],
+          "reteach": "When the rule is met, the original signal can be rebuilt exactly from its samples."
+        }
+      ],
+      "misconceptions": [
+        {
+          "label": "Thinks sampling at the signal frequency is enough",
+          "patterns": [
+            "equal to the signal frequency",
+            "same as the signal frequency",
+            "same frequency as the signal",
+            "equal to the frequency"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "ny1",
+          "difficulty": 1,
+          "tag": "twice_rule",
+          "q": "A signal's highest frequency is 4 kHz. By Nyquist, sample at least at:",
+          "options": [
+            "2 kHz",
+            "4 kHz",
+            "8 kHz",
+            "16 kHz"
+          ],
+          "answer": 2,
+          "why": "fs ≥ 2 × 4 kHz = 8 kHz."
+        },
+        {
+          "id": "ny2",
+          "difficulty": 2,
+          "tag": "aliasing",
+          "q": "Sampling below the Nyquist rate causes:",
+          "options": [
+            "Aliasing",
+            "Higher amplitude",
+            "Lower noise",
+            "Phase lock"
+          ],
+          "answer": 0,
+          "why": "Too-slow sampling makes high frequencies appear as lower ones: aliasing."
+        },
+        {
+          "id": "ny3",
+          "difficulty": 3,
+          "tag": "aliasing",
+          "q": "A 10 kHz tone is sampled at 15 kHz. The tone appears at:",
+          "options": [
+            "5 kHz",
+            "10 kHz",
+            "15 kHz",
+            "25 kHz"
+          ],
+          "answer": 0,
+          "why": "15 kHz < 20 kHz, so it aliases to |10 − 15| = 5 kHz."
+        },
+        {
+          "id": "ny4",
+          "difficulty": 2,
+          "tag": "twice_rule",
+          "q": "CDs sample at 44.1 kHz. The highest frequency they can represent is about:",
+          "options": [
+            "11 kHz",
+            "22.05 kHz",
+            "44.1 kHz",
+            "88.2 kHz"
+          ],
+          "answer": 1,
+          "why": "The limit is fs/2 = 22.05 kHz."
+        },
+        {
+          "id": "ny5",
+          "difficulty": 1,
+          "tag": "equal_rate",
+          "q": "Sampling a 1 kHz sine at exactly 1 kHz gives samples that:",
+          "options": [
+            "Show a perfect 1 kHz sine",
+            "Look like a constant (0 Hz) value",
+            "Double the frequency",
+            "Show 500 Hz"
+          ],
+          "answer": 1,
+          "why": "Each sample lands at the same point of the cycle, so they all look the same."
+        }
+      ],
+      "teach": {
+        "core_idea": "To capture a signal whose highest frequency is fmax without losing information, sample at fs ≥ 2·fmax. Sampling slower causes aliasing, and the original cannot be recovered.",
+        "keywords": [
+          "Nyquist rate",
+          "2·fmax",
+          "aliasing",
+          "reconstruction",
+          "anti-aliasing filter",
+          "bandwidth"
+        ],
+        "shortcuts": [
+          {
+            "rule": "Minimum sampling rate = 2 × the highest frequency.",
+            "applies_when": "A baseband signal with a known highest frequency.",
+            "fails_when": "Bandpass signals can use bandpass sampling below 2·fmax; and real systems leave a margin (CDs use 44.1 kHz for audio up to 20 kHz)."
+          },
+          {
+            "rule": "Alias frequency = |f − k·fs| for the whole number k that makes it smallest.",
+            "applies_when": "A single tone sampled below twice its frequency.",
+            "fails_when": "Several tones: work out each tone separately."
+          }
+        ],
+        "analogies": [
+          "A ceiling fan filmed on a phone can look slow or even turn backwards: the camera samples too slowly, so the fast rotation aliases to a slow one.",
+          "A bullock-cart wheel in an old film seems to spin backwards for the same reason."
+        ],
+        "class_flow": [
+          {
+            "minutes": 1,
+            "step": "Hook: phone video of a ceiling fan that looks slow or backwards."
+          },
+          {
+            "minutes": 1,
+            "step": "State fs ≥ 2·fmax and define the Nyquist rate."
+          },
+          {
+            "minutes": 1,
+            "step": "Simulation: drop fs below 2f and watch the alias appear."
+          },
+          {
+            "minutes": 1,
+            "step": "Work 10 kHz sampled at 15 kHz: alias at 5 kHz."
+          },
+          {
+            "minutes": 1,
+            "step": "Exit check: the 3 questions below."
+          }
+        ],
+        "check_questions": [
+          "ny1",
+          "ny2",
+          "ny3"
+        ]
+      },
+      "flashcards": [
+        {
+          "id": "nyquist_fc1",
+          "front": "State the Nyquist condition.",
+          "back": "Sample at fs ≥ 2·fmax to reconstruct the signal exactly."
+        },
+        {
+          "id": "nyquist_fc2",
+          "front": "What happens below the Nyquist rate?",
+          "back": "Aliasing: high frequencies appear as lower ones and cannot be undone."
+        },
+        {
+          "id": "nyquist_fc3",
+          "front": "10 kHz tone sampled at 15 kHz appears at?",
+          "back": "|10 − 15| = 5 kHz."
+        }
+      ],
+      "worked_problems": [
+        {
+          "id": "wp_ny1",
+          "question": "A signal contains frequencies up to 4 kHz. What is the minimum sampling rate, and what happens to the 4 kHz component if you sample at 6 kHz?",
+          "steps": [
+            {
+              "n": 1,
+              "text": "Highest frequency fmax = 4 kHz",
+              "value": 4000,
+              "hint": "Which number in the question is the highest frequency present?"
+            },
+            {
+              "n": 2,
+              "text": "Nyquist rate = 2 × fmax = 8 kHz",
+              "value": 8000,
+              "hint": "The theorem needs fs to be at least how many times fmax?",
+              "traps": [
+                {
+                  "value": 4000,
+                  "message": "Sampling at fmax itself is not enough; the rule is at least twice fmax."
+                }
+              ]
+            },
+            {
+              "n": 3,
+              "text": "6 kHz is below 8 kHz, so the 4 kHz tone aliases to |4 − 6| = 2 kHz",
+              "value": 2000,
+              "hint": "Use alias = |f − k·fs| with the whole number k that makes it smallest. What do you get for f = 4 kHz and fs = 6 kHz?",
+              "traps": [
+                {
+                  "value": 10000,
+                  "message": "Adding f and fs does not give the alias; take the difference |f − k·fs|."
+                }
+              ]
+            }
+          ],
+          "answer": "Minimum 8 kHz. At 6 kHz the 4 kHz component aliases to 2 kHz and cannot be told apart from a real 2 kHz tone."
+        }
+      ],
+      "briefs": {
+        "hi": "नाइक्विस्ट दर सबसे ऊँची आवृत्ति की दोगुनी होती है। मूल सिग्नल को पुनः बनाने के लिए इस दर से अधिक पर सैंपल लें। धीमी सैंपलिंग में एलियासिंग से ऊँची आवृत्ति कम लगती है। fs > 2 fmax",
+        "ta": "நைக்விஸ்ட் வீதம் அதிகபட்ச அதிர்வெண்ணின் இரண்டு மடங்கு. அசல் சிக்னலை மீண்டும் உருவாக்க இதை விட அதிகமான வீதத்தில் மாதிரி எடுங்கள். குறைந்த வீதத்தில் அலியாசிங் (aliasing) காரணமாக அதிக அதிர்வெண் குறைவாகத் தோன்றும். fs > 2 fmax",
+        "te": "నైక్విస్ట్ రేటు గరిష్ఠ పౌనఃపున్యానికి రెండింతలు. అసలు సంకేతాన్ని తిరిగి పొందడానికి అంతకంటే వేగంగా నమూనాలు తీసుకోవాలి. తక్కువ వేగంలో అలియాసింగ్ వల్ల అధిక పౌనఃపున్యం తక్కువగా కనిపిస్తుంది. fs > 2 fmax",
+        "kn": "ನೈಕ್ವಿಸ್ಟ್ ದರವು ಗರಿಷ್ಠ ಆವೃತ್ತಿಯ ಎರಡು ಪಟ್ಟು. ಮೂಲ ಸಂಕೇತವನ್ನು ಮರಳಿ ಪಡೆಯಲು ಈ ದರಕ್ಕಿಂತ ವೇಗವಾಗಿ ಮಾದರಿಗಳನ್ನು ತೆಗೆದುಕೊಳ್ಳಿ. ಕಡಿಮೆ ದರದಲ್ಲಿ ಅಲಿಯಾಸಿಂಗ್‌ನಿಂದ ಹೆಚ್ಚಿನ ಆವೃತ್ತಿ ಕಡಿಮೆಯಾಗಿ ಕಾಣುತ್ತದೆ. fs > 2 fmax",
+        "ml": "നൈക്വിസ്റ്റ് നിരക്ക് പരമാവധി ആവൃത്തിയുടെ ഇരട്ടിയാണ്. യഥാർഥ സിഗ്നൽ വീണ്ടെടുക്കാൻ അതിലും ഉയർന്ന നിരക്കിൽ സാമ്പിൾ എടുക്കുക. നിരക്ക് കുറഞ്ഞാൽ അലിയാസിങ് മൂലം ഉയർന്ന ആവൃത്തി താഴ്ന്നതായി തോന്നും. fs > 2 fmax",
+        "bn": "নাইকুইস্ট হার সর্বোচ্চ কম্পাঙ্কের দ্বিগুণ। মূল সংকেত ফিরে পেতে এর চেয়ে বেশি হারে নমুনা নিন। হার কম হলে এলিয়াসিংয়ের কারণে বেশি কম্পাঙ্ক কম বলে মনে হয়। fs > 2 fmax",
+        "mr": "नायक्विस्ट दर कमाल वारंवारतेच्या दुप्पट असतो. मूळ संकेत पुन्हा मिळवण्यासाठी याहून जास्त दराने नमुने घ्या. कमी दराने नमुने घेतल्यास एलियासिंगमुळे जास्त वारंवारता कमी भासते. fs > 2 fmax",
+        "gu": "નાઇક્વિસ્ટ દર મહત્તમ આવૃત્તિ કરતાં બમણો છે. મૂળ સંકેત પાછો મેળવવા વધુ દરે નમૂના લો. ઓછા દરે એલિયાસિંગને કારણે ઊંચી આવૃત્તિ ઓછી દેખાય છે. fs > 2 fmax"
+      },
+      "search_terms": [
+        "एलियासिंग",
+        "एलियासिंग",
+        "అలియాసింగ్",
+        "ಅಲಿಯಾಸಿಂಗ್",
+        "അലിയാസിങ്",
+        "এলিয়াসিং",
+        "એલિયાસિંગ",
+        "नाइक्विस्ट",
+        "नायक्विस्ट",
+        "నైక్విస్ట్",
+        "ನೈಕ್ವಿಸ್ಟ್",
+        "നൈക്വിസ്റ്റ്",
+        "নাইকুইস্ট",
+        "નાઇક્વિસ્ટ",
+        "அலியாசிங்",
+        "நைக்விஸ்ட்",
+        "நைக்குவிஸ்ட்",
+        "इल्यासिंग",
+        "नायक्विस्ट",
+        "एलियास",
+        "అలియాసింగ్"
+      ]
+    }
+  ],
+  "explain_back_keywords": [
+    "en",
+    "hi",
+    "ta",
+    "te",
+    "kn",
+    "ml",
+    "bn",
+    "mr",
+    "gu",
+    "ta-Latn",
+    "hi-Latn"
+  ],
+  "language_note": "Main lesson briefs and keyword support in nine languages. Practice questions and alternate lesson methods are in English."
+}

@@ -1,0 +1,352 @@
+.studio,
+.st-tools {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.st-tools {
+  display: grid;
+  gap: 10px;
+  margin: 0 0 14px;
+}
+.st-tools > div {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+.st-tools button,
+.st-row,
+.st-alert {
+  border: 1px solid #e2e1f3;
+  border-radius: 17px;
+  background: white;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  text-align: left;
+  padding: 16px;
+  min-width: 0;
+}
+.st-tools button:hover,
+.studio .st-row:hover {
+  border-color: #9688ed;
+  background: #fafaff;
+}
+.st-tools button span,
+.st-row span,
+.st-alert span {
+  min-width: 0;
+  flex: 1;
+}
+.st-tools button svg:first-child,
+.st-row > svg:first-child {
+  color: #5940cf;
+  background: #f0ebff;
+  flex: none;
+  border-radius: 13px;
+  padding: 10px;
+  width: 42px;
+  height: 42px;
+}
+.st-tools button:nth-child(2) svg:first-child {
+  color: #087d68;
+  background: #dff7ef;
+}
+.st-tools button svg:last-child,
+.st-row > svg:last-child {
+  width: 17px;
+  color: #696987;
+}
+.st-tools button b,
+.st-tools button small,
+.st-event b,
+.st-event small,
+.st-row b,
+.st-row small {
+  display: block;
+}
+.st-tools button small,
+.st-row small,
+.studio small {
+  color: #60637f;
+  font-size: 13px;
+  line-height: 1.5;
+}
+.st-tools button small,
+.st-row small {
+  margin-top: 3px;
+}
+.st-tools .st-next,
+.st-alert {
+  background: #efedff;
+  color: #463498;
+  padding: 12px 16px;
+}
+.st-alert {
+  margin: 12px auto;
+}
+.studio .card {
+  gap: 14px;
+  padding: 22px;
+  border: 1px solid #e3e4ef;
+  box-shadow: 0 2px 4px #34296803;
+}
+.studio h2,
+.studio h3,
+.studio p,
+.studio ul {
+  margin: 0;
+}
+.studio p,
+.studio li {
+  line-height: 1.57;
+  white-space: pre-wrap;
+}
+.studio ul {
+  padding-left: 21px;
+}
+.studio li + li {
+  margin-top: 8px;
+}
+.studio li::marker {
+  color: #6044da;
+}
+.studio h2 {
+  font:
+    800 20px/1.3 Manrope,
+    sans-serif;
+  letter-spacing: -0.6px;
+}
+.studio a,
+.studio summary {
+  color: #4e36bf;
+  font-weight: 650;
+  cursor: pointer;
+}
+.studio details[open] > summary {
+  margin-bottom: 12px;
+}
+.studio details[open] > * + * {
+  margin-top: 10px;
+}
+.studio label:not(.btn) {
+  display: grid;
+  gap: 7px;
+  min-width: 0;
+  font-size: 14px;
+  font-weight: 600;
+}
+.studio input:not([type="file"]),
+.studio textarea,
+.studio select {
+  padding: 12px;
+  border: 1px solid #d9d9ea;
+  color: var(--text);
+  background: #fff;
+  border-radius: 13px;
+  font:
+    400 16px/1.48 DM,
+    sans-serif;
+  min-width: 0;
+  width: 100%;
+  max-width: 100%;
+}
+.studio input[type="datetime-local"],
+.studio input[type="date"] {
+  appearance: none;
+  min-height: 48px;
+}
+.studio textarea {
+  resize: vertical;
+}
+.studio .btn {
+  min-height: 44px;
+  gap: 7px;
+  white-space: normal;
+}
+.studio .st-drop {
+  position: relative;
+  border: 1.5px dashed #aaa2e1;
+  background: #f6f4ff;
+  color: #533cc6;
+  padding: 22px 10px;
+  text-align: center;
+  justify-items: center;
+  border-radius: 15px;
+  cursor: pointer;
+}
+.st-drop span {
+  font-size: 12px;
+  color: #63617e;
+}
+.st-drop input {
+  position: absolute;
+  opacity: 0;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  cursor: pointer;
+}
+.st-drop:focus-within {
+  outline: 3px solid #f7ae42;
+}
+.st-key,
+.st-status {
+  background: #edfaf5;
+  color: #135f4d;
+  border-radius: 14px;
+  padding: 14px;
+  line-height: 1.55;
+}
+.st-status {
+  background: #edeaff;
+  color: #4931bc;
+}
+.st-options,
+.st-top,
+.st-count {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+.st-options button {
+  border: 1px solid #dcdded;
+  background: #fff;
+  border-radius: 12px;
+  padding: 10px 5px;
+  font-size: 14px;
+  font-weight: 650;
+  flex: 1;
+  min-height: 44px;
+}
+.st-options button[aria-pressed="true"] {
+  color: #fff;
+  background: #5d40d9;
+  border-color: #5d40d9;
+}
+.st-top > label,
+.st-top > span {
+  flex: 1;
+  min-width: 0;
+}
+.st-top strong,
+.st-row strong {
+  color: #553dcc;
+  font-size: 14px;
+}
+.st-question,
+.st-event {
+  display: grid;
+  gap: 11px;
+  min-width: 0;
+  border-top: 1px solid var(--line);
+  padding-top: 14px;
+}
+.st-hero {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 24px;
+  color: white;
+  border-radius: 22px;
+  background:
+    radial-gradient(ellipse at top right, #886efa 0, transparent 62%),
+    linear-gradient(135deg, #252057, #5336c4);
+}
+.st-hero h2 {
+  color: white;
+  font-size: 26px;
+}
+.st-hero small,
+.st-hero span {
+  color: #f0efff;
+}
+.st-hero > small {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+}
+.st-hero button.btn {
+  color: #4932bc;
+  background: white;
+}
+.st-count > div {
+  display: grid;
+  gap: 4px;
+  flex: 1;
+  background: #ffffff14;
+  border: 1px solid #ffffff26;
+  padding: 10px 0;
+  border-radius: 14px;
+  text-align: center;
+}
+.st-count strong {
+  font:
+    800 25px Manrope,
+    sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+.st-count small {
+  font-size: 12px;
+}
+.st-bar {
+  background: #ece9ff;
+  height: 9px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+.st-bar span {
+  display: block;
+  background: #6245e0;
+  height: 100%;
+  border-radius: 10px;
+}
+@media (max-width: 610px) {
+  .st-tools > div {
+    gap: 8px;
+  }
+  .st-tools > div button {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 12px;
+    gap: 8px;
+  }
+  .st-tools > div button svg:last-child {
+    display: none;
+  }
+  .st-tools > div button svg:first-child {
+    width: 34px;
+    height: 34px;
+    padding: 7px;
+    border-radius: 10px;
+  }
+  .st-tools button small {
+    font-size: 12px;
+  }
+  .studio .card,
+  .st-hero {
+    padding: 16px;
+  }
+  .st-row {
+    padding: 10px;
+    gap: 8px;
+  }
+  .st-row svg:first-child {
+    display: none;
+  }
+  .st-count strong {
+    font-size: 22px;
+  }
+  .st-count small {
+    font-size: 11px;
+  }
+  .st-top {
+    flex-wrap: wrap;
+  }
+}
+.dash>.st-tools {grid-column:1/-1;margin-bottom:0}
+.studio .st-drop input {display:block}
+.studio .st-top>strong{flex:none}
+.studio .st-event > label {min-width:0}
